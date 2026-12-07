@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hub Canales Faceless & IA España — Calculadora de Ingresos & Guía Oficial Gratis</title>
+  <meta name="description" content="Simula tus ingresos con Canales Faceless 1min+ y Prompts Veo 3 en España y Europa + Playbook PDF Gratis en Telegram." />
+  <meta property="og:title" content="Hub Canales Faceless & IA España — Calculadora de Ingresos & Guía Oficial Gratis" />
+  <meta property="og:description" content="Simula tus ingresos con Canales Faceless 1min+ y Prompts Veo 3 en España y Europa + Playbook PDF Gratis en Telegram." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --bg: #050811;
+      --panel: rgba(13, 20, 38, 0.86);
+      --panel-strong: #0c1324;
+      --border: rgba(255, 255, 255, 0.12);
+      --accent: #10b981;
+      --accent-2: #38bdf8;
+      --gold: #f59e0b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background:
+        radial-gradient(900px 500px at 50% -80px, rgba(16, 185, 129, 0.22), transparent 70%),
+        radial-gradient(800px 500px at 90% 40%, rgba(56, 189, 248, 0.14), transparent 70%),
+        var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.5;
+      min-height: 100vh;
+      padding-bottom: 64px;
+    }
+    .webview-alert {
+      display: none;
+      background: linear-gradient(90deg, #f59e0b, #fbbf24);
+      color: #111827;
+      font-size: 0.86rem;
+      font-weight: 800;
+      text-align: center;
+      padding: 10px 16px;
+    }
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 20px 18px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 900;
+      font-size: 1.08rem;
+      letter-spacing: -0.02em;
+    }
+    .live-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 14px var(--accent);
+      display: inline-block;
+    }
+    .lang-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .lang-btn {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #03120c;
+      border-color: var(--accent);
+      box-shadow: 0 6px 20px rgba(16, 185, 129, 0.35);
+    }
+    .hero {
+      text-align: center;
+      padding: 36px 8px 26px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(16, 185, 129, 0.5);
+      background: rgba(16, 185, 129, 0.12);
+      color: #6ee7b7;
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(1.9rem, 4.8vw, 3.1rem);
+      font-weight: 900;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 14px;
+    }
+    h1 span {
+      background: linear-gradient(90deg, #34d399, #38bdf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-sub {
+      color: var(--muted);
+      font-size: 1.04rem;
+      max-width: 700px;
+      margin: 0 auto 24px;
+    }
+    .hub-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      max-width: 780px;
+      margin: 0 auto 30px;
+    }
+    .btn-primary, .btn-secondary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      text-decoration: none;
+      padding: 15px 20px;
+      border-radius: 16px;
+      font-weight: 800;
+      font-size: 0.98rem;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #10b981, #34d399);
+      color: #03120b;
+      box-shadow: 0 14px 32px rgba(16, 185, 129, 0.35);
+    }
+    .btn-secondary {
+      background: rgba(56, 189, 248, 0.13);
+      border: 1.5px solid rgba(56, 189, 248, 0.55);
+      color: #e0f2fe;
+    }
+    .btn-primary:hover, .btn-secondary:hover {
+      transform: translateY(-2px);
+    }
+    /* Interactive Micro-Calculator */
+    .calc-box {
+      background: var(--panel);
+      border: 1.5px solid rgba(56, 189, 248, 0.28);
+      border-radius: 24px;
+      padding: 24px;
+      margin-bottom: 34px;
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.45);
+    }
+    .calc-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .calc-head h2 {
+      font-size: 1.18rem;
+      font-weight: 800;
+    }
+    .calc-badge {
+      font-size: 0.76rem;
+      font-weight: 800;
+      background: rgba(56, 189, 248, 0.16);
+      color: #7dd3fc;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+    .calc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+      align-items: end;
+    }
+    .field label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .field input, .field select {
+      width: 100%;
+      background: var(--panel-strong);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 11px 13px;
+      border-radius: 12px;
+      font-size: 0.96rem;
+      font-weight: 700;
+    }
+    .calc-result {
+      background: rgba(16, 185, 129, 0.12);
+      border: 1.5px solid rgba(16, 185, 129, 0.45);
+      border-radius: 16px;
+      padding: 14px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .res-val {
+      font-size: 1.45rem;
+      font-weight: 900;
+      color: #34d399;
+    }
+    .res-lbl {
+      font-size: 0.84rem;
+      color: #cbd5e1;
+    }
+    .section-title {
+      font-size: 1.32rem;
+      font-weight: 900;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .bots-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1.5px solid var(--border);
+      border-radius: 22px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: border-color 0.18s ease, transform 0.18s ease;
+    }
+    .card:hover {
+      border-color: rgba(16, 185, 129, 0.55);
+      transform: translateY(-3px);
+    }
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .tag {
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.15);
+      color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      white-space: nowrap;
+    }
+    .card h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+    .card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .perks {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.85rem;
+      color: #e2e8f0;
+    }
+    .card-cta {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.93rem;
+      padding: 13px 16px;
+      border-radius: 14px;
+      box-shadow: 0 10px 24px rgba(16, 185, 129, 0.25);
+    }
+    .footer-note {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-top: 38px;
+    }
+  </style>
+</head>
+<body>
+  <div id="webviewAlert" class="webview-alert">
+    ⚡ Dica rápida: se estiver abrindo pelo TikTok/Instagram e o botão demorar, toque nos 3 pontinhos (⋯) no topo e escolha "Abrir no navegador" para abrir o Telegram direto!
+  </div>
+
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <span class="live-dot"></span>
+        <span>VIRAL AI & TIKTOK OS • 24/7</span>
+      </div>
+      <div class="lang-tabs">
+        <button class="lang-btn active" onclick="setMarket('BR')">🇧🇷 Brasil (PIX)</button>
+        <button class="lang-btn" onclick="setMarket('US')">🇺🇸 USA (USD)</button>
+        <button class="lang-btn" onclick="setMarket('MX')">🇲🇽 México (MXN)</button>
+        <button class="lang-btn" onclick="setMarket('ES')">🇪🇸 España (EUR)</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="pill" id="heroPill">🟢 AMOSTRAS EM PDF + PRÉVIAS EM VÍDEO 100% GRÁTIS</div>
+      <h1 id="heroTitle">Escolha Seu Robô 24h & <span>Baixe o Guia Grátis</span> no Telegram</h1>
+      <p class="hero-sub" id="heroSub">
+        Estruturas validadas de Canais Dark, TikTok Shop sem estoque, Vídeos Veo 3.1 consistentes e Micro-Serviços de IA com liberação instantânea no chat.
+      </p>
+      <div class="hub-bar">
+        <a id="radarLink" class="btn-primary" href="https://t.me/RadarRendaViraisBR" onclick="return openTelegram('RadarRendaViraisBR', '')">
+          📡 Entrar no Canal Radar Diário Grátis ▼
+        </a>
+        <a id="featuredBotLink" class="btn-secondary" href="https://t.me/Rendaextratiktokbot?start=webhub_hero" onclick="return openTelegram('Rendaextratiktokbot', 'webhub_hero')">
+          🎁 Baixar Meu Playbook Grátis Agora ▼
+        </a>
+      </div>
+    </section>
+
+    <section class="calc-box">
+      <div class="calc-head">
+        <h2 id="calcTitle">🧮 Simulador Instantâneo de Ganhos (Grátis — Sem Cadastro)</h2>
+        <span class="calc-badge" id="calcBadge">Ferramenta Interativa</span>
+      </div>
+      <div class="calc-grid">
+        <div class="field">
+          <label id="lblModel">Modelo de Monetização</label>
+          <select id="modelSelect" onchange="runCalc()">
+            <option value="dark">Canais Dark TikTok / Shorts (1min+)</option>
+            <option value="shop">Sacolinha TikTok Shop (Sem Estoque)</option>
+            <option value="ia">Micro-Serviços Rápidos com IA (20 min)</option>
+            <option value="global">Canais / PDFs em Dólar & Euro (5×)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label id="lblVolume">Vídeos ou Entregas por Semana</label>
+          <input type="number" id="volInput" value="7" min="1" max="100" oninput="runCalc()" />
+        </div>
+        <div class="field">
+          <label id="lblAvg">Média de Views por Vídeo (ou Clientes)</label>
+          <input type="number" id="avgInput" value="25000" min="1" step="500" oninput="runCalc()" />
+        </div>
+      </div>
+      <div class="calc-result">
+        <div>
+          <div class="res-lbl" id="resLabel">Potencial Estimado Mensal com Estrutura Validada:</div>
+          <div class="res-val" id="resValue">R$ 3.450 – R$ 6.200 / mês</div>
+        </div>
+        <a id="calcCta" class="btn-primary" href="https://t.me/Rendaextratiktokbot?start=webhub_calc" onclick="return openTelegram('Rendaextratiktokbot', 'webhub_calc')">
+          🔓 Destravar Subnichos & Roteiros no Bot ▼
+        </a>
+      </div>
+    </section>
+
+    <div class="section-title">
+      <span id="gridTitle">🤖 Robôs Oficiais Disponíveis Neste Mercado</span>
+    </div>
+    <div class="bots-grid" id="botsGrid"></div>
+
+    <p class="footer-note">
+      Entrega digital 100% automatizada via Telegram Oficial • Prévias e Playbooks PDF gratuitos liberados no comando <code>/start</code>.
+    </p>
+  </div>
+
+  <script>
+    const MARKETS = {
+      BR: {
+        pill: "🟢 AMOSTRAS EM PDF + PRÉVIAS EM VÍDEO 100% GRÁTIS",
+        title: "Escolha Seu Robô 24h & <span>Baixe o Guia Grátis</span> no Telegram",
+        sub: "Estruturas validadas de Canais Dark, TikTok Shop sem estoque, Vídeos Veo 3.1 consistentes e Micro-Serviços de IA com liberação instantânea no PIX.",
+        radarHandle: "RadarRendaViraisBR",
+        radarBtn: "📡 Entrar no Meu Radar Diário Grátis ▼",
+        featuredBot: "Rendaextratiktokbot",
+        featuredBtn: "🎁 Baixar Meu Playbook Grátis (PDF) ▼",
+        gridTitle: "🇧🇷 7 Robôs Oficiais no Brasil (Acesso Grátis + Planos no PIX)",
+        currencyRate: 1,
+        symbol: "R$ ",
+        bots: [
+          {
+            handle: "Rendaextratiktokbot",
+            name: "Canais Dark & Cortes Virais 💰",
+            tag: "A partir de R$ 12,90",
+            desc: "Monte canais dark de 1 min+ sem aparecer e passe limpo na monetização do Creator Rewards.",
+            perks: ["✅ 60+ Subnichos de Alto RPM mapeados", "✅ Gerador de Roteiros de 65s + SFX", "✅ Playbook PDF Grátis liberado no /start"],
+            cta: "🎁 Baixar Minha Prévia Dark Grátis ▼"
+          },
+          {
+            handle: "Rendatiktokshopbot",
+            name: "TikTok Shop & Sacolinha 🛍️",
+            tag: "A partir de R$ 16,90",
+            desc: "Venda todo dia na Sacolinha sem estoque em casa com amostras grátis e fornecedores 3PL.",
+            perks: ["✅ Radar de 60+ Produtos Campeões", "✅ Scripts prontos p/ pedir Amostras Grátis", "✅ Guia Rápido Grátis liberado no /start"],
+            cta: "🎁 Destravar Guia da Sacolinha Grátis ▼"
+          },
+          {
+            handle: "videosviraisiabot",
+            name: "Vídeos Virais IA & Veo 3.1 🎬",
+            tag: "A partir de R$ 17,90",
+            desc: "Crie vídeos cinematográficos e histórias estilo Pixar 3D mantendo o mesmo personagem em todas as cenas.",
+            perks: ["✅ 150 Prompts Veo 3 & Pixar 3D", "✅ Método DNA de Personagem Fixo + Lip-Sync", "✅ Playbook Grátis liberado no /start"],
+            cta: "🎁 Baixar Meus Prompts Veo 3 Grátis ▼"
+          },
+          {
+            handle: "rendacomiabot",
+            name: "50 Micro-Serviços & Agência IA ⚡",
+            tag: "A partir de R$ 14,90",
+            desc: "Entregue serviços práticos em 20 min usando IA gratuita cobrando de R$ 150 a R$ 490 no PIX.",
+            perks: ["✅ Planilha 50 Micro-Serviços Reais", "✅ App Gerador de Propostas p/ WhatsApp", "✅ 5 Micro-Serviços Grátis no /start"],
+            cta: "🎁 Ver Meus 5 Serviços Grátis no Bot ▼"
+          },
+          {
+            handle: "Criativosviraisbot",
+            name: "Criativos Virais & Hooks DR ⚡",
+            tag: "A partir de R$ 19,90",
+            desc: "Transforme anúncios e vídeos curtos em máquinas de cliques nos primeiros 3,5 segundos.",
+            perks: ["✅ Cofre 120+ Hooks DR Validados", "✅ App Matriz 1×5 + 30 SFX 48kHz (-14 LUFS)", "✅ Guia 7 Criativos Grátis no /start"],
+            cta: "🎁 Baixar Guia 7 Criativos Grátis ▼"
+          },
+          {
+            handle: "Rendaextrahotbot",
+            name: "Influencers IA Realistas 24h 🔥",
+            tag: "A partir de R$ 9,90",
+            desc: "Crie influenciadoras 100% geradas por IA com textura real de iPhone e funil automático 24h.",
+            perks: ["✅ Construtor DNA Realismo iPhone 26mm", "✅ Roteiros Reels 7s + Stories 30 Dias", "✅ Demonstração Grátis no /start"],
+            cta: "🎁 Ver Demonstração Grátis no Bot ▼"
+          },
+          {
+            handle: "ExxtraMoneyiabot",
+            name: "Arbitragem Global Dólar & Euro 💵",
+            tag: "A partir de R$ 15,90",
+            desc: "Publique canais faceless e venda PDFs em 5 idiomas morando no Brasil e sacando direto no PIX.",
+            perks: ["✅ 50+ Nichos Tier-1 em Dólar e Euro", "✅ Localizador Cultural 5 Idiomas + Calc", "✅ Guia Renda em Dólar Grátis no /start"],
+            cta: "🎁 Baixar Mapa em Dólar Grátis ▼"
+          }
+        ]
+      },
+      US: {
+        pill: "🟢 FREE PDF PLAYBOOKS + INSTANT PREVIEWS UNLOCKED",
+        title: "Pick Your 24/7 AI Bot & <span>Claim Your Free Playbook</span>",
+        sub: "Proven US Faceless TikTok Shop systems & Veo 3.1 consistent character workflows delivered automatically inside Telegram.",
+        radarHandle: "USTikTokShopAIRadar",
+        radarBtn: "📡 Join Free US Daily Viral Radar ▼",
+        featuredBot: "FacelessTikTokShopBot",
+        featuredBtn: "🎁 Claim My Free US Playbook (PDF) ▼",
+        gridTitle: "🇺🇸 Official US Bots (Free Starter PDF + From $9)",
+        currencyRate: 0.22,
+        symbol: "$",
+        bots: [
+          {
+            handle: "FacelessTikTokShopBot",
+            name: "US Faceless TikTok Shop OS 🇺🇸",
+            tag: "Starter $9",
+            desc: "Sell daily on US TikTok Shop without showing your face or holding inventory.",
+            perks: ["✅ 100 Winning US Products + Margin Calc", "✅ Hands-Only Desk Setup & Free Sample Scripts", "✅ Free Starter Playbook PDF on /start"],
+            cta: "🎁 Claim My Free TikTok Shop PDF ▼"
+          },
+          {
+            handle: "AIPromptsIncomeBot",
+            name: "AI Prompts & Veo 3 Studio 🤖",
+            tag: "Starter $9",
+            desc: "Generate viral Veo 3.1 & Pixar-style 3D videos keeping the exact same character DNA across scenes.",
+            perks: ["✅ 150 Veo 3.1 & 3D Cinema Prompts", "✅ Fixed Character DNA + Digital Product Blueprint", "✅ Free Prompt Vault PDF on /start"],
+            cta: "🎁 Claim My Free Veo 3 Prompt PDF ▼"
+          }
+        ]
+      },
+      MX: {
+        pill: "🟢 PLAYBOOKS PDF GRATIS + CALCULADORAS ABIERTAS 24/7",
+        title: "Elige Tu Bot 24/7 y <span>Descarga Tu Guía Gratis</span> en Telegram",
+        sub: "Sistemas probados de Canales Sin Rostro en TikTok y Micro-Servicios con IA por WhatsApp para México y LATAM.",
+        radarHandle: "RadarIngresosIAMexico",
+        radarBtn: "📡 Entrar a Mi Radar Diario México Gratis ▼",
+        featuredBot: "IngresosTikTokMXBot",
+        featuredBtn: "🎁 Descargar Mi Playbook Gratis (PDF) ▼",
+        gridTitle: "🇲🇽 Bots Oficiales México & LATAM (Guía Gratis + Desde $149 MXN)",
+        currencyRate: 3.6,
+        symbol: "$",
+        bots: [
+          {
+            handle: "IngresosTikTokMXBot",
+            name: "Canales Sin Rostro & TikTok IA 🇲🇽",
+            tag: "Desde $149 MXN",
+            desc: "Monetiza canales sin mostrar tu rostro con guiones de 65s listos para pasar limpio en monetización.",
+            perks: ["✅ 80 Subnichos Rentables + Calculadora RPM", "✅ Guiones de 65s + Sonidos de Retención", "✅ Playbook PDF Gratis al enviar /start"],
+            cta: "🎁 Descargar Mi Guía Sin Rostro Gratis ▼"
+          },
+          {
+            handle: "NegociosIAMexicoBot",
+            name: "Micro-Servicios IA & WhatsApp 💬",
+            tag: "Desde $179 MXN",
+            desc: "Entrega micro-servicios prácticos en 20 min con IA gratuita y cierra clientes locales por WhatsApp.",
+            perks: ["✅ 50 Micro-Servicios Rentables en México", "✅ Generador de Propuestas WhatsApp 50/50", "✅ Guía Rápida Gratis al enviar /start"],
+            cta: "🎁 Ver Mis Micro-Servicios Gratis ▼"
+          }
+        ]
+      },
+      ES: {
+        pill: "🟢 GUÍA OFICIAL EN PDF + VISTAS PREVIAS 100% GRATIS",
+        title: "Activa Tu Sistema IA 24/7 y <span>Recibe Tu Guía Gratis</span>",
+        sub: "Monetiza canales Faceless de 1 min+ en España y Europa con prompts Veo 3 consistentes y entrega inmediata.",
+        radarHandle: "RadarIngresosIAEspana",
+        radarBtn: "📡 Entrar a Mi Radar España Gratis ▼",
+        featuredBot: "CanalesFacelessESBot",
+        featuredBtn: "🎁 Descargar Mi Guía Gratis (PDF) ▼",
+        gridTitle: "🇪🇸 Sistema Oficial España & Europa (Guía Gratis + Desde 9€)",
+        currencyRate: 0.2,
+        symbol: "€",
+        bots: [
+          {
+            handle: "CanalesFacelessESBot",
+            name: "Canales Faceless & Ingresos IA 🇪🇸",
+            tag: "Desde 9€",
+            desc: "Crea canales sin rostro de alto RPM en Europa y vídeos Veo 3 manteniendo el mismo personaje.",
+            perks: ["✅ 80 Subnichos Alto RPM España/Europa", "✅ Guiones 65s + Prompts Veo 3 Consistentes", "✅ Playbook Oficial Gratis en /start"],
+            cta: "🎁 Descargar Mi Playbook Gratis Ahora ▼"
+          }
+        ]
+      }
+    };
+
+    let currentMarket = "ES"; (function init(){ const ua = navigator.userAgent || ''; if (/TikTok|BytedanceWebview|Instagram|FBAN|FBAV/i.test(ua)) { document.getElementById('webviewAlert').style.display = 'block'; } setMarket('ES'); })();
+
+    function openTelegram(handle, startParam) {
+      const q = startParam ? `?start=${encodeURIComponent(startParam)}` : "";
+      const deep = startParam
+        ? `tg://resolve?domain=${handle}&start=${encodeURIComponent(startParam)}`
+        : `tg://resolve?domain=${handle}`;
+      const web = `https://t.me/${handle}${q}`;
+      window.location.href = deep;
+      setTimeout(() => {
+        window.location.href = web;
+      }, 420);
+      return false;
+    }
+
+    function setMarket(code) {
+      currentMarket = code;
+      const m = MARKETS[code];
+      document.querySelectorAll(".lang-btn").forEach((b) => {
+        b.classList.toggle("active", b.textContent.includes(code === "BR" ? "Brasil" : code === "US" ? "USA" : code === "MX" ? "México" : "España"));
+      });
+      document.getElementById("heroPill").textContent = m.pill;
+      document.getElementById("heroTitle").innerHTML = m.title;
+      document.getElementById("heroSub").textContent = m.sub;
+
+      const rLink = document.getElementById("radarLink");
+      rLink.textContent = m.radarBtn;
+      rLink.href = `https://t.me/${m.radarHandle}`;
+      rLink.onclick = () => openTelegram(m.radarHandle, "");
+
+      const fLink = document.getElementById("featuredBotLink");
+      fLink.textContent = m.featuredBtn;
+      fLink.href = `https://t.me/${m.featuredBot}?start=webhub_${code.toLowerCase()}_hero`;
+      fLink.onclick = () => openTelegram(m.featuredBot, `webhub_${code.toLowerCase()}_hero`);
+
+      document.getElementById("gridTitle").textContent = m.gridTitle;
+
+      const grid = document.getElementById("botsGrid");
+      grid.innerHTML = m.bots
+        .map(
+          (b) => `<article class="card">
+            <div>
+              <div class="card-top">
+                <h3>${b.name}</h3>
+                <span class="tag">${b.tag}</span>
+              </div>
+              <p>${b.desc}</p>
+            </div>
+            <ul class="perks">${b.perks.map((p) => `<li>${p}</li>`).join("")}</ul>
+            <a class="card-cta" href="https://t.me/${b.handle}?start=webhub_${code.toLowerCase()}_card" onclick="return openTelegram('${b.handle}', 'webhub_${code.toLowerCase()}_card')">
+              ${b.cta}
+            </a>
+          </article>`
+        )
+        .join("");
+
+      runCalc();
+    }
+
+    function runCalc() {
+      const m = MARKETS[currentMarket];
+      const model = document.getElementById("modelSelect").value;
+      const vol = Math.max(1, Number(document.getElementById("volInput").value) || 7);
+      const avg = Math.max(1, Number(document.getElementById("avgInput").value) || 10000);
+
+      let lowBRL = 1800;
+      let highBRL = 3600;
+      let targetBot = m.featuredBot;
+
+      if (model === "dark") {
+        const monthlyViews = vol * 4.3 * avg;
+        lowBRL = Math.round((monthlyViews / 1000) * 3.2 + 450);
+        highBRL = Math.round((monthlyViews / 1000) * 6.4 + 1100);
+        targetBot = currentMarket === "BR" ? "Rendaextratiktokbot" : m.featuredBot;
+      } else if (model === "shop") {
+        const monthlyViews = vol * 4.3 * avg;
+        const orders = Math.max(8, Math.round(monthlyViews * 0.0028));
+        lowBRL = orders * 11;
+        highBRL = orders * 22;
+        targetBot = currentMarket === "BR" ? "Rendatiktokshopbot" : "FacelessTikTokShopBot";
+      } else if (model === "ia") {
+        const clients = Math.min(40, Math.max(3, vol));
+        lowBRL = clients * 180;
+        highBRL = clients * 390;
+        targetBot = currentMarket === "BR" ? "rendacomiabot" : currentMarket === "MX" ? "NegociosIAMexicoBot" : m.featuredBot;
+      } else {
+        const monthlyViews = vol * 4.3 * avg;
+        lowBRL = Math.round((monthlyViews / 1000) * 9.5 + 900);
+        highBRL = Math.round((monthlyViews / 1000) * 18.0 + 2200);
+        targetBot = currentMarket === "BR" ? "ExxtraMoneyiabot" : m.featuredBot;
+      }
+
+      const low = Math.round(lowBRL * m.currencyRate).toLocaleString();
+      const high = Math.round(highBRL * m.currencyRate).toLocaleString();
+      const suffix = currentMarket === "ES" ? "€ / mes" : currentMarket === "MX" ? " MXN / mes" : currentMarket === "US" ? " / mo" : " / mês";
+      const prefix = currentMarket === "ES" ? "" : m.symbol;
+
+      document.getElementById("resValue").textContent = `${prefix}${low} – ${prefix}${high}${suffix}`;
+      const calcCta = document.getElementById("calcCta");
+      calcCta.href = `https://t.me/${targetBot}?start=webhub_${currentMarket.toLowerCase()}_calc`;
+      calcCta.onclick = () => openTelegram(targetBot, `webhub_${currentMarket.toLowerCase()}_calc`);
+    }
+  </script>
+</body>
+</html>
