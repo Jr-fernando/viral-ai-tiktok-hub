@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jr-fernando.github.io/viral-ai-tiktok-hub/sitemap.xml
