@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Construtor Grátis de Prompts Veo 3.1 & Pixar 3D — DNA de Personagem Fixo</title>
+  <meta name="description" content="Gere prompts estruturados em JSON para Google Veo 3.1, Flow e Pixar 3D mantendo o mesmo personagem em todas as cenas. Grátis + Cofre 150 Prompts e Clube VIP no Telegram." />
+  <meta property="og:title" content="🎬 Construtor Grátis de Prompts Veo 3.1 — DNA de Personagem Consistente" />
+  <meta property="og:description" content="Monte o bloco DNA de personagem fixo para Veo 3.1 e animações 3D em segundos + acesse o Canal Radar Grátis e Clube VIP." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --bg: #050811; --panel: #0d1426; --border: rgba(255,255,255,0.13);
+      --accent: #10b981; --sky: #38bdf8; --gold: #f59e0b; --text: #f8fafc; --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(850px 460px at 50% -60px, rgba(56,189,248,0.2), transparent 70%), var(--bg);
+      color: var(--text); font-family: 'Inter', system-ui, sans-serif; line-height: 1.55; padding-bottom: 60px;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 22px 18px; }
+    .nav {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+      padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 24px;
+    }
+    .nav a { color: #7dd3fc; text-decoration: none; font-weight: 700; font-size: 0.88rem; }
+    .langs { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lbtn {
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: var(--text);
+      padding: 6px 12px; border-radius: 999px; font-weight: 700; font-size: 0.8rem; cursor: pointer;
+    }
+    .lbtn.active { background: var(--sky); color: #04131d; border-color: var(--sky); }
+    h1 { font-size: clamp(1.65rem, 4.2vw, 2.45rem); font-weight: 900; margin-bottom: 10px; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); margin-bottom: 22px; font-size: 0.98rem; }
+    .box { background: var(--panel); border: 1.5px solid var(--border); border-radius: 22px; padding: 22px; margin-bottom: 22px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-bottom: 16px; }
+    label { display: block; font-size: 0.8rem; font-weight: 700; color: var(--muted); margin-bottom: 6px; }
+    select, input {
+      width: 100%; background: #080d1a; border: 1px solid var(--border); color: var(--text);
+      padding: 11px 12px; border-radius: 12px; font-size: 0.92rem; font-weight: 700;
+    }
+    .out-box {
+      background: #060a14; border: 1.5px solid rgba(16,185,129,0.45); border-radius: 16px; padding: 16px; margin-top: 14px;
+    }
+    pre { white-space: pre-wrap; font-family: 'Consolas', monospace; font-size: 0.87rem; color: #a7f3d0; }
+    .copy-btn {
+      margin-top: 12px; background: linear-gradient(135deg, #10b981, #34d399); border: none;
+      color: #03120b; padding: 10px 18px; border-radius: 10px; font-size: 0.9rem; font-weight: 900; cursor: pointer;
+    }
+    .cta-panel {
+      background: linear-gradient(135deg, rgba(56,189,248,0.16), rgba(245,158,11,0.14));
+      border: 1.5px solid rgba(56,189,248,0.5); border-radius: 22px; padding: 22px;
+    }
+    .cta-panel h2 { font-size: 1.22rem; font-weight: 900; margin-bottom: 8px; }
+    .cta-panel p { color: #cbd5e1; font-size: 0.92rem; margin-bottom: 16px; }
+    .cta-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
+    .btn-vip, .btn-free {
+      display: block; text-align: center; text-decoration: none; padding: 14px 16px; border-radius: 14px; font-weight: 900; font-size: 0.93rem;
+    }
+    .btn-vip { background: linear-gradient(135deg, #f59e0b, #fbbf24); color: #111827; }
+    .btn-free { background: rgba(56,189,248,0.18); border: 1.5px solid #38bdf8; color: #e0f2fe; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <div style="display:flex;gap:14px;flex-wrap:wrap;">
+        <a href="./">← Central 24h & Calculadora</a>
+        <a href="./gerador-ganchos-virais.html">⚡ Gerador Ganchos 3s</a>
+        <a href="./vip.html">👑 Clube VIP Mensal</a>
+      </div>
+      <div class="langs">
+        <button class="lbtn active" onclick="setLang('BR')">🇧🇷 PT-BR</button>
+        <button class="lbtn" onclick="setLang('US')">🇺🇸 EN-US</button>
+        <button class="lbtn" onclick="setLang('MX')">🇲🇽 ES-MX</button>
+        <button class="lbtn" onclick="setLang('ES')">🇪🇸 ES-ES</button>
+      </div>
+    </nav>
+
+    <h1 id="vTitle">🎬 Construtor Grátis de Prompt DNA Fixo — Google Veo 3.1 & Pixar 3D</h1>
+    <p class="sub" id="vSub">Trave rosto, roupa, lente e iluminação do seu personagem em todas as cenas copiando a âncora JSON abaixo direto no Veo 3.1 / Flow.</p>
+
+    <div class="box">
+      <div class="grid">
+        <div>
+          <label>Estilo Visual</label>
+          <select id="styleSel" onchange="buildPrompt()">
+            <option value="Feature-film 3D Pixar/Disney stylized animation, subsurface skin scattering, expressive eyes">Pixar 3D / Animação Cinema</option>
+            <option value="Handheld iPhone 16 Pro 26mm f/1.78 candid vertical video, natural skin pores, zero AI plastic sheen">Realismo iPhone 26mm (UGC / Influencer)</option>
+            <option value="Anamorphic 35mm dark cinematic documentary, volumetric rim lighting, Kodak Vision3 500T grain">Documentário Dark Cinema 35mm</option>
+          </select>
+        </div>
+        <div>
+          <label>Personagem (DNA Fixo)</label>
+          <input id="charInp" type="text" value="curious 8-year-old boy with curly brown hair, round tortoiseshell glasses, yellow hoodie" oninput="buildPrompt()" />
+        </div>
+        <div>
+          <label>Ação da Cena + Áudio/Fala</label>
+          <input id="actInp" type="text" value="discovering a glowing miniature robot on a wooden desk, gasping in awe" oninput="buildPrompt()" />
+        </div>
+      </div>
+
+      <div class="out-box">
+        <pre id="promptOut"></pre>
+        <button class="copy-btn" onclick="copyPrompt(this)">📋 Copiar Prompt DNA Veo 3.1</button>
+      </div>
+    </div>
+
+    <div class="cta-panel">
+      <h2 id="cTitle">👑 Desbloqueie 150 Prompts Veo 3.1 Prontos + Drops de Sexta no Clube VIP!</h2>
+      <p id="cDesc">Baixe o Playbook Grátis no comando /start ou assine o Clube VIP Mensal (R$ 14,90/mês no Brasil • $7/mo USA • 7€/mes España) para receber novos packs toda semana:</p>
+      <div class="cta-row">
+        <a id="vipLink" class="btn-vip" href="https://t.me/videosviraisiabot?start=veo3_builder_vip">🎬 Baixar Playbook Veo 3 + Clube VIP no Bot ▼</a>
+        <a id="freeLink" class="btn-free" href="https://t.me/RadarRendaViraisBR">📡 Entrar no Canal Radar Grátis ▼</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const VCFG = {
+      BR: {
+        title: "🎬 Construtor Grátis de Prompt DNA Fixo — Google Veo 3.1 & Pixar 3D",
+        sub: "Trave rosto, roupa, lente e iluminação do seu personagem em todas as cenas copiando a âncora estruturada abaixo.",
+        cTitle: "👑 Desbloqueie 150 Prompts Veo 3.1 Prontos + Drops Semanais no Clube VIP!",
+        cDesc: "Receba o Playbook PDF Grátis no /start ou entre no Clube VIP Mensal (R$ 14,90/mês com 20% OFF na renovação) direto no @videosviraisiabot:",
+        vipUrl: "https://t.me/videosviraisiabot?start=veo3_builder_br",
+        vipTxt: "🎬 Abrir @videosviraisiabot (Grátis + VIP) ▼",
+        freeUrl: "https://t.me/RadarRendaViraisBR",
+        freeTxt: "📡 Entrar no Canal Radar Brasil Grátis ▼"
+      },
+      US: {
+        title: "🎬 Free Veo 3.1 Fixed-Character DNA Prompt Builder (Pixar 3D & Realism)",
+        sub: "Lock facial structure, outfit, lens, and lighting across every scene so your AI character never mutates mid-story.",
+        cTitle: "👑 Unlock 150 Veo 3.1 Cinema Prompts + Friday Drops in Our $7/mo VIP Club",
+        cDesc: "Claim your Free Veo 3 Prompt Vault PDF on /start or join our $7/mo US Creators VIP Club inside @AIPromptsIncomeBot:",
+        vipUrl: "https://t.me/AIPromptsIncomeBot?start=veo3_builder_us",
+        vipTxt: "🎬 Open @AIPromptsIncomeBot (Free PDF + $7 VIP) ▼",
+        freeUrl: "https://t.me/USTikTokShopAIRadar",
+        freeTxt: "📡 Join Free US Daily Viral Radar Channel ▼"
+      },
+      MX: {
+        title: "🎬 Constructor Gratis de Prompts Veo 3.1 — ADN de Personaje Fijo",
+        sub: "Mantén exactamente el mismo personaje, ropa e iluminación en todas las escenas de tus videos virales de TikTok y Shorts.",
+        cTitle: "👑 Desbloquea Guías Gratis + Club VIP Mensual México ($119 MXN/mes)",
+        cDesc: "Recibe el Playbook PDF Gratis al enviar /start o únete a la Comunidad VIP México con drops semanales:",
+        vipUrl: "https://t.me/IngresosTikTokMXBot?start=veo3_builder_mx",
+        vipTxt: "🎬 Abrir Bot Oficial México (Guía Gratis + VIP) ▼",
+        freeUrl: "https://t.me/RadarIngresosIAMexico",
+        freeTxt: "📡 Entrar al Canal Radar México Gratis ▼"
+      },
+      ES: {
+        title: "🎬 Constructor Gratis de Prompts Veo 3.1 — ADN de Personaje Consistente",
+        sub: "Fija rostro, vestuario, cámara e iluminación en cada escena para canales Faceless de alto RPM en España y Europa.",
+        cTitle: "👑 Accede al Playbook Gratis + Club VIP Mensual España (7€/mes)",
+        cDesc: "Descarga el Playbook Oficial Gratis en /start o entra en la Comunidad Faceless & IA España VIP con nuevos prompts cada viernes:",
+        vipUrl: "https://t.me/CanalesFacelessESBot?start=veo3_builder_es",
+        vipTxt: "🎬 Abrir @CanalesFacelessESBot (Gratis + VIP 7€) ▼",
+        freeUrl: "https://t.me/RadarIngresosIAEspana",
+        freeTxt: "📡 Entrar al Canal Radar España Gratis ▼"
+      }
+    };
+
+    function setLang(code) {
+      const c = VCFG[code];
+      document.querySelectorAll(".lbtn").forEach((b) => b.classList.toggle("active", b.textContent.includes(code)));
+      document.getElementById("vTitle").textContent = c.title;
+      document.getElementById("vSub").textContent = c.sub;
+      document.getElementById("cTitle").textContent = c.cTitle;
+      document.getElementById("cDesc").textContent = c.cDesc;
+      const v = document.getElementById("vipLink"); v.href = c.vipUrl; v.textContent = c.vipTxt;
+      const f = document.getElementById("freeLink"); f.href = c.freeUrl; f.textContent = c.freeTxt;
+    }
+
+    function buildPrompt() {
+      const style = document.getElementById("styleSel").value;
+      const ch = document.getElementById("charInp").value.trim();
+      const act = document.getElementById("actInp").value.trim();
+      const json = {
+        aspect_ratio: "9:16 vertical",
+        visual_engine: style,
+        character_dna_anchor: ch + " (exact same facial geometry, hair silhouette, and wardrobe locked across all shots)",
+        camera_motion: "Smooth dolly-in 35mm equivalent, shallow depth of field, warm key light + cool teal rim light",
+        scene_action: act,
+        audio_design: "Crisp foley ambiance, subtle cinematic riser (-14 LUFS), natural lip-sync micro-expressions"
+      };
+      document.getElementById("promptOut").textContent = JSON.stringify(json, null, 2);
+    }
+
+    function copyPrompt(btn) {
+      navigator.clipboard.writeText(document.getElementById("promptOut").textContent);
+      const old = btn.textContent;
+      btn.textContent = "✅ Prompt DNA Copiado!";
+      setTimeout(() => (btn.textContent = old), 1500);
+    }
+
+    (function init() {
+      buildPrompt();
+      const l = (navigator.language || "pt-BR").toLowerCase();
+      if (l.startsWith("en")) setLang("US");
+      else if (l === "es-es") setLang("ES");
+      else if (l.startsWith("es")) setLang("MX");
+      else setLang("BR");
+    })();
+  </script>
+</body>
+</html>

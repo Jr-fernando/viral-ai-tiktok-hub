@@ -359,7 +359,47 @@
       font-size: 0.82rem;
       margin-top: 38px;
     }
+    .tools-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 14px 0 0;
+    }
+    .tool-chip {
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 800;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.42);
+      color: #e0f2fe;
+      transition: transform 0.15s ease;
+    }
+    .tool-chip.gold {
+      background: rgba(245, 158, 11, 0.16);
+      border-color: rgba(245, 158, 11, 0.5);
+      color: #fde68a;
+    }
+    .tool-chip:hover { transform: translateY(-2px); }
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Viral AI, Veo 3.1 & Faceless TikTok Shop OS Hub",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web, Telegram",
+    "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/",
+    "offers": {
+      "@type": "AggregateOffer",
+      "lowPrice": "0",
+      "highPrice": "39",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
 </head>
 <body>
   <div id="webviewAlert" class="webview-alert">
@@ -379,6 +419,11 @@
         <button class="lang-btn" onclick="setMarket('ES')">🇪🇸 España (EUR)</button>
       </div>
     </header>
+    <nav class="tools-nav">
+      <a class="tool-chip" href="./gerador-ganchos-virais.html">⚡ Generador Gratis de Ganchos 3s y Guiones 65s</a>
+      <a class="tool-chip" href="./gerador-prompts-veo3.html">🎬 Constructor Gratis de Prompts Veo 3.1</a>
+      <a class="tool-chip gold" href="./vip.html">👑 Comparar Radar Gratis vs. Club VIP ($119 MXN)</a>
+    </nav>
 
     <section class="hero">
       <div class="pill" id="heroPill">🟢 AMOSTRAS EM PDF + CLUBE VIP MENSAL + PRÉVIAS 100% GRÁTIS</div>

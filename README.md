@@ -3,6 +3,11 @@
 🌐 **Live Interactive Web Hub & Free Profit Calculator (`PT-BR` • `EN-US` • `ES-MX` • `ES-ES`):**  
 👉 **[https://jr-fernando.github.io/viral-ai-tiktok-hub/](https://jr-fernando.github.io/viral-ai-tiktok-hub/)**
 
+### 🛠️ Free Interactive Generators & VIP Membership Comparison (Zero Login)
+- ⚡ **[Free 3-Second Viral Hook & 65s Script Generator](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-ganchos-virais.html)** (`PT-BR` / `EN` / `ES`)
+- 🎬 **[Free Veo 3.1 Fixed-Character DNA Prompt Builder](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-prompts-veo3.html)** (`PT-BR` / `EN` / `ES`)
+- 👑 **[Free Daily Radar vs. Monthly VIP Creators Club (`R$ 9,90+` • `$7/mo` • `MX$ 119` • `7€`)](https://jr-fernando.github.io/viral-ai-tiktok-hub/vip.html)**
+
 Free interactive RPM/margin calculators, **Veo 3.1 & Pixar 3D fixed-character prompt structures**, **Faceless TikTok Creator Rewards subniches**, **TikTok Shop hands-only product frameworks**, and **AI Micro-Services playbooks** — delivered automatically 24/7 on Telegram.
 
 ---

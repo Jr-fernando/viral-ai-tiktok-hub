@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clube VIP Oficial vs. Canal Radar Grátis — Assinatura Mensal & Vitalício no Telegram</title>
+  <meta name="description" content="Compare o Canal Radar Diário Grátis, a Assinatura Clube VIP Mensal (drops toda segunda, quarta e sexta + grupo fechado) e os pacotes Vitalícios no Telegram." />
+  <meta property="og:title" content="👑 Clube VIP Mensal Oficial (Drops Semanais) + Canal Radar Grátis no Telegram" />
+  <meta property="og:description" content="Entre grátis no Canal Radar ou ative sua Assinatura VIP Mensal com liberação automática no Telegram e 20% OFF na renovação." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --bg: #050811; --panel: #0d1426; --border: rgba(255,255,255,0.13);
+      --accent: #10b981; --sky: #38bdf8; --gold: #f59e0b; --text: #f8fafc; --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(900px 500px at 50% -60px, rgba(245,158,11,0.2), transparent 70%), var(--bg);
+      color: var(--text); font-family: 'Inter', system-ui, sans-serif; line-height: 1.55; padding-bottom: 64px;
+    }
+    .wrap { max-width: 1020px; margin: 0 auto; padding: 22px 18px; }
+    .nav {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+      padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 26px;
+    }
+    .nav a { color: #7dd3fc; text-decoration: none; font-weight: 700; font-size: 0.88rem; }
+    .langs { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lbtn {
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: var(--text);
+      padding: 6px 12px; border-radius: 999px; font-weight: 700; font-size: 0.8rem; cursor: pointer;
+    }
+    .lbtn.active { background: var(--gold); color: #111827; border-color: var(--gold); }
+    .hero { text-align: center; margin-bottom: 30px; }
+    .badge {
+      display: inline-block; background: rgba(245,158,11,0.2); border: 1px solid rgba(245,158,11,0.5);
+      color: #fcd34d; padding: 5px 14px; border-radius: 999px; font-size: 0.76rem; font-weight: 900; margin-bottom: 12px;
+    }
+    h1 { font-size: clamp(1.8rem, 4.5vw, 2.75rem); font-weight: 900; margin-bottom: 10px; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); max-width: 700px; margin: 0 auto; font-size: 1rem; }
+    .tiers { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; margin-top: 26px; }
+    .tier {
+      background: var(--panel); border: 1.5px solid var(--border); border-radius: 24px; padding: 24px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 18px;
+    }
+    .tier.featured {
+      border-color: var(--gold);
+      box-shadow: 0 18px 46px rgba(245,158,11,0.2);
+      background: linear-gradient(180deg, rgba(245,158,11,0.1), var(--panel));
+    }
+    .tier-tag { font-size: 0.74rem; font-weight: 900; text-transform: uppercase; color: #fcd34d; margin-bottom: 6px; }
+    .tier h2 { font-size: 1.28rem; font-weight: 900; margin-bottom: 4px; }
+    .price { font-size: 1.75rem; font-weight: 900; color: #34d399; margin: 8px 0; }
+    .tier.featured .price { color: #fbbf24; }
+    ul { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 0.9rem; color: #e2e8f0; }
+    .btn {
+      display: block; text-align: center; text-decoration: none; padding: 14px 16px; border-radius: 14px; font-weight: 900; font-size: 0.94rem;
+    }
+    .btn-free { background: rgba(56,189,248,0.16); border: 1.5px solid #38bdf8; color: #e0f2fe; }
+    .btn-vip { background: linear-gradient(135deg, #f59e0b, #fbbf24); color: #111827; }
+    .btn-life { background: linear-gradient(135deg, #10b981, #059669); color: #ffffff; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <div style="display:flex;gap:14px;flex-wrap:wrap;">
+        <a href="./">← Central 24h & Todos os Bots</a>
+        <a href="./gerador-ganchos-virais.html">⚡ Gerador Ganchos 3s</a>
+        <a href="./gerador-prompts-veo3.html">🎬 Gerador Veo 3.1</a>
+      </div>
+      <div class="langs">
+        <button class="lbtn active" onclick="renderVIP('BR')">🇧🇷 Brasil (BRL)</button>
+        <button class="lbtn" onclick="renderVIP('US')">🇺🇸 USA (USD)</button>
+        <button class="lbtn" onclick="renderVIP('MX')">🇲🇽 México (MXN)</button>
+        <button class="lbtn" onclick="renderVIP('ES')">🇪🇸 España (EUR)</button>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <span class="badge" id="hBadge">🔄 ACESSO AUTOMÁTICO 24H VIA TELEGRAM OFICIAL</span>
+      <h1 id="hTitle">Canal Radar Grátis vs. Clube VIP Mensal Fechado</h1>
+      <p class="sub" id="hSub">Comece de graça no Canal Radar + Playbooks PDF ou assine o Clube VIP Mensal para receber os subnichos, produtos e prompts campeões toda segunda, quarta e sexta.</p>
+    </div>
+
+    <div class="tiers" id="tiersBox"></div>
+  </div>
+
+  <script>
+    const DATA = {
+      BR: {
+        badge: "🔄 LIBERAÇÃO AUTOMÁTICA NO PIX 24H • BRASIL",
+        title: "Canal Radar Grátis vs. Clube VIP Mensal Fechado 🇧🇷",
+        sub: "Comece sem pagar nada no Canal Radar Oficial ou destrave acesso imediato à Comunidade Renda IA & TikTok Virais 🇧🇷 VIP com 20% OFF na renovação.",
+        tiers: [
+          {
+            featured: false, tag: "NÍVEL 1 • ABERTO", name: "📡 Canal Radar Oficial + Amostras PDF", price: "R$ 0 (Grátis)",
+            perks: ["✅ Alertas públicos e prévias no Canal Radar", "✅ Playbooks PDF gratuitos no /start dos 7 bots", "✅ Acesso às 3 calculadoras e geradores web", "✅ Zero cadastro ou cartão"],
+            btnClass: "btn-free", btnTxt: "📡 Entrar no Canal Radar Grátis ▼", url: "https://t.me/RadarRendaViraisBR"
+          },
+          {
+            featured: true, tag: "🔥 MAIS ASSINADO • RECORRÊNCIA VIP", name: "🔄 Clube VIP Mensal Fechado", price: "R$ 9,90 a R$ 14,90 / mês",
+            perks: ["👑 Entrada automática na Comunidade VIP Fechada", "📅 Segunda: 5 Subnichos Dark 1min+ de Alto RPM", "📅 Quarta: Produtos Campeões Sacolinha TikTok Shop", "📅 Sexta: Prompts Veo 3.1 DNA Fixo + Hooks DR 3,5s", "🎁 20% OFF automático para renovar + Suporte VIP"],
+            btnClass: "btn-vip", btnTxt: "👑 Assinar Clube VIP Mensal no Bot ▼", url: "https://t.me/videosviraisiabot?start=vip_page_br"
+          },
+          {
+            featured: false, tag: "NÍVEL 3 • ARSENAL COMPLETO", name: "💎 Pacotes Vitalícios (Pagamento Único)", price: "A partir de R$ 12,90",
+            perks: ["✅ Apps HTML interativos + Planilhas completas", "✅ 30 Efeitos Sonoros SFX 48kHz (-14 LUFS)", "✅ 8 LUTs .CUBE Cinema + 119 Ícones 3D PNG", "✅ Acesso vitalício sem mensalidade"],
+            btnClass: "btn-life", btnTxt: "💎 Ver Planos Vitalícios nos 7 Bots ▼", url: "./"
+          }
+        ]
+      },
+      US: {
+        badge: "🔄 24/7 INSTANT TELEGRAM ACCESS • UNITED STATES & GLOBAL",
+        title: "Free Daily Radar vs. $7/mo Private US VIP Creators Club 🇺🇸",
+        sub: "Start free in our US Radar Channel + PDF Playbooks, or unlock weekly winning TikTok Shop products & Veo 3.1 prompts inside our private VIP group.",
+        tiers: [
+          {
+            featured: false, tag: "TIER 1 • 100% FREE", name: "📡 Free US Daily Radar + Starter PDFs", price: "$0 (Free)",
+            perks: ["✅ Public radar alerts in @USTikTokShopAIRadar", "✅ Free Starter Playbook PDFs via /start", "✅ Free Hook, Veo 3 & Profit Web Calculators", "✅ Instant access — zero signup"],
+            btnClass: "btn-free", btnTxt: "📡 Join Free US Radar Channel ▼", url: "https://t.me/USTikTokShopAIRadar"
+          },
+          {
+            featured: true, tag: "🔥 MOST POPULAR • MONTHLY VIP", name: "🔄 US Monthly VIP Creators Club", price: "$7.00 / month",
+            perks: ["👑 Instant invite to US Faceless Creators 🇺🇸 VIP", "📅 Mondays: 5 Breakout US TikTok Shop Winners", "📅 Wednesdays: 3s Hooks & 22s Hands-Only Scripts", "📅 Fridays: Fresh Veo 3.1 Fixed-Character Prompts", "🎁 Automatic 20% loyalty discount on renewal"],
+            btnClass: "btn-vip", btnTxt: "👑 Join $7/mo US VIP Club in Bot ▼", url: "https://t.me/FacelessTikTokShopBot?start=vip_page_us"
+          },
+          {
+            featured: false, tag: "TIER 3 • ONE-TIME PAY", name: "💎 Lifetime OS Vaults", price: "From $9 one-time",
+            perks: ["✅ 80–100 US Winners CSV + HTML Workstations", "✅ 150 Veo 3.1 Prompts + Free Sample Scripts", "✅ 30 Retention SFX + 8 Cinema .CUBE LUTs", "✅ Pay once, keep forever"],
+            btnClass: "btn-life", btnTxt: "💎 Explore US Lifetime Bots ▼", url: "./en.html"
+          }
+        ]
+      },
+      MX: {
+        badge: "🔄 ACCESO AUTOMÁTICO 24/7 EN TELEGRAM • MÉXICO Y LATAM",
+        title: "Canal Radar Gratis vs. Club VIP Mensual México 🇲🇽",
+        sub: "Empieza gratis en el Canal Radar + Guías PDF o únete a la Comunidad Negocios IA & TikTok México VIP con entregas lunes, miércoles y viernes.",
+        tiers: [
+          {
+            featured: false, tag: "NIVEL 1 • GRATIS", name: "📡 Canal Radar México + Guías PDF", price: "$0 MXN (Gratis)",
+            perks: ["✅ Ideas y alertas en @RadarIngresosIAMexico", "✅ Playbooks PDF gratuitos al enviar /start", "✅ Simulador MXN + Generadores Web Gratis", "✅ Acceso inmediato sin registro"],
+            btnClass: "btn-free", btnTxt: "📡 Entrar al Canal Radar Gratis ▼", url: "https://t.me/RadarIngresosIAMexico"
+          },
+          {
+            featured: true, tag: "🔥 MÁS ELEGIDO • SUSCRIPCIÓN VIP", name: "🔄 Club VIP Mensual México", price: "$119 MXN / mes",
+            perks: ["👑 Acceso inmediato a Comunidad VIP Privada MX", "📅 Lunes: 5 Subnichos Sin Rostro + Guiones 65s", "📅 Miércoles: Ganchos de 3s de Alta Retención", "📅 Viernes: Micro-Servicios IA + Cierres WhatsApp", "🎁 20% de descuento automático al renovar"],
+            btnClass: "btn-vip", btnTxt: "👑 Unirme al Club VIP ($119 MXN) ▼", url: "https://t.me/IngresosTikTokMXBot?start=vip_page_mx"
+          },
+          {
+            featured: false, tag: "NIVEL 3 • PAGO ÚNICO", name: "💎 Paquetes Vitalicios Completos", price: "Desde $149 MXN",
+            perks: ["✅ 80 Subnichos + 50 Micro-Servicios IA completos", "✅ Apps HTML + 30 Efectos SFX + 8 LUTs .CUBE", "✅ Sin pagos mensuales — descarga permanente"],
+            btnClass: "btn-life", btnTxt: "💎 Ver Bots Oficiales México ▼", url: "./mx.html"
+          }
+        ]
+      },
+      ES: {
+        badge: "🔄 ACCESO INMEDIATO 24/7 EN TELEGRAM • ESPAÑA Y EUROPA",
+        title: "Canal Radar Gratis vs. Club VIP Mensual España 🇪🇸",
+        sub: "Recibe el Playbook Oficial Gratis en el Canal Radar o entra en la Comunidad Privada Faceless & IA España VIP por solo 7€/mes.",
+        tiers: [
+          {
+            featured: false, tag: "NIVEL 1 • ABIERTO", name: "📡 Canal Radar España + Playbook PDF", price: "0€ (Gratis)",
+            perks: ["✅ Alertas diarias en @RadarIngresosIAEspana", "✅ Playbook Oficial 9 Págs Gratis en /start", "✅ Calculadora en Euros + Generadores Web", "✅ Sin registro ni tarjeta"],
+            btnClass: "btn-free", btnTxt: "📡 Entrar al Canal Radar España Gratis ▼", url: "https://t.me/RadarIngresosIAEspana"
+          },
+          {
+            featured: true, tag: "🔥 MÁS POPULAR • SUSCRIPCIÓN VIP", name: "🔄 Club VIP Mensual España", price: "7€ / mes",
+            perks: ["👑 Acceso directo a Comunidad Faceless España VIP", "📅 Lunes: 5 Subnichos Europeos Alto RPM (€)", "📅 Miércoles: Guiones 65s y Ganchos 0–3s", "📅 Viernes: Prompts Veo 3.1 ADN Personaje Fijo", "🎁 20% de descuento de fidelidad al renovar"],
+            btnClass: "btn-vip", btnTxt: "👑 Activar Club VIP Mensual (7€) ▼", url: "https://t.me/CanalesFacelessESBot?start=vip_page_es"
+          },
+          {
+            featured: false, tag: "NIVEL 3 • PAGO ÚNICO", name: "💎 Sistema Vitalicio Completo", price: "Desde 9€",
+            perks: ["✅ 80 Subnichos Europa + Workstation HTML", "✅ Pack Completo Prompts Veo 3 + SFX + LUTs", "✅ Pago único con entrega instantánea en nube"],
+            btnClass: "btn-life", btnTxt: "💎 Ver Sistema Vitalicio España ▼", url: "./es.html"
+          }
+        ]
+      }
+    };
+
+    function renderVIP(code) {
+      const d = DATA[code];
+      document.querySelectorAll(".lbtn").forEach((b) => b.classList.toggle("active", b.textContent.includes(code === "BR" ? "Brasil" : code === "US" ? "USA" : code === "MX" ? "México" : "España")));
+      document.getElementById("hBadge").textContent = d.badge;
+      document.getElementById("hTitle").textContent = d.title;
+      document.getElementById("hSub").textContent = d.sub;
+      document.getElementById("tiersBox").innerHTML = d.tiers.map((t) => `
+        <article class="tier ${t.featured ? 'featured' : ''}">
+          <div>
+            <div class="tier-tag">${t.tag}</div>
+            <h2>${t.name}</h2>
+            <div class="price">${t.price}</div>
+            <ul>${t.perks.map((p) => `<li>${p}</li>`).join("")}</ul>
+          </div>
+          <a class="btn ${t.btnClass}" href="${t.url}">${t.btnTxt}</a>
+        </article>
+      `).join("");
+    }
+
+    (function init() {
+      const l = (navigator.language || "pt-BR").toLowerCase();
+      if (l.startsWith("en")) renderVIP("US");
+      else if (l === "es-es") renderVIP("ES");
+      else if (l.startsWith("es")) renderVIP("MX");
+      else renderVIP("BR");
+    })();
+  </script>
+</body>
+</html>

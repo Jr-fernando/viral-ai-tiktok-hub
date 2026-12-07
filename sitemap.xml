@@ -1,23 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://jr-fernando.github.io/viral-ai-tiktok-hub/</loc>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://jr-fernando.github.io/viral-ai-tiktok-hub/veo3-prompts-consistencia.html</loc>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://jr-fernando.github.io/viral-ai-tiktok-hub/tiktok-dark-60-subnichos-rpm.html</loc>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://jr-fernando.github.io/viral-ai-tiktok-hub/us-faceless-tiktok-shop-guide.html</loc>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://jr-fernando.github.io/viral-ai-tiktok-hub/canales-sin-rostro-ia-hispanos.html</loc>
-    <priority>0.9</priority>
-  </url>
+  <url><loc>https://jr-fernando.github.io/viral-ai-tiktok-hub/</loc><priority>1.0</priority></url>
+  <url><loc>https://jr-fernando.github.io/viral-ai-tiktok-hub/en.html</loc><priority>0.95</priority></url>
+  <url><loc>https://jr-fernando.github.io/viral-ai-tiktok-hub/mx.html</loc><priority>0.95</priority></url>
+  <url><loc>https://jr-fernando.github.io/viral-ai-tiktok-hub/es.html</loc><priority>0.95</priority></url>
+  <url><loc>https://jr-fernando.github.io/viral-ai-tiktok-hub/vip.html</loc><priority>0.95</priority></url>
+  <url><loc>https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-ganchos-virais.html</loc><priority>0.95</priority></url>
+  <url><loc>https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-prompts-veo3.html</loc><priority>0.95</priority></url>
+  <url><loc>https://jr-fernando.github.io/viral-ai-tiktok-hub/veo3-prompts-consistencia.html</loc><priority>0.9</priority></url>
+  <url><loc>https://jr-fernando.github.io/viral-ai-tiktok-hub/tiktok-dark-60-subnichos-rpm.html</loc><priority>0.9</priority></url>
+  <url><loc>https://jr-fernando.github.io/viral-ai-tiktok-hub/us-faceless-tiktok-shop-guide.html</loc><priority>0.9</priority></url>
+  <url><loc>https://jr-fernando.github.io/viral-ai-tiktok-hub/canales-sin-rostro-ia-hispanos.html</loc><priority>0.9</priority></url>
+  <url><loc>https://jr-fernando.github.io/viral-ai-tiktok-hub/llms.txt</loc><priority>0.85</priority></url>
 </urlset>
