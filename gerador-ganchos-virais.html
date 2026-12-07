@@ -237,5 +237,68 @@
       else setLang("BR");
     })();
   </script>
+
+  <!-- Telegram Mini App SDK + Viral Share-to-Unlock K-Factor Widget -->
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script>
+    (function initMiniAppAndViralUnlock() {
+      try {
+        if (window.Telegram && window.Telegram.WebApp) {
+          window.Telegram.WebApp.ready();
+          window.Telegram.WebApp.expand();
+        }
+      } catch (e) {}
+
+      window.triggerViralShare = function() {
+        const lang = (navigator.language || "pt-BR").toLowerCase();
+        let shareTarget = "https://phantoms.group/l/radar-br-vip";
+        let shareText = "🔥 Olha esse gerador grátis de Prompts Veo 3.1, Ganchos de 3s e Calculadora TikTok Dark/Shop no Telegram:";
+        if (lang.startsWith("en")) {
+          shareTarget = "https://phantoms.group/l/radar-us-vip";
+          shareText = "🔥 Free US Faceless TikTok Shop & Veo 3.1 Character DNA Generator + Free PDF Playbook:";
+        } else if (lang === "es-es") {
+          shareTarget = "https://phantoms.group/l/radar-es-vip";
+          shareText = "🔥 Generador gratis de Prompts Veo 3.1 y Canales Faceless en Euros + Playbook PDF:";
+        } else if (lang.startsWith("es")) {
+          shareTarget = "https://phantoms.group/l/radar-mx-vip";
+          shareText = "🔥 Simulador y generador gratis para Canales Sin Rostro TikTok y Micro-Servicios IA + Guía PDF:";
+        }
+        const tgShare = "https://t.me/share/url?url=" + encodeURIComponent(shareTarget) + "&text=" + encodeURIComponent(shareText);
+        window.open(tgShare, "_blank");
+        const secret = document.getElementById("viralSecretVault");
+        if (secret) secret.style.display = "block";
+      };
+
+      window.addEventListener("DOMContentLoaded", function() {
+        if (document.getElementById("viralUnlockStrip")) return;
+        const container = document.querySelector(".container, .wrap");
+        if (!container) return;
+        const lang = (navigator.language || "pt-BR").toLowerCase();
+        const isEn = lang.startsWith("en");
+        const isEs = lang.startsWith("es");
+        const box = document.createElement("section");
+        box.id = "viralUnlockStrip";
+        box.style.cssText = "margin-top:22px;background:linear-gradient(135deg,rgba(16,185,129,0.14),rgba(56,189,248,0.14));border:1.5px dashed rgba(52,211,153,0.6);border-radius:20px;padding:20px;text-align:left;";
+        box.innerHTML = `
+          <div style="font-size:0.75rem;font-weight:900;color:#6ee7b7;text-transform:uppercase;margin-bottom:6px;">
+            ${isEn ? "🔓 INSTANT REFERRAL VAULT UNLOCK" : isEs ? "🔓 DESBLOQUEO INSTANTÁNEO DE BÓVEDA EXTRA" : "🔓 DESTRAVE +5 PROMPTS & SUBNICHOS SECRETOS NA HORA"}
+          </div>
+          <h3 style="font-size:1.08rem;font-weight:900;color:#f8fafc;margin-bottom:6px;">
+            ${isEn ? "Share with 1 creator friend on Telegram to unlock the Secret Pixar 3D & High-RPM Bonus!" : isEs ? "¡Comparte con 1 amigo o grupo en Telegram para desbloquear el Bono Secreto Veo 3.1 y Alto RPM!" : "Compartilhe com 1 amigo no Telegram para liberar o Prompt Mestre Pixar 3D + 3 Subnichos Ocultos!"}
+          </h3>
+          <button onclick="triggerViralShare()" style="margin-top:8px;background:linear-gradient(135deg,#38bdf8,#0284c7);color:#fff;border:none;padding:12px 18px;border-radius:12px;font-weight:900;font-size:0.9rem;cursor:pointer;">
+            ${isEn ? "📤 Share on Telegram & Unlock Secret Bonus ▼" : isEs ? "📤 Compartir en Telegram y Desbloquear Bono ▼" : "📤 Compartilhar no Telegram & Liberar Bônus Agora ▼"}
+          </button>
+          <div id="viralSecretVault" style="display:none;margin-top:14px;background:#060b16;border:1px solid rgba(16,185,129,0.45);border-radius:14px;padding:14px;color:#d1fae5;font-size:0.86rem;">
+            <strong>✅ ${isEn ? "SECRET BONUS UNLOCKED:" : isEs ? "BONO SECRETO DESBLOQUEADO:" : "BÔNUS SECRETO LIBERADO:"}</strong><br/>
+            • <strong>Veo 3.1 Master Anchor:</strong> <code>{"visual_engine":"3D Pixar stylized cinema, subsurface scattering, 35mm dolly-in","character_dna_anchor":"Tiny brass clockwork owl with glowing amber glass lenses and leather satchel (LOCK exact geometry)","audio":"-14 LUFS crisp mechanical foley"}</code><br/>
+            • <strong>High-RPM Angle:</strong> 65s Contrast Micro-Doc ("1995 vs 2026 Purchasing Power / Hidden Engineering") — 74%+ retention to second 65!
+          </div>
+        `;
+        container.appendChild(box);
+      });
+    })();
+  </script>
+
 </body>
 </html>
