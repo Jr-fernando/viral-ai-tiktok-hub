@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>US Faceless TikTok Shop & Veo 3 AI Hub — Free Profit Calculator & Playbooks</title>
-  <meta name="description" content="Simulate your monthly US Faceless TikTok Shop & AI Video revenue and claim Free Starter Playbooks + VIP Club inside Telegram." />
-  <meta property="og:title" content="US Faceless TikTok Shop & Veo 3 AI Hub — Free Profit Calculator & Playbooks" />
-  <meta property="og:description" content="Simulate your monthly US Faceless TikTok Shop & AI Video revenue and claim Free Starter Playbooks + VIP Club inside Telegram." />
+  <title>US Faceless TikTok Shop & Veo 3 AI Hub — Free Calculator, Playbooks & $7/mo VIP Club</title>
+  <meta name="description" content="Simulate your monthly US Faceless TikTok Shop & AI Video revenue and claim Free Starter Playbooks + $7/mo VIP Club inside Telegram." />
+  <meta property="og:title" content="US Faceless TikTok Shop & Veo 3 AI Hub — Free Calculator, Playbooks & $7/mo VIP Club" />
+  <meta property="og:description" content="Simulate your monthly US Faceless TikTok Shop & AI Video revenue and claim Free Starter Playbooks + $7/mo VIP Club inside Telegram." />
   <meta property="og:type" content="website" />
   <style>
     :root {
@@ -95,7 +95,7 @@
     }
     .hero {
       text-align: center;
-      padding: 36px 8px 26px;
+      padding: 36px 8px 22px;
     }
     .pill {
       display: inline-flex;
@@ -127,7 +127,7 @@
     .hero-sub {
       color: var(--muted);
       font-size: 1.04rem;
-      max-width: 700px;
+      max-width: 720px;
       margin: 0 auto 24px;
     }
     .hub-bar {
@@ -135,9 +135,9 @@
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 12px;
       max-width: 780px;
-      margin: 0 auto 30px;
+      margin: 0 auto 22px;
     }
-    .btn-primary, .btn-secondary {
+    .btn-primary, .btn-secondary, .btn-gold {
       display: flex;
       align-items: center;
       justify-content: center;
@@ -146,7 +146,7 @@
       padding: 15px 20px;
       border-radius: 16px;
       font-weight: 800;
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       transition: transform 0.15s ease, box-shadow 0.15s ease;
       cursor: pointer;
     }
@@ -160,8 +160,52 @@
       border: 1.5px solid rgba(56, 189, 248, 0.55);
       color: #e0f2fe;
     }
-    .btn-primary:hover, .btn-secondary:hover {
+    .btn-gold {
+      background: linear-gradient(135deg, #f59e0b, #fbbf24);
+      color: #111827;
+      box-shadow: 0 12px 28px rgba(245, 158, 11, 0.32);
+      white-space: nowrap;
+    }
+    .btn-primary:hover, .btn-secondary:hover, .btn-gold:hover {
       transform: translateY(-2px);
+    }
+    /* VIP Monthly Subscription Strip */
+    .vip-strip {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.14), rgba(16, 185, 129, 0.12));
+      border: 1.5px solid rgba(245, 158, 11, 0.45);
+      border-radius: 22px;
+      padding: 20px 22px;
+      margin-bottom: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .vip-info {
+      flex: 1 1 420px;
+    }
+    .vip-badge {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background: rgba(245, 158, 11, 0.22);
+      color: #fcd34d;
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .vip-info h2 {
+      font-size: 1.16rem;
+      font-weight: 900;
+      margin-bottom: 4px;
+    }
+    .vip-info p {
+      font-size: 0.89rem;
+      color: #cbd5e1;
     }
     /* Interactive Micro-Calculator */
     .calc-box {
@@ -271,13 +315,13 @@
       gap: 10px;
     }
     .tag {
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       font-weight: 800;
       padding: 4px 10px;
       border-radius: 999px;
-      background: rgba(16, 185, 129, 0.15);
-      color: #6ee7b7;
-      border: 1px solid rgba(16, 185, 129, 0.35);
+      background: rgba(245, 158, 11, 0.16);
+      color: #fcd34d;
+      border: 1px solid rgba(245, 158, 11, 0.4);
       white-space: nowrap;
     }
     .card h3 {
@@ -337,10 +381,10 @@
     </header>
 
     <section class="hero">
-      <div class="pill" id="heroPill">🟢 AMOSTRAS EM PDF + PRÉVIAS EM VÍDEO 100% GRÁTIS</div>
+      <div class="pill" id="heroPill">🟢 AMOSTRAS EM PDF + CLUBE VIP MENSAL + PRÉVIAS 100% GRÁTIS</div>
       <h1 id="heroTitle">Escolha Seu Robô 24h & <span>Baixe o Guia Grátis</span> no Telegram</h1>
       <p class="hero-sub" id="heroSub">
-        Estruturas validadas de Canais Dark, TikTok Shop sem estoque, Vídeos Veo 3.1 consistentes e Micro-Serviços de IA com liberação instantânea no chat.
+        Estruturas validadas de Canais Dark, TikTok Shop sem estoque, Vídeos Veo 3.1 consistentes e Clube VIP Mensal com liberação automática no chat.
       </p>
       <div class="hub-bar">
         <a id="radarLink" class="btn-primary" href="https://t.me/RadarRendaViraisBR" onclick="return openTelegram('RadarRendaViraisBR', '')">
@@ -352,6 +396,17 @@
       </div>
     </section>
 
+    <section class="vip-strip">
+      <div class="vip-info">
+        <span class="vip-badge" id="vipBadge">🔄 NOVO • ASSINATURA CLUBE VIP MENSAL COM ENTREGA AUTOMÁTICA</span>
+        <h2 id="vipTitle">Clube VIP Fechado: Subnichos da Semana, Prompts Veo 3 & Produtos Campeões</h2>
+        <p id="vipDesc">Entre na Comunidade VIP Oficial a partir de R$ 9,90/mês (ou destrave Acesso Vitalício) direto dentro de qualquer robô abaixo, com 20% OFF na renovação.</p>
+      </div>
+      <a id="vipCta" class="btn-gold" href="https://t.me/videosviraisiabot?start=webhub_vip" onclick="return openTelegram('videosviraisiabot', 'webhub_vip')">
+        👑 Ativar Minha Assinatura VIP ▼
+      </a>
+    </section>
+
     <section class="calc-box">
       <div class="calc-head">
         <h2 id="calcTitle">🧮 Simulador Instantâneo de Ganhos (Grátis — Sem Cadastro)</h2>
@@ -361,10 +416,10 @@
         <div class="field">
           <label id="lblModel">Modelo de Monetização</label>
           <select id="modelSelect" onchange="runCalc()">
-            <option value="dark">Canais Dark TikTok / Shorts (1min+)</option>
-            <option value="shop">Sacolinha TikTok Shop (Sem Estoque)</option>
-            <option value="ia">Micro-Serviços Rápidos com IA (20 min)</option>
-            <option value="global">Canais / PDFs em Dólar & Euro (5×)</option>
+            <option id="optDark" value="dark">Canais Dark TikTok / Shorts (1min+)</option>
+            <option id="optShop" value="shop">Sacolinha TikTok Shop (Sem Estoque)</option>
+            <option id="optIa" value="ia">Micro-Serviços Rápidos com IA (20 min)</option>
+            <option id="optGlobal" value="global">Canais / PDFs em Dólar & Euro (5×)</option>
           </select>
         </div>
         <div class="field">
@@ -392,168 +447,240 @@
     </div>
     <div class="bots-grid" id="botsGrid"></div>
 
-    <p class="footer-note">
-      Entrega digital 100% automatizada via Telegram Oficial • Prévias e Playbooks PDF gratuitos liberados no comando <code>/start</code>.
+    <p class="footer-note" id="footerNote">
+      Entrega digital 100% automatizada via Telegram Oficial • Prévias gratuitas, Assinatura VIP Mensal e Planos Vitalícios liberados no comando <code>/start</code>.
     </p>
   </div>
 
   <script>
     const MARKETS = {
       BR: {
-        pill: "🟢 AMOSTRAS EM PDF + PRÉVIAS EM VÍDEO 100% GRÁTIS",
+        webviewTip: '⚡ Dica rápida: se estiver abrindo pelo TikTok/Instagram e o botão demorar, toque nos 3 pontinhos (⋯) no topo e escolha "Abrir no navegador" para abrir o Telegram direto!',
+        pill: "🟢 AMOSTRAS EM PDF + CLUBE VIP MENSAL + PRÉVIAS 100% GRÁTIS",
         title: "Escolha Seu Robô 24h & <span>Baixe o Guia Grátis</span> no Telegram",
-        sub: "Estruturas validadas de Canais Dark, TikTok Shop sem estoque, Vídeos Veo 3.1 consistentes e Micro-Serviços de IA com liberação instantânea no PIX.",
+        sub: "Estruturas validadas de Canais Dark, TikTok Shop sem estoque, Vídeos Veo 3.1 consistentes e Clube VIP Mensal com liberação instantânea no PIX.",
         radarHandle: "RadarRendaViraisBR",
         radarBtn: "📡 Entrar no Meu Radar Diário Grátis ▼",
         featuredBot: "Rendaextratiktokbot",
         featuredBtn: "🎁 Baixar Meu Playbook Grátis (PDF) ▼",
-        gridTitle: "🇧🇷 7 Robôs Oficiais no Brasil (Acesso Grátis + Planos no PIX)",
+        vipBadge: "🔄 NOVO • ASSINATURA CLUBE VIP MENSAL COM ENTREGA AUTOMÁTICA",
+        vipTitle: "Clube VIP Brasil: Subnichos da Semana, Prompts Veo 3 & Produtos Campeões",
+        vipDesc: "Acesso imediato à Comunidade Renda IA & TikTok Virais 🇧🇷 VIP a partir de R$ 9,90/mês (ou planos Vitalícios) com 20% OFF automático na renovação.",
+        vipBot: "videosviraisiabot",
+        vipBtn: "👑 Ativar Minha Assinatura VIP ▼",
+        calcTitle: "🧮 Simulador Instantâneo de Ganhos (Grátis — Sem Cadastro)",
+        calcBadge: "Ferramenta Interativa",
+        lblModel: "Modelo de Monetização",
+        optDark: "Canais Dark TikTok / Shorts (1min+)",
+        optShop: "Sacolinha TikTok Shop (Sem Estoque)",
+        optIa: "Micro-Serviços Rápidos com IA (20 min)",
+        optGlobal: "Canais / PDFs em Dólar & Euro (5×)",
+        lblVolume: "Vídeos ou Entregas por Semana",
+        lblAvg: "Média de Views por Vídeo (ou Clientes)",
+        resLabel: "Potencial Estimado Mensal com Estrutura Validada:",
+        calcCtaText: "🔓 Destravar Subnichos & Roteiros no Bot ▼",
+        gridTitle: "🇧🇷 7 Robôs Oficiais no Brasil (Guia Grátis + Clube VIP Mensal ou Vitalício)",
+        footerNote: 'Entrega digital 100% automatizada via Telegram Oficial • Prévias gratuitas, Assinatura VIP Mensal e Planos Vitalícios liberados no comando <code>/start</code>.',
         currencyRate: 1,
         symbol: "R$ ",
         bots: [
           {
+            handle: "videosviraisiabot",
+            name: "Vídeos Virais IA & Veo 3.1 🎬",
+            tag: "🔄 VIP R$ 14,90/mês • Vitalício R$ 17,90",
+            desc: "Crie vídeos cinematográficos e histórias estilo Pixar 3D mantendo o mesmo personagem em todas as cenas.",
+            perks: ["✅ 150 Prompts Veo 3 & Pixar 3D + Lip-Sync", "✅ Clube VIP Mensal com drops semanais", "✅ Playbook Grátis liberado no /start"],
+            cta: "🎁 Baixar Meus Prompts Veo 3 Grátis ▼"
+          },
+          {
             handle: "Rendaextratiktokbot",
             name: "Canais Dark & Cortes Virais 💰",
-            tag: "A partir de R$ 12,90",
+            tag: "🔄 VIP R$ 11,90/mês • Vitalício R$ 12,90",
             desc: "Monte canais dark de 1 min+ sem aparecer e passe limpo na monetização do Creator Rewards.",
-            perks: ["✅ 60+ Subnichos de Alto RPM mapeados", "✅ Gerador de Roteiros de 65s + SFX", "✅ Playbook PDF Grátis liberado no /start"],
+            perks: ["✅ 60+ Subnichos de Alto RPM mapeados", "✅ Clube VIP Mensal + Gerador Roteiros 65s", "✅ Playbook PDF Grátis liberado no /start"],
             cta: "🎁 Baixar Minha Prévia Dark Grátis ▼"
           },
           {
             handle: "Rendatiktokshopbot",
             name: "TikTok Shop & Sacolinha 🛍️",
-            tag: "A partir de R$ 16,90",
+            tag: "🔄 VIP R$ 14,90/mês • Vitalício R$ 16,90",
             desc: "Venda todo dia na Sacolinha sem estoque em casa com amostras grátis e fornecedores 3PL.",
-            perks: ["✅ Radar de 60+ Produtos Campeões", "✅ Scripts prontos p/ pedir Amostras Grátis", "✅ Guia Rápido Grátis liberado no /start"],
+            perks: ["✅ Radar de 60+ Produtos Campeões", "✅ Clube VIP Mensal + Scripts Amostras Grátis", "✅ Guia Rápido Grátis liberado no /start"],
             cta: "🎁 Destravar Guia da Sacolinha Grátis ▼"
-          },
-          {
-            handle: "videosviraisiabot",
-            name: "Vídeos Virais IA & Veo 3.1 🎬",
-            tag: "A partir de R$ 17,90",
-            desc: "Crie vídeos cinematográficos e histórias estilo Pixar 3D mantendo o mesmo personagem em todas as cenas.",
-            perks: ["✅ 150 Prompts Veo 3 & Pixar 3D", "✅ Método DNA de Personagem Fixo + Lip-Sync", "✅ Playbook Grátis liberado no /start"],
-            cta: "🎁 Baixar Meus Prompts Veo 3 Grátis ▼"
           },
           {
             handle: "rendacomiabot",
             name: "50 Micro-Serviços & Agência IA ⚡",
-            tag: "A partir de R$ 14,90",
+            tag: "🔄 VIP R$ 12,90/mês • Vitalício R$ 14,90",
             desc: "Entregue serviços práticos em 20 min usando IA gratuita cobrando de R$ 150 a R$ 490 no PIX.",
-            perks: ["✅ Planilha 50 Micro-Serviços Reais", "✅ App Gerador de Propostas p/ WhatsApp", "✅ 5 Micro-Serviços Grátis no /start"],
+            perks: ["✅ Planilha 50 Micro-Serviços Reais", "✅ Clube VIP Mensal + Gerador Propostas WhatsApp", "✅ 5 Micro-Serviços Grátis no /start"],
             cta: "🎁 Ver Meus 5 Serviços Grátis no Bot ▼"
           },
           {
             handle: "Criativosviraisbot",
             name: "Criativos Virais & Hooks DR ⚡",
-            tag: "A partir de R$ 19,90",
+            tag: "🔄 VIP R$ 14,90/mês • Vitalício R$ 19,90",
             desc: "Transforme anúncios e vídeos curtos em máquinas de cliques nos primeiros 3,5 segundos.",
-            perks: ["✅ Cofre 120+ Hooks DR Validados", "✅ App Matriz 1×5 + 30 SFX 48kHz (-14 LUFS)", "✅ Guia 7 Criativos Grátis no /start"],
+            perks: ["✅ Cofre 120+ Hooks DR Validados", "✅ Clube VIP Mensal + Matriz 1×5 & 30 SFX", "✅ Guia 7 Criativos Grátis no /start"],
             cta: "🎁 Baixar Guia 7 Criativos Grátis ▼"
           },
           {
             handle: "Rendaextrahotbot",
             name: "Influencers IA Realistas 24h 🔥",
-            tag: "A partir de R$ 9,90",
+            tag: "🔄 VIP R$ 9,90/mês • Vitalício R$ 9,90",
             desc: "Crie influenciadoras 100% geradas por IA com textura real de iPhone e funil automático 24h.",
-            perks: ["✅ Construtor DNA Realismo iPhone 26mm", "✅ Roteiros Reels 7s + Stories 30 Dias", "✅ Demonstração Grátis no /start"],
+            perks: ["✅ Construtor DNA Realismo iPhone 26mm", "✅ Clube VIP Mensal + Roteiros Reels & Stories", "✅ Demonstração Grátis no /start"],
             cta: "🎁 Ver Demonstração Grátis no Bot ▼"
           },
           {
             handle: "ExxtraMoneyiabot",
             name: "Arbitragem Global Dólar & Euro 💵",
-            tag: "A partir de R$ 15,90",
+            tag: "🔄 VIP R$ 14,90/mês • Vitalício R$ 15,90",
             desc: "Publique canais faceless e venda PDFs em 5 idiomas morando no Brasil e sacando direto no PIX.",
-            perks: ["✅ 50+ Nichos Tier-1 em Dólar e Euro", "✅ Localizador Cultural 5 Idiomas + Calc", "✅ Guia Renda em Dólar Grátis no /start"],
+            perks: ["✅ 50+ Nichos Tier-1 em Dólar e Euro", "✅ Clube VIP Mensal + Localizador 5 Idiomas", "✅ Guia Renda em Dólar Grátis no /start"],
             cta: "🎁 Baixar Mapa em Dólar Grátis ▼"
           }
         ]
       },
       US: {
-        pill: "🟢 FREE PDF PLAYBOOKS + INSTANT PREVIEWS UNLOCKED",
+        webviewTip: '⚡ Quick tip: opening from TikTok or Instagram? Tap the 3 dots (⋯) at the top-right and select "Open in Browser" for instant 1-tap Telegram launch!',
+        pill: "🟢 FREE PDF PLAYBOOKS + $7/MO VIP CLUB + INSTANT PREVIEWS",
         title: "Pick Your 24/7 AI Bot & <span>Claim Your Free Playbook</span>",
-        sub: "Proven US Faceless TikTok Shop systems & Veo 3.1 consistent character workflows delivered automatically inside Telegram.",
+        sub: "Proven US Faceless TikTok Shop systems, Veo 3.1 consistent character workflows & Monthly VIP Club delivered automatically inside Telegram.",
         radarHandle: "USTikTokShopAIRadar",
         radarBtn: "📡 Join Free US Daily Viral Radar ▼",
         featuredBot: "FacelessTikTokShopBot",
         featuredBtn: "🎁 Claim My Free US Playbook (PDF) ▼",
-        gridTitle: "🇺🇸 Official US Bots (Free Starter PDF + From $9)",
+        vipBadge: "🔄 NEW • MONTHLY VIP CLUB SUBSCRIPTION ($7/MO)",
+        vipTitle: "US Faceless Creators & AI Side Hustles 🇺🇸 VIP Club",
+        vipDesc: "Unlock weekly winning TikTok Shop product drops, fresh Veo 3.1 character prompts & private VIP group access for just $7/mo (20% auto-renewal discount).",
+        vipBot: "FacelessTikTokShopBot",
+        vipBtn: "👑 Join US Monthly VIP Club ($7/mo) ▼",
+        calcTitle: "🧮 Instant Monthly Profit Estimator (Free — No Signup)",
+        calcBadge: "Interactive Calculator",
+        lblModel: "Monetization Model",
+        optDark: "Faceless TikTok / Shorts Channels (1min+)",
+        optShop: "US Faceless TikTok Shop Affiliate (No Inventory)",
+        optIa: "20-Min AI Micro-Services for Local Clients",
+        optGlobal: "Multi-Language Faceless & Digital PDFs",
+        lblVolume: "Videos or Client Deliverables / Week",
+        lblAvg: "Avg Views per Video (or Monthly Clients)",
+        resLabel: "Estimated Monthly Revenue Potential:",
+        calcCtaText: "🔓 Unlock Winning Niches & Scripts in Bot ▼",
+        gridTitle: "🇺🇸 Official US Bots (Free Starter PDF + $7/mo VIP Club or $9 Lifetime)",
+        footerNote: '100% automated Telegram delivery • Free PDF Playbooks, $7/mo VIP Club & Lifetime Vaults unlocked via <code>/start</code>.',
         currencyRate: 0.22,
         symbol: "$",
         bots: [
           {
             handle: "FacelessTikTokShopBot",
             name: "US Faceless TikTok Shop OS 🇺🇸",
-            tag: "Starter $9",
+            tag: "🔄 $7/mo VIP • $9 Lifetime",
             desc: "Sell daily on US TikTok Shop without showing your face or holding inventory.",
-            perks: ["✅ 100 Winning US Products + Margin Calc", "✅ Hands-Only Desk Setup & Free Sample Scripts", "✅ Free Starter Playbook PDF on /start"],
+            perks: ["✅ 100 Winning US Products + Margin Calc", "✅ $7/mo VIP Club: Weekly Product & Hook Drops", "✅ Free Starter Playbook PDF on /start"],
             cta: "🎁 Claim My Free TikTok Shop PDF ▼"
           },
           {
             handle: "AIPromptsIncomeBot",
             name: "AI Prompts & Veo 3 Studio 🤖",
-            tag: "Starter $9",
+            tag: "🔄 $7/mo VIP • $9 Lifetime",
             desc: "Generate viral Veo 3.1 & Pixar-style 3D videos keeping the exact same character DNA across scenes.",
-            perks: ["✅ 150 Veo 3.1 & 3D Cinema Prompts", "✅ Fixed Character DNA + Digital Product Blueprint", "✅ Free Prompt Vault PDF on /start"],
+            perks: ["✅ 150 Veo 3.1 & 3D Cinema Prompts", "✅ $7/mo VIP Club: Weekly Veo 3 Character Drops", "✅ Free Prompt Vault PDF on /start"],
             cta: "🎁 Claim My Free Veo 3 Prompt PDF ▼"
           }
         ]
       },
       MX: {
-        pill: "🟢 PLAYBOOKS PDF GRATIS + CALCULADORAS ABIERTAS 24/7",
+        webviewTip: '⚡ Consejo rápido: si abres desde TikTok o Instagram, toca los 3 puntos (⋯) arriba y elige "Abrir en el navegador" para abrir Telegram al instante.',
+        pill: "🟢 PLAYBOOKS PDF GRATIS + CLUB VIP MENSUAL + CALCULADORAS 24/7",
         title: "Elige Tu Bot 24/7 y <span>Descarga Tu Guía Gratis</span> en Telegram",
-        sub: "Sistemas probados de Canales Sin Rostro en TikTok y Micro-Servicios con IA por WhatsApp para México y LATAM.",
+        sub: "Sistemas probados de Canales Sin Rostro en TikTok, Micro-Servicios IA por WhatsApp y Club VIP Mensual para México y LATAM.",
         radarHandle: "RadarIngresosIAMexico",
         radarBtn: "📡 Entrar a Mi Radar Diario México Gratis ▼",
         featuredBot: "IngresosTikTokMXBot",
         featuredBtn: "🎁 Descargar Mi Playbook Gratis (PDF) ▼",
-        gridTitle: "🇲🇽 Bots Oficiales México & LATAM (Guía Gratis + Desde $149 MXN)",
+        vipBadge: "🔄 NUEVO • SUSCRIPCIÓN CLUB VIP MENSUAL ($119 MXN/MES)",
+        vipTitle: "Comunidad Negocios IA & TikTok México 🇲🇽 VIP",
+        vipDesc: "Recibe subnichos semanales de alto RPM, guiones listos, prompts Veo 3 y acceso inmediato al Grupo VIP Privado por $119 MXN/mes (20% OFF al renovar).",
+        vipBot: "IngresosTikTokMXBot",
+        vipBtn: "👑 Unirme al Club VIP Mensual ($119 MXN) ▼",
+        calcTitle: "🧮 Simulador Instantáneo de Ingresos (Gratis — Sin Registro)",
+        calcBadge: "Calculadora Interactiva",
+        lblModel: "Modelo de Monetización",
+        optDark: "Canales Sin Rostro TikTok / Shorts (1min+)",
+        optShop: "TikTok Shop & Afiliados Sin Inventario",
+        optIa: "Micro-Servicios IA en 20 Min por WhatsApp",
+        optGlobal: "Canales Faceless en Dólares y Euros",
+        lblVolume: "Videos o Entregas por Semana",
+        lblAvg: "Promedio de Vistas por Video (o Clientes)",
+        resLabel: "Potencial Estimado Mensual con Sistema Validado:",
+        calcCtaText: "🔓 Desbloquear Subnichos y Guiones en el Bot ▼",
+        gridTitle: "🇲🇽 Bots Oficiales México & LATAM (Guía Gratis + VIP $119/mes o Vitalicio)",
+        footerNote: 'Entrega digital 100% automatizada en Telegram • Playbooks PDF Gratis, Club VIP Mensual ($119 MXN) y Planes Vitalicios al enviar <code>/start</code>.',
         currencyRate: 3.6,
         symbol: "$",
         bots: [
           {
             handle: "IngresosTikTokMXBot",
             name: "Canales Sin Rostro & TikTok IA 🇲🇽",
-            tag: "Desde $149 MXN",
+            tag: "🔄 VIP $119/mes • Vitalicio $149+",
             desc: "Monetiza canales sin mostrar tu rostro con guiones de 65s listos para pasar limpio en monetización.",
-            perks: ["✅ 80 Subnichos Rentables + Calculadora RPM", "✅ Guiones de 65s + Sonidos de Retención", "✅ Playbook PDF Gratis al enviar /start"],
+            perks: ["✅ 80 Subnichos Rentables + Calculadora RPM", "✅ Club VIP Mensual ($119 MXN) con drops semanales", "✅ Playbook PDF Gratis al enviar /start"],
             cta: "🎁 Descargar Mi Guía Sin Rostro Gratis ▼"
           },
           {
             handle: "NegociosIAMexicoBot",
             name: "Micro-Servicios IA & WhatsApp 💬",
-            tag: "Desde $179 MXN",
+            tag: "🔄 VIP $119/mes • Vitalicio $149+",
             desc: "Entrega micro-servicios prácticos en 20 min con IA gratuita y cierra clientes locales por WhatsApp.",
-            perks: ["✅ 50 Micro-Servicios Rentables en México", "✅ Generador de Propuestas WhatsApp 50/50", "✅ Guía Rápida Gratis al enviar /start"],
+            perks: ["✅ 50 Micro-Servicios Rentables en México", "✅ Club VIP Mensual ($119 MXN) + Scripts WhatsApp", "✅ Guía Rápida Gratis al enviar /start"],
             cta: "🎁 Ver Mis Micro-Servicios Gratis ▼"
           }
         ]
       },
       ES: {
-        pill: "🟢 GUÍA OFICIAL EN PDF + VISTAS PREVIAS 100% GRATIS",
+        webviewTip: '⚡ Consejo rápido: si abres desde TikTok o Instagram, pulsa los 3 puntos (⋯) arriba y elige "Abrir en el navegador" para entrar directo a Telegram.',
+        pill: "🟢 GUÍA OFICIAL PDF + CLUB VIP MENSUAL (7€) + VISTAS PREVIAS GRATIS",
         title: "Activa Tu Sistema IA 24/7 y <span>Recibe Tu Guía Gratis</span>",
-        sub: "Monetiza canales Faceless de 1 min+ en España y Europa con prompts Veo 3 consistentes y entrega inmediata.",
+        sub: "Monetiza canales Faceless de 1 min+ en España y Europa con prompts Veo 3 consistentes, Club VIP Mensual y entrega inmediata.",
         radarHandle: "RadarIngresosIAEspana",
         radarBtn: "📡 Entrar a Mi Radar España Gratis ▼",
         featuredBot: "CanalesFacelessESBot",
         featuredBtn: "🎁 Descargar Mi Guía Gratis (PDF) ▼",
-        gridTitle: "🇪🇸 Sistema Oficial España & Europa (Guía Gratis + Desde 9€)",
+        vipBadge: "🔄 NUEVO • SUSCRIPCIÓN CLUB VIP MENSUAL (7€/MES)",
+        vipTitle: "Comunidad Faceless & IA España 🇪🇸 VIP",
+        vipDesc: "Accede a subnichos europeos de alto RPM cada semana, nuevos prompts Veo 3 y grupo privado VIP por solo 7€/mes (20% de descuento al renovar).",
+        vipBot: "CanalesFacelessESBot",
+        vipBtn: "👑 Activar Club VIP Mensual (7€/mes) ▼",
+        calcTitle: "🧮 Calculadora Instantánea de Ingresos en Euros (Gratis)",
+        calcBadge: "Herramienta Interactiva",
+        lblModel: "Modelo de Monetización",
+        optDark: "Canales Faceless TikTok / Shorts Europa (1min+)",
+        optShop: "TikTok Shop & Afiliación Sin Stock",
+        optIa: "Micro-Servicios IA Rápidos para Negocios",
+        optGlobal: "Canales Multilingües Alto RPM (EUR / USD)",
+        lblVolume: "Vídeos o Entregas por Semana",
+        lblAvg: "Media de Visitas por Vídeo (o Clientes)",
+        resLabel: "Potencial Estimado Mensual en España / Europa:",
+        calcCtaText: "🔓 Desbloquear Subnichos y Guiones en el Bot ▼",
+        gridTitle: "🇪🇸 Sistema Oficial España & Europa (Guía Gratis + VIP 7€/mes o Vitalicio 9€+)",
+        footerNote: 'Entrega digital 100% automatizada vía Telegram Oficial • Guía PDF Gratis, Club VIP Mensual (7€) y Planes Vitalicios con <code>/start</code>.',
         currencyRate: 0.2,
         symbol: "€",
         bots: [
           {
             handle: "CanalesFacelessESBot",
             name: "Canales Faceless & Ingresos IA 🇪🇸",
-            tag: "Desde 9€",
+            tag: "🔄 VIP 7€/mes • Vitalicio 9€+",
             desc: "Crea canales sin rostro de alto RPM en Europa y vídeos Veo 3 manteniendo el mismo personaje.",
-            perks: ["✅ 80 Subnichos Alto RPM España/Europa", "✅ Guiones 65s + Prompts Veo 3 Consistentes", "✅ Playbook Oficial Gratis en /start"],
+            perks: ["✅ 80 Subnichos Alto RPM España/Europa", "✅ Club VIP Mensual (7€/mes) + Prompts Veo 3", "✅ Playbook Oficial Gratis en /start"],
             cta: "🎁 Descargar Mi Playbook Gratis Ahora ▼"
           }
         ]
       }
     };
 
-    let currentMarket = "US"; (function init(){ const ua = navigator.userAgent || ''; if (/TikTok|BytedanceWebview|Instagram|FBAN|FBAV/i.test(ua)) { document.getElementById('webviewAlert').style.display = 'block'; } setMarket('US'); })();
+    let currentMarket = "BR";
 
     function openTelegram(handle, startParam) {
       const q = startParam ? `?start=${encodeURIComponent(startParam)}` : "";
@@ -574,6 +701,7 @@
       document.querySelectorAll(".lang-btn").forEach((b) => {
         b.classList.toggle("active", b.textContent.includes(code === "BR" ? "Brasil" : code === "US" ? "USA" : code === "MX" ? "México" : "España"));
       });
+      document.getElementById("webviewAlert").textContent = m.webviewTip;
       document.getElementById("heroPill").textContent = m.pill;
       document.getElementById("heroTitle").innerHTML = m.title;
       document.getElementById("heroSub").textContent = m.sub;
@@ -588,7 +716,28 @@
       fLink.href = `https://t.me/${m.featuredBot}?start=webhub_${code.toLowerCase()}_hero`;
       fLink.onclick = () => openTelegram(m.featuredBot, `webhub_${code.toLowerCase()}_hero`);
 
+      document.getElementById("vipBadge").textContent = m.vipBadge;
+      document.getElementById("vipTitle").textContent = m.vipTitle;
+      document.getElementById("vipDesc").textContent = m.vipDesc;
+      const vLink = document.getElementById("vipCta");
+      vLink.textContent = m.vipBtn;
+      vLink.href = `https://t.me/${m.vipBot}?start=webhub_${code.toLowerCase()}_vip`;
+      vLink.onclick = () => openTelegram(m.vipBot, `webhub_${code.toLowerCase()}_vip`);
+
+      document.getElementById("calcTitle").textContent = m.calcTitle;
+      document.getElementById("calcBadge").textContent = m.calcBadge;
+      document.getElementById("lblModel").textContent = m.lblModel;
+      document.getElementById("optDark").textContent = m.optDark;
+      document.getElementById("optShop").textContent = m.optShop;
+      document.getElementById("optIa").textContent = m.optIa;
+      document.getElementById("optGlobal").textContent = m.optGlobal;
+      document.getElementById("lblVolume").textContent = m.lblVolume;
+      document.getElementById("lblAvg").textContent = m.lblAvg;
+      document.getElementById("resLabel").textContent = m.resLabel;
+      document.getElementById("calcCta").textContent = m.calcCtaText;
+
       document.getElementById("gridTitle").textContent = m.gridTitle;
+      document.getElementById("footerNote").innerHTML = m.footerNote;
 
       const grid = document.getElementById("botsGrid");
       grid.innerHTML = m.bots
@@ -655,6 +804,21 @@
       calcCta.href = `https://t.me/${targetBot}?start=webhub_${currentMarket.toLowerCase()}_calc`;
       calcCta.onclick = () => openTelegram(targetBot, `webhub_${currentMarket.toLowerCase()}_calc`);
     }
+
+    (function initHub() {
+      const ua = navigator.userAgent || "";
+      if (/TikTok|BytedanceWebview|Instagram|FBAN|FBAV/i.test(ua)) {
+        document.getElementById("webviewAlert").style.display = "block";
+      }
+      const params = new URLSearchParams(window.location.search);
+      const forced = (params.get("m") || "").toUpperCase();
+      if (MARKETS[forced]) {
+        setMarket(forced);
+        return;
+      }
+      const lang = (navigator.language || "pt-BR").toLowerCase();
+      setMarket("US");
+    })();
   </script>
 </body>
 </html>
