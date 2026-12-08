@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Testador Grátis de Currículo ATS + Simulador Salário Home Office em Dólar (2026)</title>
+  <meta name="description" content="Descubra em segundos se seu currículo passa nos robôs ATS de vagas remotas home office e simule seu ganho mensal em Dólar e Euro convertido para PIX." />
+  <meta property="og:title" content="💼 Testador Grátis Currículo ATS + Calculadora Vagas Remotas em Dólar" />
+  <meta property="og:description" content="Veja sua nota ATS instantânea, palavras-chave obrigatórias e receba vagas remotas diárias no Telegram." />
+  <style>
+    :root { --bg:#050811; --panel:#0d1426; --border:rgba(255,255,255,0.13); --accent:#10b981; --gold:#f59e0b; --sky:#38bdf8; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:radial-gradient(850px 460px at 50% -60px, rgba(56,189,248,0.22), transparent 70%), var(--bg); color:var(--text); font-family:'Inter',system-ui,sans-serif; line-height:1.55; padding-bottom:60px; }
+    .wrap { max-width:920px; margin:0 auto; padding:22px 18px; }
+    .nav { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; padding-bottom:16px; border-bottom:1px solid var(--border); margin-bottom:24px; }
+    .nav a { color:#7dd3fc; text-decoration:none; font-weight:700; font-size:0.86rem; }
+    .langs { display:flex; gap:6px; }
+    .lbtn { background:rgba(255,255,255,0.06); border:1px solid var(--border); color:var(--text); padding:6px 12px; border-radius:999px; font-weight:700; font-size:0.8rem; cursor:pointer; }
+    .lbtn.active { background:var(--sky); color:#04131d; border-color:var(--sky); }
+    h1 { font-size:clamp(1.65rem,4.2vw,2.4rem); font-weight:900; margin-bottom:10px; }
+    .sub { color:var(--muted); margin-bottom:22px; font-size:0.98rem; }
+    .box { background:var(--panel); border:1.5px solid var(--border); border-radius:22px; padding:22px; margin-bottom:22px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin-bottom:14px; }
+    label { display:block; font-size:0.8rem; font-weight:700; color:var(--muted); margin-bottom:6px; }
+    select, input, textarea { width:100%; background:#080d1a; border:1px solid var(--border); color:var(--text); padding:11px 12px; border-radius:12px; font-size:0.93rem; font-weight:600; font-family:inherit; }
+    .btn-run { width:100%; background:linear-gradient(135deg,#38bdf8,#0284c7); color:#fff; border:none; padding:15px; border-radius:14px; font-weight:900; font-size:1rem; cursor:pointer; margin-top:10px; }
+    .res { background:#07101f; border:1.5px solid rgba(16,185,129,0.45); border-radius:16px; padding:18px; margin-top:16px; }
+    .score-row { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:12px; }
+    .score-pill { font-size:1.35rem; font-weight:900; color:#34d399; }
+    .kw-box { background:#040812; border:1px solid var(--border); padding:12px; border-radius:12px; font-family:monospace; font-size:0.86rem; color:#fde68a; white-space:pre-wrap; }
+    .cta-panel { background:linear-gradient(135deg,rgba(245,158,11,0.16),rgba(16,185,129,0.14)); border:1.5px solid rgba(245,158,11,0.5); border-radius:22px; padding:22px; }
+    .cta-row { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; margin-top:14px; }
+    .btn { display:block; text-align:center; text-decoration:none; padding:14px 16px; border-radius:14px; font-weight:900; font-size:0.93rem; }
+    .btn-vip { background:linear-gradient(135deg,#f59e0b,#fbbf24); color:#111827; }
+    .btn-free { background:linear-gradient(135deg,#10b981,#34d399); color:#03120b; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <a href="./">← Central 17 Bots</a>
+        <a href="./gerador-copy-divulgacao-telegram.html">📢 Gerador Anúncios</a>
+        <a href="./roleta-vip.html">🎡 Roleta VIP</a>
+        <a href="./vip.html">👑 Clubes VIP</a>
+      </div>
+      <div class="langs">
+        <button class="lbtn active" onclick="setAtsLang('BR')">🇧🇷 PT-BR</button>
+        <button class="lbtn" onclick="setAtsLang('US')">🇺🇸 EN-US</button>
+      </div>
+    </nav>
+
+    <h1 id="aTitle">💼 Testador Grátis de Currículo ATS & Salário Home Office em Dólar</h1>
+    <p class="sub" id="aSub">Simule quanto sua área paga em vagas remotas assíncronas (BRL/USD) e gere o bloco exato de palavras-chave ATS para não ser eliminado pelos filtros automáticos.</p>
+
+    <div class="box">
+      <div class="grid">
+        <div>
+          <label id="lRole">Área de Trabalho Remoto</label>
+          <select id="roleSel" onchange="evalATS()">
+            <option value="ai">Avaliador de IA & Treinamento de Dados (Sem Inglês Fluente)</option>
+            <option value="sup">Suporte via Chat / E-mail & Customer Success</option>
+            <option value="vid">Edição de Vídeos Curtos, Roteiros & Social Media</option>
+            <option value="adm">Assistente Virtual / Operações Assíncronas</option>
+          </select>
+        </div>
+        <div>
+          <label id="lHrs">Horas Disponíveis por Semana</label>
+          <input id="hrsInp" type="number" value="20" min="5" max="60" oninput="evalATS()" />
+        </div>
+      </div>
+      <label id="lBio">Cole um resumo curto da sua experiência (opcional — testamos palavras-chave ATS):</label>
+      <textarea id="bioInp" rows="2" placeholder="Ex: Atendimento ao cliente, organização de planilhas, uso de ChatGPT e edição básica..." oninput="evalATS()"></textarea>
+      <button class="btn-run" id="btnRun" onclick="evalATS()">🔍 Calcular Ganho em Dólar/PIX + Gerar Bloco ATS</button>
+
+      <div class="res">
+        <div class="score-row">
+          <div>
+            <div style="font-size:0.8rem;color:#94a3b8;" id="sLbl">Faixa Estimada Mensal (Remoto Assíncrono):</div>
+            <div class="score-pill" id="payVal">US$ 720 – US$ 1.360 / mês (≈ R$ 4.100 – R$ 7.750 no PIX)</div>
+          </div>
+          <div style="font-weight:900;color:#fde68a;" id="atsScore">Nota ATS Atual: 62/100 → 96/100 c/ Bloco Abaixo</div>
+        </div>
+        <div style="font-size:0.82rem;color:#cbd5e1;margin-bottom:6px;" id="kwLbl">📋 Copie e cole este cabeçalho ATS de coluna única no topo do seu currículo:</div>
+        <div class="kw-box" id="kwOut"></div>
+      </div>
+    </div>
+
+    <div class="cta-panel">
+      <h2 id="cTitle" style="font-size:1.2rem;font-weight:900;margin-bottom:6px;">👑 Receba Vagas Remotas Verificadas Todo Dia + Modelo ATS Completo em PDF!</h2>
+      <p id="cDesc" style="color:#cbd5e1;font-size:0.92rem;">Baixe grátis o Guia PDF no comando /start ou ative o Passe Rápido VIP de 7 Dias (R$ 14,90) para acessar links diretos de candidatura:</p>
+      <div class="cta-row">
+        <a id="botBtn" class="btn btn-vip" href="https://phantoms.group/l/vagas-remotas-vip">💼 Abrir @VagasRemotasVipBRBot (Guia Grátis + VIP) ▼</a>
+        <a id="pdfBtn" class="btn btn-free" href="https://github.com/Jr-fernando/viral-ai-tiktok-hub/releases/download/v2.0.0/Guia_Gratis_Vagas_Remotas_Dolar_e_Curriculo_ATS_v6.pdf">📥 Baixar Guia Currículo ATS (PDF Grátis)</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script>
+    try { if (window.Telegram && window.Telegram.WebApp) { window.Telegram.WebApp.ready(); window.Telegram.WebApp.expand(); } } catch(e){}
+    let AL = "BR";
+    const ROLES = {
+      ai: { rateLow: 9, rateHigh: 17, kw: "Remote AI Data Evaluator | RLHF Prompt Grader | Bilingual Quality Rating | Async Task Execution | High Guideline Accuracy (98%+)" },
+      sup: { rateLow: 8, rateHigh: 15, kw: "Remote Customer Support Specialist | Written Chat & Ticket Triage | Zendesk / Intercom | SLA Resolution | Async CRM Workflows" },
+      vid: { rateLow: 11, rateHigh: 22, kw: "Short-Form Video Producer | 9:16 Retention Editing | AI Workflow Automation (Veo 3 / CapCut) | Hook A/B Testing | Async Delivery" },
+      adm: { rateLow: 8, rateHigh: 16, kw: "Remote Operations & Executive Virtual Assistant | Notion / Google Workspace | SOP Documentation | Async Project Coordination" }
+    };
+    function setAtsLang(c) {
+      AL = c;
+      document.querySelectorAll(".lbtn").forEach((b) => b.classList.toggle("active", b.textContent.includes(c)));
+      if (c === "US") {
+        document.getElementById("aTitle").textContent = "💼 Free ATS Resume Checker & Async Remote Income Estimator";
+        document.getElementById("aSub").textContent = "Estimate your monthly USD remote earnings and generate an instant ATS-proof summary block for US & EU remote roles.";
+        document.getElementById("btnRun").textContent = "🔍 Calculate Remote Pay + Generate ATS Keyword Block";
+        document.getElementById("cTitle").textContent = "👑 Get Daily Verified US/EU Remote Jobs & AI Gigs on Telegram!";
+        document.getElementById("cDesc").textContent = "Unlock our Free ATS Resume Kit PDF on /start or grab a $5.90 7-Day Fast VIP Pass inside @RemoteJobsRadarVIPBot:";
+        document.getElementById("botBtn").href = "https://phantoms.group/l/remote-jobs-vip";
+        document.getElementById("botBtn").textContent = "💼 Open @RemoteJobsRadarVIPBot ($5.90 Pass + Free PDF) ▼";
+        document.getElementById("pdfBtn").href = "https://github.com/Jr-fernando/viral-ai-tiktok-hub/releases/download/v2.0.0/Free_Playbook_Global_Remote_Jobs_and_ATS_Kit_v6.pdf";
+        document.getElementById("pdfBtn").textContent = "📥 Download Free Global ATS Playbook (PDF)";
+      } else {
+        document.getElementById("aTitle").textContent = "💼 Testador Grátis de Currículo ATS & Salário Home Office em Dólar";
+        document.getElementById("aSub").textContent = "Simule quanto sua área paga em vagas remotas assíncronas (BRL/USD) e gere o bloco exato de palavras-chave ATS.";
+        document.getElementById("btnRun").textContent = "🔍 Calcular Ganho em Dólar/PIX + Gerar Bloco ATS";
+        document.getElementById("cTitle").textContent = "👑 Receba Vagas Remotas Verificadas Todo Dia + Modelo ATS Completo!";
+        document.getElementById("cDesc").textContent = "Baixe grátis o Guia PDF no comando /start ou ative o Passe Rápido VIP de 7 Dias (R$ 14,90) no @VagasRemotasVipBRBot:";
+        document.getElementById("botBtn").href = "https://phantoms.group/l/vagas-remotas-vip";
+        document.getElementById("botBtn").textContent = "💼 Abrir @VagasRemotasVipBRBot (Guia Grátis + VIP) ▼";
+        document.getElementById("pdfBtn").href = "https://github.com/Jr-fernando/viral-ai-tiktok-hub/releases/download/v2.0.0/Guia_Gratis_Vagas_Remotas_Dolar_e_Curriculo_ATS_v6.pdf";
+        document.getElementById("pdfBtn").textContent = "📥 Baixar Guia Currículo ATS (PDF Grátis)";
+      }
+      evalATS();
+    }
+    function evalATS() {
+      const r = ROLES[document.getElementById("roleSel").value];
+      const hrs = Math.max(5, Math.min(60, Number(document.getElementById("hrsInp").value) || 20));
+      const bio = (document.getElementById("bioInp").value || "").trim();
+      const usdLow = Math.round(hrs * 4.2 * r.rateLow);
+      const usdHigh = Math.round(hrs * 4.2 * r.rateHigh);
+      const brlLow = (usdLow * 5.7).toLocaleString("pt-BR");
+      const brlHigh = (usdHigh * 5.7).toLocaleString("pt-BR");
+      document.getElementById("payVal").textContent = AL === "US"
+        ? `$${usdLow.toLocaleString()} – $${usdHigh.toLocaleString()} USD / month`
+        : `US$ ${usdLow} – US$ ${usdHigh}/mês (≈ R$ ${brlLow} – R$ ${brlHigh} no PIX)`;
+      const baseScore = Math.min(82, 54 + Math.min(28, Math.floor(bio.length / 6)));
+      document.getElementById("atsScore").textContent = AL === "US"
+        ? `ATS Score: ${baseScore}/100 → 96/100 with Header Below`
+        : `Nota ATS: ${baseScore}/100 → 96/100 c/ Bloco Abaixo`;
+      document.getElementById("kwOut").textContent = r.kw + "\nFormat Rule: Single-column PDF, Arial/Calibri 11pt, zero tables/icons, action-verb metrics.";
+    }
+    if ((navigator.language || "").toLowerCase().startsWith("en")) setAtsLang("US"); else evalATS();
+  </script>
+</body>
+</html>

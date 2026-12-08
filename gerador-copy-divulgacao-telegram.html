@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gerador Grátis de Copy & Anúncios para Grupos de Telegram e WhatsApp (Alta CTR)</title>
+  <meta name="description" content="Crie gratuitamente 3 modelos de anúncios magnéticos para divulgar seu link, loja Shopee/TikTok, canal ou bot em grupos de Telegram e WhatsApp + Disparo Automático 24h." />
+  <meta property="og:title" content="📢 Gerador Grátis de Anúncios Magnéticos p/ Telegram & WhatsApp" />
+  <meta property="og:description" content="Gere 3 textos prontos de alta conversão em 1 clique e impulsione seu link 24h na rede Divulga Turbo." />
+  <style>
+    :root { --bg:#050811; --panel:#0d1426; --border:rgba(255,255,255,0.13); --accent:#10b981; --gold:#f59e0b; --sky:#38bdf8; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:radial-gradient(850px 460px at 50% -60px, rgba(245,158,11,0.22), transparent 70%), var(--bg); color:var(--text); font-family:'Inter',system-ui,sans-serif; line-height:1.55; padding-bottom:60px; }
+    .wrap { max-width:920px; margin:0 auto; padding:22px 18px; }
+    .nav { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; padding-bottom:16px; border-bottom:1px solid var(--border); margin-bottom:24px; }
+    .nav a { color:#7dd3fc; text-decoration:none; font-weight:700; font-size:0.86rem; }
+    .langs { display:flex; gap:6px; }
+    .lbtn { background:rgba(255,255,255,0.06); border:1px solid var(--border); color:var(--text); padding:6px 12px; border-radius:999px; font-weight:700; font-size:0.8rem; cursor:pointer; }
+    .lbtn.active { background:var(--gold); color:#111827; border-color:var(--gold); }
+    h1 { font-size:clamp(1.65rem,4.2vw,2.4rem); font-weight:900; margin-bottom:10px; }
+    .sub { color:var(--muted); margin-bottom:22px; font-size:0.98rem; }
+    .box { background:var(--panel); border:1.5px solid var(--border); border-radius:22px; padding:22px; margin-bottom:22px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin-bottom:14px; }
+    label { display:block; font-size:0.8rem; font-weight:700; color:var(--muted); margin-bottom:6px; }
+    input { width:100%; background:#080d1a; border:1px solid var(--border); color:var(--text); padding:11px 12px; border-radius:12px; font-size:0.93rem; font-weight:600; }
+    .ad-card { background:#070c18; border:1px solid rgba(245,158,11,0.4); border-radius:16px; padding:16px; margin-top:14px; }
+    .ad-card h3 { font-size:0.88rem; color:#fcd34d; margin-bottom:6px; }
+    pre { white-space:pre-wrap; font-family:inherit; font-size:0.93rem; color:#f1f5f9; }
+    .cbtn { margin-top:10px; background:rgba(245,158,11,0.18); border:1px solid rgba(245,158,11,0.5); color:#fef3c7; padding:6px 12px; border-radius:8px; font-weight:800; font-size:0.8rem; cursor:pointer; }
+    .b2b-panel { background:linear-gradient(135deg,rgba(245,158,11,0.2),rgba(16,185,129,0.15)); border:2px solid #f59e0b; border-radius:22px; padding:22px; }
+    .cta-row { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; margin-top:14px; }
+    .btn { display:block; text-align:center; text-decoration:none; padding:14px 16px; border-radius:14px; font-weight:900; font-size:0.93rem; }
+    .btn-gold { background:linear-gradient(135deg,#f59e0b,#fbbf24); color:#111827; }
+    .btn-green { background:linear-gradient(135deg,#10b981,#34d399); color:#03120b; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <a href="./">← Central 17 Bots</a>
+        <a href="./testador-curriculo-ats-remoto.html">💼 Testador ATS Remoto</a>
+        <a href="./gerador-ganchos-virais.html">⚡ Ganchos 3s</a>
+        <a href="./roleta-vip.html">🎡 Roleta VIP</a>
+      </div>
+      <div class="langs">
+        <button class="lbtn active" onclick="setAdLang('BR')">🇧🇷 PT-BR</button>
+        <button class="lbtn" onclick="setAdLang('US')">🇺🇸 EN-US</button>
+      </div>
+    </nav>
+
+    <h1 id="dTitle">📢 Gerador Grátis de Anúncio Magnético p/ Telegram & WhatsApp</h1>
+    <p class="sub" id="dSub">Gere 3 copies prontas com estrutura de Resposta Direta (Gancho + Benefício + CTA em 1ª Pessoa) para divulgar seu produto, bot, loja ou grupo.</p>
+
+    <div class="box">
+      <div class="grid">
+        <div>
+          <label id="lOffer">Nome da Sua Oferta / Produto / Canal</label>
+          <input id="offerInp" type="text" value="Pack de Prompts & Ferramentas IA" oninput="genAds()" />
+        </div>
+        <div>
+          <label id="lBenefit">Principal Benefício ou Isca Grátis</label>
+          <input id="benInp" type="text" value="amostra grátis liberada na hora + acesso vitalício barato" oninput="genAds()" />
+        </div>
+        <div>
+          <label id="lLink">Seu Link ou @username</label>
+          <input id="lnkInp" type="text" value="https://t.me/SeuBotOuCanal" oninput="genAds()" />
+        </div>
+      </div>
+      <div id="adsOut"></div>
+    </div>
+
+    <div class="b2b-panel">
+      <h2 id="bTitle" style="font-size:1.22rem;font-weight:900;margin-bottom:6px;">🚀 Cansado de Postar Manualmente? Deixe o Divulga Turbo Disparar por Você 24h!</h2>
+      <p id="bDesc" style="color:#e2e8f0;font-size:0.93rem;">Coloque seu anúncio acima rodando automaticamente na nossa rede segmentada de grupos e vitrines a partir de <strong>R$ 20 (Impulso 24h Express)</strong> até planos Semanais e Mensais Fixados no Topo:</p>
+      <div class="cta-row">
+        <a id="blastBtn" class="btn btn-gold" href="https://phantoms.group/l/divulga-turbo-br">📢 Ativar Divulga Turbo Agora (A partir de R$ 20) ▼</a>
+        <a id="bugsBtn" class="btn btn-green" href="https://phantoms.group/l/ofertas-cupons-vip">⚡ Anunciar Oferta no Radar Cupons & Bugs ▼</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script>
+    try { if (window.Telegram && window.Telegram.WebApp) { window.Telegram.WebApp.ready(); window.Telegram.WebApp.expand(); } } catch(e){}
+    let DL = "BR";
+    function setAdLang(c) {
+      DL = c;
+      document.querySelectorAll(".lbtn").forEach((b) => b.classList.toggle("active", b.textContent.includes(c)));
+      if (c === "US") {
+        document.getElementById("dTitle").textContent = "📢 Free High-CTR Telegram & WhatsApp Ad Copy Generator";
+        document.getElementById("dSub").textContent = "Generate 3 proven direct-response ad variations for your Telegram bot, channel, SaaS, or affiliate link.";
+        document.getElementById("offerInp").value = "AI Creator Toolkit & Automation Bot";
+        document.getElementById("benInp").value = "free instant starter PDF + 24/7 automated access";
+        document.getElementById("bTitle").textContent = "🚀 Want Hands-Free 24/7 Reach? Book a Self-Serve Promo Blast ($5.90+)!";
+        document.getElementById("bDesc").textContent = "Put your ad directly in front of active Telegram buyers across our multi-group network starting at just $5.90 (24h Express) up to 30-Day Pinned VIP:";
+        document.getElementById("blastBtn").href = "https://phantoms.group/l/global-promoblast";
+        document.getElementById("blastBtn").textContent = "📣 Launch Promo Blast ($5.90 24h Express) ▼";
+        document.getElementById("bugsBtn").href = "https://t.me/USTikTokShopAIRadar";
+        document.getElementById("bugsBtn").textContent = "📡 Join Free US Daily Viral Radar ▼";
+      } else {
+        document.getElementById("dTitle").textContent = "📢 Gerador Grátis de Anúncio Magnético p/ Telegram & WhatsApp";
+        document.getElementById("dSub").textContent = "Gere 3 copies prontas com estrutura de Resposta Direta para divulgar seu produto, bot, loja ou grupo.";
+        document.getElementById("offerInp").value = "Pack de Prompts & Ferramentas IA";
+        document.getElementById("benInp").value = "amostra grátis liberada na hora + acesso vitalício barato";
+        document.getElementById("bTitle").textContent = "🚀 Cansado de Postar Manualmente? Deixe o Divulga Turbo Disparar por Você 24h!";
+        document.getElementById("bDesc").textContent = "Coloque seu anúncio rodando automaticamente na nossa rede de grupos e vitrines a partir de R$ 20 (24h Express) até planos VIP Fixados:";
+        document.getElementById("blastBtn").href = "https://phantoms.group/l/divulga-turbo-br";
+        document.getElementById("blastBtn").textContent = "📢 Ativar Divulga Turbo Agora (A partir de R$ 20) ▼";
+        document.getElementById("bugsBtn").href = "https://phantoms.group/l/ofertas-cupons-vip";
+        document.getElementById("bugsBtn").textContent = "⚡ Anunciar Oferta no Radar Cupons & Bugs ▼";
+      }
+      genAds();
+    }
+    function copyAd(btn, i) {
+      navigator.clipboard.writeText(document.getElementById("ad_" + i).textContent);
+      const old = btn.textContent; btn.textContent = "✅ Copiado!"; setTimeout(() => (btn.textContent = old), 1400);
+    }
+    function genAds() {
+      const o = document.getElementById("offerInp").value.trim() || "Oferta Oficial";
+      const b = document.getElementById("benInp").value.trim() || "acesso imediato";
+      const l = document.getElementById("lnkInp").value.trim() || "https://t.me/";
+      const list = DL === "US"
+        ? [
+            { t: "ANGLE #1 • FREE VALUE LEAD-IN (HIGHEST CTR)", c: `🎁 FREE ACCESS UNLOCKED: ${o}\n\nGrab ${b} right now with zero signup:\n✅ Instant 24/7 automated delivery\n✅ Tested & ready to use in 2 minutes\n\n👇 Tap below to claim yours now:\n👉 ${l}` },
+            { t: "ANGLE #2 • CURIOSITY + SPEED", c: `⚡ Most people still do this manually — here is how ${o} gives you ${b} in seconds:\n\n🔓 Unlock instant access here ▼\n👉 ${l}` }
+          ]
+        : [
+            { t: "MODELO #1 • ISCA DE VALOR GRÁTIS (MAIOR TAXA DE CLIQUE)", c: `🎁 LIBERADO AGORA: ${o}\n\nDestrave ${b} sem precisar de cadastro:\n✅ Entrega 100% automática 24h\n✅ Pronto pra aplicar em menos de 3 minutos\n\n👇 Toque abaixo para liberar seu acesso agora:\n👉 ${l}` },
+            { t: "MODELO #2 • CURIOSIDADE DIRETA & CONTRASTE", c: `⚡ Enquanto a maioria perde horas tentando no manual, o ${o} entrega ${b} na hora!\n\n🔓 Teste gratuitamente aqui embaixo ▼\n👉 ${l}` }
+          ];
+      document.getElementById("adsOut").innerHTML = list.map((x, i) => `
+        <div class="ad-card">
+          <h3>${x.t}</h3>
+          <pre id="ad_${i}">${x.c}</pre>
+          <button class="cbtn" onclick="copyAd(this, ${i})">📋 Copiar Anúncio</button>
+        </div>
+      `).join("");
+    }
+    if ((navigator.language || "").toLowerCase().startsWith("en")) setAdLang("US"); else genAds();
+  </script>
+</body>
+</html>
