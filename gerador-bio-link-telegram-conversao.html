@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Gerador Grátis de Bio Magnética (70 Caracteres) & Post Fixado para Telegram (2026)</title>
+  <meta name="description" content="Crie grátis uma Bio de até 70 caracteres com @bot clicável em 1 toque + Post Fixado de alta conversão para transformar visitantes do perfil do Telegram em vendas 24h." />
+  <link rel="canonical" href="https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-bio-link-telegram-conversao.html" />
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Gerador Grátis de Bio Magnética (70 Caracteres) & Post Fixado para Vender no Telegram 24h", "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-bio-link-telegram-conversao.html", "applicationCategory": "BusinessApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}</script>
+  <style>
+    :root { --bg:#050811; --panel:#0d1426; --border:rgba(255,255,255,0.14); --accent:#10b981; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:radial-gradient(880px 440px at 50% -60px,rgba(16,185,129,0.25),transparent 70%),var(--bg); color:var(--text); font-family:'Inter',system-ui,sans-serif; padding:24px 16px 64px; line-height:1.55; }
+    .wrap { max-width:760px; margin:0 auto; }
+    .nav { display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; padding-bottom:14px; border-bottom:1px solid var(--border); margin-bottom:22px; }
+    .nav a { color:#7dd3fc; text-decoration:none; font-weight:700; font-size:0.86rem; }
+    .card { background:var(--panel); border:1.5px solid var(--border); border-radius:20px; padding:22px; margin-top:18px; }
+    label { display:block; font-weight:800; font-size:0.88rem; margin:12px 0 6px; color:#cbd5e1; }
+    input { width:100%; background:#080d1a; color:#fff; border:1px solid var(--border); padding:11px 13px; border-radius:11px; font-size:0.93rem; }
+    .out { background:rgba(16,185,129,0.12); border:1.5px solid #10b981; border-radius:14px; padding:15px; margin:16px 0; font-family:monospace; font-size:0.94rem; word-break:break-word; }
+    .cnt { font-size:0.8rem; font-weight:800; color:#6ee7b7; margin-bottom:12px; }
+    .btn1 { display:block; text-align:center; text-decoration:none; background:linear-gradient(135deg,#10b981,#34d399); color:#03120b; padding:15px 18px; border-radius:14px; font-weight:900; font-size:1rem; margin-bottom:10px; }
+    .btn2 { display:block; text-align:center; text-decoration:none; background:rgba(56,189,248,0.14); border:1.5px solid #38bdf8; color:#e0f2fe; padding:13px 18px; border-radius:14px; font-weight:800; font-size:0.92rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <a href="./">🏠 Hub Central</a>
+      <a href="./bots/">🤖 Catálogo 17 Bots</a>
+      <a href="./gerador-copy-divulgacao-telegram.html">📢 Gerador Copy</a>
+      <a href="./quiz-renda-ia.html">🎯 Quiz 20s</a>
+    </nav>
+    <h1>⚡ Gerador Grátis de Bio Magnética (Limite 70 Caracteres do Telegram)</h1>
+    <p style="color:#94a3b8;margin-top:8px;">Monte uma Bio que cabe exatamente nos 70 caracteres do Telegram com clique em 1 toque para o seu @bot ou @canal:</p>
+    <div class="card">
+      <label>Promessa curta (ex: Prompts Veo3 & IA):</label>
+      <input id="pTxt" value="Prompts Veo3 & IA" oninput="gen()" />
+      <label>Preço isca / oferta (ex: R$5,90):</label>
+      <input id="pPrice" value="R$5,90" oninput="gen()" />
+      <label>Seu @bot ou @canal (ex: @seu_robo):</label>
+      <input id="pHandle" value="@DivulgaTurboBRBot" oninput="gen()" />
+      <div class="out" id="bioOut"></div>
+      <div class="cnt" id="bioCnt"></div>
+      <a class="btn1" href="https://t.me/DivulgaTurboBRBot?start=tool_bio">🚀 Divulgar Meu @Bot ou Link no Automático 24h (Disparo Teste R$ 9,90) ▼</a>
+      <a class="btn2" href="https://t.me/Criativosviraisbot?start=tool_bio">🎯 Destravar 120+ Ganchos Virais de 3,5s p/ Anúncios (Teste 7d R$ 5,90) ▼</a>
+    </div>
+  </div>
+  <script>
+    function gen() {
+      var t = (document.getElementById('pTxt').value || '').trim();
+      var pr = (document.getElementById('pPrice').value || '').trim();
+      var h = (document.getElementById('pHandle').value || '').trim();
+      if (h && h.charAt(0) !== '@') h = '@' + h;
+      var bio = '🟢 ' + t + ' (' + pr + '): ' + h;
+      document.getElementById('bioOut').textContent = bio;
+      var len = Array.from(bio).length;
+      var el = document.getElementById('bioCnt');
+      el.textContent = len + ' / 70 caracteres ' + (len <= 70 ? '✅ Cabe 100% na Bio do Telegram!' : '⚠️ Reduza ' + (len - 70) + ' caracteres');
+      el.style.color = len <= 70 ? '#6ee7b7' : '#fca5a5';
+    }
+    gen();
+  </script>
+</body>
+</html>
