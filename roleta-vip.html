@@ -111,7 +111,7 @@
       <h2 id="pTitle">🎉 PARABÉNS! BÔNUS DUPLO DESTRAVADO!</h2>
       <p id="pDesc"></p>
       <div class="cta-grid">
-        <a id="claimBtn" class="btn-claim" href="https://phantoms.group/l/radar-br-vip">👑 Resgatar no Robô Oficial Agora ▼</a>
+        <a id="claimBtn" class="btn-claim" href="https://t.me/videosviraisiabot?start=roleta_vip_br">🟢 Resgatar no Robô Oficial (Teste VIP R$ 5,90) ▼</a>
         <a id="radarBtn" class="btn-radar" href="https://t.me/RadarRendaViraisBR">📡 Entrar no Canal Radar Grátis ▼</a>
       </div>
     </div>
@@ -123,12 +123,12 @@
     const RDATA = {
       BR: {
         title: "🎡 Gire Grátis e Destrave Seu Kit Oficial IA & TikTok 🇧🇷",
-        sub: "1 giro gratuito por visitante: ganhe Playbook PDF Grátis + vaga no Clube VIP Mensal (a partir de R$ 9,90 a R$ 14,90/mês) no Telegram.",
+        sub: "1 giro gratuito por visitante: ganhe Playbook PDF Grátis + Passe Teste VIP 7 Dias liberado por R$ 5,90 no Telegram.",
         btn: "🎰 GIRAR ROLETA GRÁTIS AGORA",
-        pTitle: "🎉 PARABÉNS! COMBO VIP + PLAYBOOK PDF LIBERADO!",
-        pDesc: "Você destravou: (1) Playbook PDF Grátis liberado na hora no comando /start + (2) Acesso liberado à Assinatura Clube VIP Mensal (drops toda Seg/Qua/Sex + 20% OFF automático na renovação)!",
-        claimUrl: "https://phantoms.group/l/radar-br-vip",
-        claimTxt: "👑 Resgatar Meu Playbook + Clube VIP no Bot ▼",
+        pTitle: "🎉 PARABÉNS! PLAYBOOK PDF + PASSE TESTE VIP (R$ 5,90) LIBERADO!",
+        pDesc: "Você destravou: (1) Playbook PDF Grátis liberado na hora no comando /start + (2) Passe Teste VIP 7 Dias por apenas R$ 5,90 no PIX (drops toda Seg/Qua/Sex + 20% OFF na renovação)!",
+        claimUrl: "https://t.me/videosviraisiabot?start=roleta_vip_br",
+        claimTxt: "🟢 Resgatar Playbook + Passe Teste R$ 5,90 no Bot ▼",
         radarUrl: "https://t.me/RadarRendaViraisBR",
         radarTxt: "📡 Entrar no Canal Radar Brasil Grátis ▼"
       },
@@ -138,8 +138,8 @@
         btn: "🎰 SPIN FREE BONUS WHEEL NOW",
         pTitle: "🎉 JACKPOT! FREE PLAYBOOK PDF + $7/MO VIP ACCESS UNLOCKED!",
         pDesc: "You unlocked: (1) Free Starter Playbook PDF on /start + (2) Priority invite to US Faceless Creators & AI Side Hustles VIP ($7/mo with Mon/Wed/Fri drops & 20% renewal loyalty discount)!",
-        claimUrl: "https://phantoms.group/l/radar-us-vip",
-        claimTxt: "👑 Claim My Free PDF + $7/mo VIP in Bot ▼",
+        claimUrl: "https://t.me/FacelessTikTokShopBot?start=roleta_vip_us",
+        claimTxt: "🟢 Claim Free PDF + $2.90 7-Day VIP Trial in Bot ▼",
         radarUrl: "https://t.me/USTikTokShopAIRadar",
         radarTxt: "📡 Join Free US Daily Viral Radar ▼"
       },
@@ -149,8 +149,8 @@
         btn: "🎰 GIRAR RULETA GRATIS AHORA",
         pTitle: "🎉 ¡FELICIDADES! PLAYBOOK GRATIS + ACCESO CLUB VIP DESBLOQUEADO!",
         pDesc: "Desbloqueaste: (1) Guía PDF Gratis al enviar /start + (2) Acceso al Club VIP Mensual México ($119 MXN/mes con subnichos y guiones cada semana + 20% OFF al renovar)!",
-        claimUrl: "https://phantoms.group/l/radar-mx-vip",
-        claimTxt: "👑 Reclamar Mi Bono en el Bot Oficial ▼",
+        claimUrl: "https://t.me/IngresosTikTokMXBot?start=roleta_vip_mx",
+        claimTxt: "🟢 Reclamar Guía Gratis + Prueba VIP $49 MXN ▼",
         radarUrl: "https://t.me/RadarIngresosIAMexico",
         radarTxt: "📡 Entrar al Canal Radar México Gratis ▼"
       },
@@ -160,8 +160,8 @@
         btn: "🎰 GIRAR RULETA GRATIS AHORA",
         pTitle: "🎉 ¡ENHORABUENA! PLAYBOOK PDF + INVITACIÓN CLUB VIP (7€) ACTIVADOS!",
         pDesc: "Has desbloqueado: (1) Playbook Oficial 9 Págs Gratis en /start + (2) Acceso a la Comunidad Faceless & IA España VIP (7€/mes con drops semanales + 20% DTO al renovar)!",
-        claimUrl: "https://phantoms.group/l/radar-es-vip",
-        claimTxt: "👑 Reclamar Mi Playbook + Club VIP en el Bot ▼",
+        claimUrl: "https://t.me/CanalesFacelessESBot?start=roleta_vip_es",
+        claimTxt: "🟢 Reclamar Playbook + Prueba VIP 2,90€ ▼",
         radarUrl: "https://t.me/RadarIngresosIAEspana",
         radarTxt: "📡 Entrar al Canal Radar España Gratis ▼"
       }
@@ -215,16 +215,16 @@
 
       window.triggerViralShare = function() {
         const lang = (navigator.language || "pt-BR").toLowerCase();
-        let shareTarget = "https://phantoms.group/l/radar-br-vip";
+        let shareTarget = "https://jr-fernando.github.io/viral-ai-tiktok-hub/";
         let shareText = "🔥 Olha esse gerador grátis de Prompts Veo 3.1, Ganchos de 3s e Calculadora TikTok Dark/Shop no Telegram:";
         if (lang.startsWith("en")) {
-          shareTarget = "https://phantoms.group/l/radar-us-vip";
+          shareTarget = "https://jr-fernando.github.io/viral-ai-tiktok-hub/?m=US";
           shareText = "🔥 Free US Faceless TikTok Shop & Veo 3.1 Character DNA Generator + Free PDF Playbook:";
         } else if (lang === "es-es") {
-          shareTarget = "https://phantoms.group/l/radar-es-vip";
+          shareTarget = "https://jr-fernando.github.io/viral-ai-tiktok-hub/?m=ES";
           shareText = "🔥 Generador gratis de Prompts Veo 3.1 y Canales Faceless en Euros + Playbook PDF:";
         } else if (lang.startsWith("es")) {
-          shareTarget = "https://phantoms.group/l/radar-mx-vip";
+          shareTarget = "https://jr-fernando.github.io/viral-ai-tiktok-hub/?m=MX";
           shareText = "🔥 Simulador y generador gratis para Canales Sin Rostro TikTok y Micro-Servicios IA + Guía PDF:";
         }
         const tgShare = "https://t.me/share/url?url=" + encodeURIComponent(shareTarget) + "&text=" + encodeURIComponent(shareText);
