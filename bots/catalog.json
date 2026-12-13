@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T13:45:00Z",
+  "updated_at": "2026-12-13T16:30:00Z",
   "hub_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub",
   "quiz_20s_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-renda-ia.html",
   "ad_network_sim_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/simulador-alcance-rede-divulgacao-telegram.html",
-  "ad_network_audited_communities": 100,
-  "ad_network_audited_reach": 3360000,
+  "ad_network_audited_communities": 125,
+  "ad_network_audited_reach": 4431000,
   "biolink_url": "https://sharkbot.com.br/b/radar-renda-ia",
   "total_bots": 17,
   "bots": [
@@ -212,7 +212,7 @@
       "handle": "DivulgaTurboBRBot",
       "name": "Divulga Turbo 24h — Anuncie em Grupos & Vitrines",
       "trial": "🟢 1 Disparo Teste Express: R$ 9,90",
-      "desc": "Rede auditada de 100+ grupos abertos e canais gigantes (+3,36 milhões de membros e inscritos) com autoatendimento 24h via PIX.",
+      "desc": "Rede auditada de 125+ grupos abertos e canais gigantes (+4,43 milhões de membros e inscritos) com autoatendimento 24h via PIX.",
       "telegram_direct_url": "https://t.me/DivulgaTurboBRBot?start=catalog_16",
       "landing_page_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/bots/divulga-turbo-grupos-br.html"
     },
@@ -225,7 +225,7 @@
       "handle": "PromoBlastAdsBot",
       "name": "Global Promo Blast — Self-Serve Telegram Ad Network",
       "trial": "🟢 Single Express Test Blast: $2.90",
-      "desc": "Instant 24/7 Telegram ad network booking across 100+ audited communities (3.36M+ reach) for bots, channels, SaaS & digital products + 30 high-CTR templates.",
+      "desc": "Instant 24/7 Telegram ad network booking across 125+ audited communities (4.43M+ reach) for bots, channels, SaaS & digital products + 30 high-CTR templates.",
       "telegram_direct_url": "https://t.me/PromoBlastAdsBot?start=catalog_17",
       "landing_page_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/bots/global-promoblast-ads.html"
     }
