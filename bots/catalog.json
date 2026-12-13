@@ -6,7 +6,7 @@
   "ad_network_audited_communities": 125,
   "ad_network_audited_reach": 4431000,
   "biolink_url": "https://sharkbot.com.br/b/radar-renda-ia",
-  "total_bots": 17,
+  "total_bots": 19,
   "bots": [
     {
       "num": "01",
@@ -228,6 +228,32 @@
       "desc": "Instant 24/7 Telegram ad network booking across 125+ audited communities (4.43M+ reach) for bots, channels, SaaS & digital products + 30 high-CTR templates.",
       "telegram_direct_url": "https://t.me/PromoBlastAdsBot?start=catalog_17",
       "landing_page_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/bots/global-promoblast-ads.html"
+    },
+    {
+      "num": "18",
+      "cat": "video br",
+      "slug": "anima-historias-3d-ia",
+      "currency": "BRL",
+      "price": "9.90",
+      "handle": "AnimaHistoriasTVBot",
+      "name": "AnimaHistórias IA — Packs de Vídeos & Método 3D",
+      "trial": "🍊 Packs de Vídeos & Método 3D com IA",
+      "desc": "Explore packs de vídeos prontos ou aprenda o processo de criação de cenas de historinhas 3D estilizadas com IA.",
+      "telegram_direct_url": "https://t.me/AnimaHistoriasTVBot?start=catalog_18",
+      "landing_page_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/bots/anima-historias-3d-ia.html"
+    },
+    {
+      "num": "19",
+      "cat": "ads agencia br",
+      "slug": "mega-rede-divulgacao-grupos",
+      "currency": "BRL",
+      "price": "9.90",
+      "handle": "MegaRedeAnunciosBot",
+      "name": "Mega Rede — Divulgação 5 a 50+ Comunidades no Telegram",
+      "trial": "🌐 Planos em Rede: a partir de R$ 9,90",
+      "desc": "Consulte e compare planos de divulgação em rede no Telegram para canais, grupos, bots e negócios via PIX 24/7.",
+      "telegram_direct_url": "https://t.me/MegaRedeAnunciosBot?start=catalog_19",
+      "landing_page_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/bots/mega-rede-divulgacao-grupos.html"
     }
   ]
 }

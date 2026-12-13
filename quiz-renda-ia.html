@@ -42,6 +42,8 @@
     <nav class="nav">
       <div style="display:flex;gap:12px;flex-wrap:wrap;">
         <a href="./">← Central Completa</a>
+        <a href="./gerador-historinhas-3d-frutas-ia.html">🍊 Historinhas 3D</a>
+        <a href="./simulador-alcance-rede-divulgacao-telegram.html">📊 Rede 125+ (+4,43M)</a>
         <a href="./roleta-vip.html">🎡 Roleta Bônus</a>
         <a href="./gerador-prompts-veo3.html">🎬 Veo 3.1</a>
         <a href="./vip.html">👑 Clubes VIP</a>
@@ -100,6 +102,7 @@
         q2_video: "2. Qual formato de vídeo sem aparecer mais te atrai?",
         o2_video: [
           { id: "veo3", txt: "🎬 Animações estilo Pixar 3D & Vídeos de Cinema IA mantendo o mesmo personagem (Veo 3.1)" },
+          { id: "anima", txt: "🍊 Historinhas & Novelinhas 3D com IA (Packs de vídeos prontos ou método de criação)" },
           { id: "dark", txt: "💰 Canais Dark de 1 min+ (Mistérios, Curiosidades & Economia com alto RPM)" },
           { id: "shop", txt: "🛍️ Vídeos de 22s mostrando só as mãos na mesa para vender na Sacolinha TikTok Shop sem estoque" }
         ],
@@ -110,6 +113,13 @@
             trial: "🟢 NOVO NO TOPO DO BOT: Ative o Passe Teste VIP de 7 Dias por apenas R$ 5,90 no PIX (ou veja as prévias de 15 segundos de graça no /start)!",
             url: "https://t.me/videosviraisiabot?start=quiz_veo3",
             btn: "🟢 Abrir @videosviraisiabot (Prévias + Teste VIP R$ 5,90) ▼"
+          },
+          anima: {
+            name: "🍊 Robô Ideal: AnimaHistórias IA (@AnimaHistoriasTVBot)",
+            desc: "Quer começar com packs de vídeos prontos ou aprender o método de criação de historinhas 3D com Inteligência Artificial? Veja todas as opções disponíveis direto no menu oficial.",
+            trial: "🍊 DESTAQUE: Consulte os packs de vídeos e o método no bot + teste nosso Gerador 3D Grátis!",
+            url: "https://t.me/AnimaHistoriasTVBot?start=quiz_anima",
+            btn: "🍊 Abrir @AnimaHistoriasTVBot no Telegram Agora ▼"
           },
           dark: {
             name: "💰 Robô Ideal: Canais Dark TikTok 1min+ (@Rendaextratiktokbot)",
@@ -135,9 +145,9 @@
           remoto: {
             name: "💼 Robô Ideal: Radar Vagas Remotas & Dólar VIP (@VagasRemotasVipBRBot)",
             desc: "Alertas diários de trabalho remoto assíncrono no Brasil e em Dólar/Euro + modelo de Currículo ATS que passa nos robôs de triagem.",
-            trial: "🟢 DESTAQUE VERDE NO BOT: Passe Rápido 7 Dias VIP com acesso imediato à Comunidade Vagas em Dólar!",
+            trial: "🟢 DESTAQUE VERDE NO BOT: Passe Rápido 7 Dias VIP por R$ 9,90 no PIX na Comunidade Vagas em Dólar!",
             url: "https://t.me/VagasRemotasVipBRBot?start=quiz_vagas",
-            btn: "🟢 Abrir @VagasRemotasVipBRBot Agora ▼"
+            btn: "🟢 Abrir @VagasRemotasVipBRBot (Passe 7d R$ 9,90) ▼"
           },
           bugs: {
             name: "⚡ Robô Ideal: Sniper Ofertas, Cupons & Bugs (@RadarOfertasCuponsBot)",
@@ -147,11 +157,11 @@
             btn: "🟢 Entrar no @RadarOfertasCuponsBot (Teste R$ 5,90) ▼"
           },
           b2b: {
-            name: "📢 Robô Ideal: Divulga Turbo 24h (@DivulgaTurboBRBot)",
-            desc: "Coloque seu link, bot, loja ou canal rodando automaticamente na nossa rede segmentada de grupos e vitrines.",
-            trial: "🟢 NOVO PLANO DE ENTRADA: Disparo Teste Express liberado por apenas R$ 9,90 no autoatendimento!",
+            name: "📢 Robô Ideal: Divulga Turbo 24h — Rede 125+ Comunidades (@DivulgaTurboBRBot)",
+            desc: "Coloque seu link, bot, loja ou canal rodando na nossa Rede Auditada de 125+ Grupos & Canais Ativos (+4,43 Milhões de membros e inscritos).",
+            trial: "🟢 PLANO DE ENTRADA: 1 Disparo Teste Express liberado por apenas R$ 9,90 no PIX 24h (ou consulte também o @MegaRedeAnunciosBot)!",
             url: "https://t.me/DivulgaTurboBRBot?start=quiz_b2b",
-            btn: "🟢 Ativar Disparo no @DivulgaTurboBRBot (A partir de R$ 9,90) ▼"
+            btn: "🟢 Fazer Disparo Teste R$ 9,90 no @DivulgaTurboBRBot ▼"
           }
         },
         radarUrl: "https://t.me/RadarRendaViraisBR",
@@ -166,7 +176,7 @@
           { id: "us_shop", txt: "🛍️ Earn daily US TikTok Shop affiliate payouts with 22s hands-only desk videos ($0 inventory)" },
           { id: "us_veo", txt: "🎬 Create viral Pixar 3D & Veo 3.1 stories keeping the exact same AI character across scenes" },
           { id: "us_jobs", txt: "💼 Land verified US/EU async remote jobs & flexible AI evaluation gigs" },
-          { id: "us_ads", txt: "📣 Promote my own Telegram bot, SaaS, or offer across active buyer networks ($5.90+)" }
+          { id: "us_ads", txt: "📣 Promote my own Telegram bot, SaaS, or offer across 125+ active communities ($2.90 Test Blast)" }
         ],
         results: {
           us_shop: {
@@ -186,16 +196,16 @@
           us_jobs: {
             name: "💼 Best Match: Remote Jobs & AI Gigs Radar VIP (@RemoteJobsRadarVIPBot)",
             desc: "Daily verified US/EU async remote jobs, AI rater gigs, and single-column ATS resume templates.",
-            trial: "🟢 Fast 7-Day VIP Alerts Pass unlocked inside Telegram!",
+            trial: "🟢 Fast 7-Day VIP Alerts Pass unlocked for just $2.90 inside Telegram!",
             url: "https://t.me/RemoteJobsRadarVIPBot?start=quiz_us_jobs",
-            btn: "🟢 Open @RemoteJobsRadarVIPBot Now ▼"
+            btn: "🟢 Open @RemoteJobsRadarVIPBot ($2.90 7-Day Pass) ▼"
           },
           us_ads: {
-            name: "📣 Best Match: Promo Blast Telegram Ads Hub (@PromoBlastAdsBot)",
-            desc: "Self-serve multi-group & channel ad blasts starting at $5.90 (24h Express) up to 30-Day Pinned VIP.",
-            trial: "🟢 Instant automated booking + 30 High-CTR EN/ES Ad Templates!",
+            name: "📣 Best Match: Promo Blast 125+ Communities (@PromoBlastAdsBot)",
+            desc: "Self-serve multi-group & channel ad blasts across 125+ audited communities (4.43M+ reach) starting with a $2.90 Single Express Test Blast.",
+            trial: "🟢 $2.90 Express Test Blast + 30 High-CTR EN/ES Ad Templates!",
             url: "https://t.me/PromoBlastAdsBot?start=quiz_us_ads",
-            btn: "🟢 Launch @PromoBlastAdsBot ($5.90+) ▼"
+            btn: "🟢 Open @PromoBlastAdsBot ($2.90 Test Blast) ▼"
           }
         },
         radarUrl: "https://t.me/USTikTokShopAIRadar",
