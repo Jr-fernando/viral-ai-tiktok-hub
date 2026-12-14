@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Rotador Inteligente 24h — Acesso Direto aos 19 Bots & Ferramentas Grátis no Telegram</title>
+  <meta name="description" content="Link inteligente blindado para Bio e Redes Sociais: redireciona ou distribui visitantes automaticamente entre os 19 robôs oficiais 24h no Telegram (IA, Frutas Falantes 3D, Divulgação em Rede, TikTok Shop, Vagas e Cupons)." />
+  <link rel="canonical" href="https://jr-fernando.github.io/viral-ai-tiktok-hub/rotador.html" />
+  <meta property="og:title" content="Central Inteligente 24h — Escolha Seu Bot Oficial ou Ferramenta Grátis" />
+  <meta property="og:description" content="Acesso direto em 1 toque: IA & Frutas 3D, Rede de Divulgação Telegram (155+ Chats), TikTok Shop Sem Estoque, Vagas Home Office e Bugs de Preço." />
+  <meta property="og:image" content="https://jr-fernando.github.io/viral-ai-tiktok-hub/assets/campanha/mega_bot.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <style>
+    :root { --bg:#050811; --panel:#0d1426; --border:rgba(255,255,255,0.14); --accent:#10b981; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:radial-gradient(900px 460px at 50% -60px,rgba(16,185,129,0.26),transparent 70%),var(--bg); color:var(--text); font-family:'Inter',system-ui,sans-serif; padding:20px 14px 56px; line-height:1.5; }
+    .wrap { max-width:760px; margin:0 auto; }
+    .badge { display:inline-block; background:rgba(16,185,129,0.18); border:1.5px solid #10b981; color:#6ee7b7; padding:5px 13px; border-radius:999px; font-weight:900; font-size:0.78rem; margin-bottom:10px; }
+    h1 { font-size:clamp(1.4rem,4vw,2rem); font-weight:900; line-height:1.18; margin-bottom:8px; }
+    .sub { color:var(--muted); font-size:0.93rem; margin-bottom:16px; }
+    .spot { background:linear-gradient(135deg,rgba(16,185,129,0.18),rgba(6,182,212,0.14)); border:2px solid #10b981; border-radius:18px; padding:18px; margin-bottom:18px; }
+    .spot-tag { font-size:0.76rem; font-weight:900; color:#6ee7b7; text-transform:uppercase; letter-spacing:0.04em; }
+    .spot h2 { font-size:1.18rem; margin:4px 0 6px; }
+    .spot p { font-size:0.9rem; color:#cbd5e1; margin-bottom:12px; }
+    .btn-go { display:block; text-align:center; text-decoration:none; background:linear-gradient(135deg,#10b981,#34d399); color:#03120b; padding:15px 18px; border-radius:13px; font-weight:900; font-size:1rem; box-shadow:0 10px 24px rgba(16,185,129,0.3); }
+    .btn-next { margin-top:8px; width:100%; cursor:pointer; background:rgba(255,255,255,0.07); color:#e2e8f0; border:1px solid var(--border); padding:10px; border-radius:11px; font-weight:800; font-size:0.84rem; }
+    .tabs { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
+    .tab { cursor:pointer; background:var(--panel); color:#cbd5e1; border:1px solid var(--border); padding:8px 13px; border-radius:999px; font-weight:800; font-size:0.82rem; }
+    .tab.active { background:#10b981; color:#03120b; border-color:#10b981; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:10px; }
+    .card { background:var(--panel); border:1px solid var(--border); border-radius:15px; padding:14px; display:flex; flex-direction:column; justify-content:space-between; }
+    .card h3 { font-size:0.96rem; color:#7dd3fc; margin-bottom:5px; }
+    .card p { font-size:0.84rem; color:var(--muted); margin-bottom:10px; }
+    .card a { display:block; text-align:center; text-decoration:none; background:rgba(56,189,248,0.14); border:1px solid #38bdf8; color:#e0f2fe; padding:9px 12px; border-radius:10px; font-weight:800; font-size:0.84rem; }
+    .tools { margin-top:20px; padding-top:16px; border-top:1px solid var(--border); display:flex; flex-wrap:wrap; gap:8px; }
+    .tools a { color:#6ee7b7; font-size:0.83rem; font-weight:700; text-decoration:none; background:rgba(16,185,129,0.1); padding:7px 11px; border-radius:9px; border:1px solid rgba(16,185,129,0.3); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">⚡ ROTADOR INTELIGENTE 24H • 19 BOTS OFICIAIS + 12 FERRAMENTAS GRÁTIS</span>
+    <h1>Escolha Seu Próximo Passo em 1 Toque</h1>
+    <p class="sub">Sistema organizado de distribuição automática: destaque rotativo balanceado + acesso direto por categoria sem redirecionadores lentos.</p>
+
+    <div class="spot" id="spotBox">
+      <div class="spot-tag" id="spotTag">🎯 DESTAQUE RECOMENDADO AGORA</div>
+      <h2 id="spotTitle">Carregando...</h2>
+      <p id="spotDesc"></p>
+      <a class="btn-go" id="spotBtn" href="https://t.me/RadarRendaViraisBR">Abrir Agora no Telegram →</a>
+      <button class="btn-next" type="button" onclick="rotateNext()">🔄 Sortear Outro Bot Oficial da Frota</button>
+    </div>
+
+    <div class="tabs">
+      <button class="tab active" onclick="filterPool('all', this)">Todos (19)</button>
+      <button class="tab" onclick="filterPool('3d', this)">🍊 IA, Veo 3.1 &amp; Dark</button>
+      <button class="tab" onclick="filterPool('b2b', this)">📡 Divulgação Telegram</button>
+      <button class="tab" onclick="filterPool('renda', this)">🛍️ Shop, Vagas &amp; Cupons</button>
+      <button class="tab" onclick="filterPool('intl', this)">🌍 USD • MXN • EUR</button>
+    </div>
+
+    <div class="grid" id="botGrid"></div>
+
+    <div class="tools">
+      <a href="./quiz-renda-ia.html">🎯 Quiz 20s</a>
+      <a href="./gerador-historinhas-3d-frutas-ia.html">🍊 Gerador Frutas 3D</a>
+      <a href="./simulador-alcance-rede-divulgacao-telegram.html">📊 Simulador Rede 155+ Chats</a>
+      <a href="./gerador-bio-link-telegram-conversao.html">⚡ Gerador Bio 70 Chars</a>
+      <a href="./gerador-prompts-veo3.html">🎬 Construtor Veo 3.1 JSON</a>
+      <a href="./testador-curriculo-ats-remoto.html">💼 Testador Currículo ATS</a>
+    </div>
+  </div>
+
+  <script>
+    var BOTS = [
+      { id:'anima', cat:'3d', m:'br', title:'🍊 AnimaHistórias IA 3D (@AnimaHistoriasTVBot)', desc:'Packs de vídeos prontos e método de criação de historinhas e frutas falantes 3D (cenas ilustrativas; consulte opções no bot).', url:'https://t.me/AnimaHistoriasTVBot?start=rot_18' },
+      { id:'mega', cat:'b2b', m:'b2b', title:'🌐 Mega Rede Telegram (@MegaRedeAnunciosBot)', desc:'Planos de divulgação em rede no Telegram (ecossistema auditado com 155+ comunidades / +5,47M). Consulte planos no bot.', url:'https://t.me/MegaRedeAnunciosBot?start=rot_19' },
+      { id:'divulga', cat:'b2b', m:'b2b', title:'📣 Divulga Turbo 24h (@DivulgaTurboBRBot)', desc:'Vitrines e opções ágeis para divulgar seu canal, grupo, bot ou loja Shopee no Telegram (consulte opções R$ 9,90+ no bot).', url:'https://t.me/DivulgaTurboBRBot?start=rot_16' },
+      { id:'veo3', cat:'3d', m:'br', title:'🎬 Vídeos Virais Veo 3.1 & 3D (@videosviraisiabot)', desc:'150 Prompts Google Veo 3.1 & Pixar 3D com estrutura JSON de mesmo personagem fixo (Teste 7d R$ 5,90).', url:'https://t.me/videosviraisiabot?start=rot_04' },
+      { id:'shop', cat:'renda', m:'br', title:'🛍️ Sacolinha TikTok Shop 22s (@Rendatiktokshopbot)', desc:'Roteiros hands-only de 22s na mesa sem aparecer + scripts de amostras grátis (Teste 7d R$ 5,90).', url:'https://t.me/Rendatiktokshopbot?start=rot_03' },
+      { id:'dark', cat:'3d', m:'br', title:'🌑 Canais Dark TikTok 1min+ (@Rendaextratiktokbot)', desc:'60+ subnichos de alto RPM e roteiros magnéticos de 65 segundos sem mostrar o rosto (Teste 7d R$ 5,90).', url:'https://t.me/Rendaextratiktokbot?start=rot_02' },
+      { id:'hooks', cat:'3d', m:'br', title:'🎯 120+ Ganchos Virais 3,5s (@Criativosviraisbot)', desc:'Cofre de ganchos de resposta direta, Matriz 1×5 para anúncios e 30 SFX -14 LUFS (Teste 7d R$ 5,90).', url:'https://t.me/Criativosviraisbot?start=rot_01' },
+      { id:'cupons', cat:'renda', m:'br', title:'⚡ Sniper Bugs de Preço & Cupons (@RadarOfertasCuponsBot)', desc:'Alertas 24h de erros de precificação, ofertas relâmpago e cupons ocultos (Teste 7d R$ 5,90).', url:'https://t.me/RadarOfertasCuponsBot?start=rot_15' },
+      { id:'whats', cat:'renda', m:'br', title:'💬 50 Micro-Serviços IA WhatsApp (@rendacomiabot)', desc:'Catálogo de 50 entregas rápidas em 20 min com IA gratuita + fechamento PIX (Teste 7d R$ 5,90).', url:'https://t.me/rendacomiabot?start=rot_05' },
+      { id:'vagas', cat:'renda', m:'br', title:'💼 Vagas Home Office BR & Dólar (@VagasRemotasVipBRBot)', desc:'Radar diário de vagas remotas assíncronas + modelo de Currículo ATS (Passe 7d R$ 9,90).', url:'https://t.me/VagasRemotasVipBRBot?start=rot_13' },
+      { id:'hot', cat:'3d', m:'br', title:'📸 Influencers IA Realistas 26mm (@Rendaextrahotbot)', desc:'Textura óptica real de iPhone 26mm f/1.78 sem pele plástica + funil 24h (Teste 7d R$ 5,90).', url:'https://t.me/Rendaextrahotbot?start=rot_06' },
+      { id:'arb', cat:'renda', m:'br', title:'💵 Arbitragem Canais Dólar & Euro (@ExxtraMoneyiabot)', desc:'Canais faceless em 5 idiomas morando no Brasil com conversão para PIX (Teste 7d R$ 5,90).', url:'https://t.me/ExxtraMoneyiabot?start=rot_07' },
+      { id:'pblast', cat:'intl', m:'us', title:'📣 Global Promo Blast (@PromoBlastAdsBot)', desc:'Self-serve Telegram promotion options across 155+ audited communities ($2.90+ options inside bot).', url:'https://t.me/PromoBlastAdsBot?start=rot_17' },
+      { id:'usshop', cat:'intl', m:'us', title:'🇺🇸 US Faceless TikTok Shop (@FacelessTikTokShopBot)', desc:'80+ US impulse winners & 22s hands-only desk demo scripts ($2.90 7-Day VIP Trial).', url:'https://t.me/FacelessTikTokShopBot?start=rot_08' },
+      { id:'usveo', cat:'intl', m:'us', title:'🇺🇸 Veo 3.1 Character DNA (@AIPromptsIncomeBot)', desc:'150 Google Veo 3.1 & Pixar-style 3D prompts with locked JSON Character DNA ($2.90 7-Day Trial).', url:'https://t.me/AIPromptsIncomeBot?start=rot_09' },
+      { id:'usjobs', cat:'intl', m:'us', title:'🇺🇸 US/EU Remote Jobs & AI Gigs (@RemoteJobsRadarVIPBot)', desc:'Verified async remote roles, AI rater gigs & ATS resume template ($2.90 7-Day Pass).', url:'https://t.me/RemoteJobsRadarVIPBot?start=rot_14' },
+      { id:'mxtk', cat:'intl', m:'mx', title:'🇲🇽 Canales Sin Rostro MX (@IngresosTikTokMXBot)', desc:'80 subnichos rentables en TikTok México y guiones de 65 segundos ($49 MXN Prueba 7d).', url:'https://t.me/IngresosTikTokMXBot?start=rot_10' },
+      { id:'mxia', cat:'intl', m:'mx', title:'🇲🇽 50 Micro-Servicios IA MX (@NegociosIAMexicoBot)', desc:'50 servicios rápidos con IA para cerrar clientes por WhatsApp ($49 MXN Prueba 7d).', url:'https://t.me/NegociosIAMexicoBot?start=rot_11' },
+      { id:'esfc', cat:'intl', m:'es', title:'🇪🇸 Canales Faceless España (@CanalesFacelessESBot)', desc:'Subnichos europeos de alto RPM en Euros y prompts Veo 3.1 consistentes (2,90€ Prueba 7d).', url:'https://t.me/CanalesFacelessESBot?start=rot_12' }
+    ];
+
+    var params = new URLSearchParams(window.location.search);
+    var mParam = (params.get('m') || '').toLowerCase();
+    var goDirect = params.get('go') === '1';
+    var activeList = BOTS.slice();
+
+    if (mParam === 'us' || mParam === 'en') activeList = BOTS.filter(function(b){ return b.m === 'us'; });
+    else if (mParam === 'mx') activeList = BOTS.filter(function(b){ return b.m === 'mx'; });
+    else if (mParam === 'es') activeList = BOTS.filter(function(b){ return b.m === 'es'; });
+    else if (mParam === 'b2b') activeList = BOTS.filter(function(b){ return b.cat === 'b2b'; });
+    else if (mParam === '3d') activeList = BOTS.filter(function(b){ return b.cat === '3d'; });
+    else if (mParam === 'br') activeList = BOTS.filter(function(b){ return b.m === 'br' || b.m === 'b2b'; });
+
+    var key = 'rot_idx_' + (mParam || 'all');
+    var idx = parseInt(localStorage.getItem(key) || '-1', 10);
+    idx = (isNaN(idx) ? 0 : idx + 1) % activeList.length;
+    localStorage.setItem(key, String(idx));
+
+    function renderSpot(item) {
+      document.getElementById('spotTitle').textContent = item.title;
+      document.getElementById('spotDesc').textContent = item.desc;
+      document.getElementById('spotBtn').href = item.url;
+    }
+
+    function rotateNext() {
+      idx = (idx + 1) % activeList.length;
+      localStorage.setItem(key, String(idx));
+      renderSpot(activeList[idx]);
+    }
+
+    function filterPool(cat, btn) {
+      document.querySelectorAll('.tab').forEach(function(t){ t.classList.remove('active'); });
+      if (btn) btn.classList.add('active');
+      var list = cat === 'all' ? BOTS : BOTS.filter(function(b){ return b.cat === cat; });
+      var html = '';
+      list.forEach(function(b){
+        html += '<div class="card"><div><h3>' + b.title + '</h3><p>' + b.desc + '</p></div><a href="' + b.url + '">Abrir no Telegram →</a></div>';
+      });
+      document.getElementById('botGrid').innerHTML = html;
+    }
+
+    renderSpot(activeList[idx]);
+    filterPool(mParam === 'us' || mParam === 'mx' || mParam === 'es' ? 'intl' : 'all', document.querySelector('.tab'));
+    if (goDirect && activeList[idx]) {
+      setTimeout(function(){ window.location.href = activeList[idx].url; }, 350);
+    }
+  </script>
+</body>
+</html>
