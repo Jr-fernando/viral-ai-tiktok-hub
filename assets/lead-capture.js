@@ -35,7 +35,7 @@
       modalDesc: 'No email or signup needed. Tap START inside our automated Telegram assistant to claim your free sample right now:'
     };
   } else if (lang.indexOf('es') === 0 || hostPath.indexOf('canales-') !== -1 || hostPath.indexOf('ganar-dinero') !== -1 || path.indexOf('/es.html') !== -1 || path.indexOf('/mx.html') !== -1) {
-    var esBot = (hostPath.indexOf('mexico') !== -1 || path.indexOf('mx') !== -1) ? 'https://t.me/IngresosAIHispanosBot?start=free_es_mx' : 'https://t.me/IngresosIAFacelessBot?start=free_es_eu';
+    var esBot = (hostPath.indexOf('mexico') !== -1 || path.indexOf('mx') !== -1) ? 'https://t.me/IngresosTikTokMXBot?start=free_es_mx' : 'https://t.me/CanalesFacelessESBot?start=free_es_eu';
     cfg = {
       badge: '🆓 PRUEBA GRATIS',
       text: 'Toca INICIAR en nuestro Bot de Telegram y recibe la guía gratis al instante',
@@ -71,11 +71,11 @@
   } else if (hostPath.indexOf('concursos') !== -1) {
     cfg.text = '📚 Gere Flashcards & Revisão 80/20 Grátis com IA no Telegram';
     cfg.botLabel = '📚 Testar Grátis no Bot';
-    cfg.botUrl = 'https://t.me/ConcursoFlashIABot?start=free_edu_v2';
+    cfg.botUrl = 'https://t.me/rendacomiabot?start=free_edu_v2';
   } else if (hostPath.indexOf('macros') !== -1 || hostPath.indexOf('calorias') !== -1) {
     cfg.text = '🥗 Teste Grátis o Coach de Calorias & Macros por Foto IA no Telegram';
     cfg.botLabel = '📸 Testar Grátis no Bot';
-    cfg.botUrl = 'https://t.me/FitFotoCoachBRBot?start=free_fit_v2';
+    cfg.botUrl = 'https://t.me/RadarOfertasCuponsBot?start=free_fit_v2';
   }
 
   var css = document.createElement('style');
