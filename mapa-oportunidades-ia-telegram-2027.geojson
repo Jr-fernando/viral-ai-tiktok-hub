@@ -1,0 +1,155 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "São Paulo - Automação IA 24h & Divulga Turbo",
+        "description": "Secretária Virtual IA 24h (R$ 19,90 PIX) & Divulgação 155+ Grupos — https://t.me/AtendeBotB2BProBot?start=geojson_sp",
+        "url": "https://t.me/AtendeBotB2BProBot?start=geojson_sp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.6333,
+          -23.5505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rio de Janeiro - Divulga Turbo & Shopee",
+        "description": "Divulgação Express no Telegram por R$ 9,90 PIX — https://t.me/DivulgaTurboBRBot?start=geojson_rj",
+        "url": "https://t.me/DivulgaTurboBRBot?start=geojson_rj"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1729,
+          -22.9068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Belo Horizonte - 50 Micro-Serviços IA p/ Google Maps",
+        "description": "50 Micro-Serviços de IA para Negócios Locais — https://t.me/rendacomiabot?start=geojson_bh",
+        "url": "https://t.me/rendacomiabot?start=geojson_bh"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.9345,
+          -19.9167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Curitiba - Vagas Home Office & Avaliador IA Dólar",
+        "description": "Guia Grátis de Vagas Assíncronas em Dólar + ATS — https://t.me/VagasHomeOfficeDolarBot?start=geojson_cwb",
+        "url": "https://t.me/VagasHomeOfficeDolarBot?start=geojson_cwb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.2733,
+          -25.4284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Brasília - Mega Rede 5 a 50+ Grupos Telegram",
+        "description": "Pacotes de Alcance em Massa no Telegram via PIX — https://t.me/MegaRedeAnunciosBot?start=geojson_bsb",
+        "url": "https://t.me/MegaRedeAnunciosBot?start=geojson_bsb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.8919,
+          -15.7975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Salvador & Nordeste - TikTok Shop Sacolinha 22s",
+        "description": "Roteiros 22s & Amostras Grátis TikTok Shop — https://t.me/CentralDivulgaTurboBot?start=geojson_ssa",
+        "url": "https://t.me/CentralDivulgaTurboBot?start=geojson_ssa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.5016,
+          -12.9777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Porto Alegre - Google Veo 3 & Frutas Falantes 3D",
+        "description": "Cenas Ilustrativas 3D & Prompts Veo 3 Personagem Fixo — https://t.me/AnimaHistoriasTVBot?start=geojson_poa",
+        "url": "https://t.me/AnimaHistoriasTVBot?start=geojson_poa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.2177,
+          -30.0346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Miami / USA - Remote AI Gigs & Global PromoBlast",
+        "description": "Async RLHF AI Rater USD Roles & Self-Serve Telegram Ads — https://t.me/RemoteAIGigsUSDVIPBot?start=geojson_us",
+        "url": "https://t.me/RemoteAIGigsUSDVIPBot?start=geojson_us"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1918,
+          25.7617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ciudad de México - Negocios IA & Secretaría WhatsApp",
+        "description": "50 Micro-Servicios con IA y WhatsApp 24h en Español — https://t.me/NegociosIAMexicoBot?start=geojson_mx",
+        "url": "https://t.me/NegociosIAMexicoBot?start=geojson_mx"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1332,
+          19.4326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Madrid / España - Canales Faceless Alto RPM Euros",
+        "description": "Subnichos Europeos de Alto RPM y Prompts Veo 3 — https://t.me/CanalesFacelessESBot?start=geojson_es",
+        "url": "https://t.me/CanalesFacelessESBot?start=geojson_es"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7038,
+          40.4168
+        ]
+      }
+    }
+  ]
+}

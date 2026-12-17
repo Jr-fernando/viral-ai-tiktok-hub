@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Mapa Interativo 2027: Negócios Locais com IA, Divulgação Regional &amp; Vagas Home Office por Cidade</title>
+  <meta name="description" content="Explore no mapa interativo OpenStreetMap os polos de automação para empresas locais, divulgação regional no Telegram, cupons e vagas remotas em dólar (Brasil, EUA, México e Espanha)." />
+  <link rel="canonical" href="https://jr-fernando.github.io/viral-ai-tiktok-hub/mapa-interativo-negocios-locais-ia-vagas-telegram-2027.html" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <style>
+    :root { --bg:#040812; --panel:#0d1629; --border:rgba(255,255,255,0.14); --green:#10b981; --blue:#38bdf8; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--text); font-family:'Inter',system-ui,sans-serif; line-height:1.52; padding:20px 16px 96px; }
+    .wrap { max-width:980px; margin:0 auto; }
+    .nav { display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; padding-bottom:14px; border-bottom:1px solid var(--border); margin-bottom:18px; }
+    .nav a { color:#7dd3fc; text-decoration:none; font-weight:700; font-size:0.86rem; }
+    .pill { display:inline-block; background:rgba(16,185,129,0.18); border:1.5px solid var(--green); color:#6ee7b7; padding:5px 14px; border-radius:999px; font-weight:900; font-size:0.78rem; margin-bottom:10px; }
+    h1 { font-size:clamp(1.5rem,3.8vw,2.2rem); font-weight:900; margin-bottom:8px; }
+    .sub { color:#cbd5e1; font-size:0.95rem; margin-bottom:16px; }
+    #map { width:100%; height:430px; border-radius:18px; border:1.5px solid var(--border); margin-bottom:18px; z-index:1; }
+    .cities { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; }
+    .city { background:var(--panel); border:1px solid var(--border); border-radius:15px; padding:15px; }
+    .city h3 { font-size:0.97rem; color:#6ee7b7; margin-bottom:5px; }
+    .city p { font-size:0.83rem; color:var(--muted); margin-bottom:10px; }
+    .city a { display:block; text-align:center; text-decoration:none; background:linear-gradient(135deg,#10b981,#34d399); color:#02150b; font-weight:900; padding:10px; border-radius:10px; font-size:0.84rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <a href="./">🏠 Hub Central</a>
+      <a href="./auditor-perfil-google-maps-meu-negocio-ia-gratis-2027.html">📍 Auditor Google Maps Grátis</a>
+      <a href="./onde-divulgar-canal-grupo-bot-telegram-pix-2027.html">📢 Divulgar Negócio R$ 9,90</a>
+      <a href="./central-21-bots-ia-gratis-telegram-2027.html">🟢 21 Bots Online</a>
+    </nav>
+    <span class="pill">🗺️ MAPA INTERATIVO OPENSTREETMAP • BRASIL, EUA, MÉXICO &amp; ESPANHA</span>
+    <h1>Mapa de Automação Comercial IA, Divulgação &amp; Oportunidades Remotas por Cidade</h1>
+    <p class="sub">Clique em qualquer polo no mapa (ou escolha sua região abaixo) para acessar os assistentes locais 24h de Secretária IA, Divulgação Regional, TikTok Shop e Vagas Home Office:</p>
+
+    <div id="map"></div>
+    <div class="cities" id="cityGrid"></div>
+  </div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script>
+    var hubs = [
+      { name:'São Paulo & Grande SP', lat:-23.5505, lng:-46.6333, desc:'Secretária IA 24h p/ clínicas e lojas + divulgação em 155+ grupos.', bot:'AtendeBotB2BProBot', label:'🤖 Secretária IA SP (@AtendeBotB2BProBot)' },
+      { name:'Rio de Janeiro - RJ', lat:-22.9068, lng:-43.1729, desc:'Divulgação express R$ 9,90 PIX para negócios, canais e afiliados.', bot:'DivulgaTurboBRBot', label:'🚀 Divulga Turbo RJ (@DivulgaTurboBRBot)' },
+      { name:'Belo Horizonte - MG', lat:-19.9167, lng:-43.9345, desc:'50 micro-serviços rápidos de IA p/ prestar a empresas do Google Maps.', bot:'rendacomiabot', label:'💼 50 Micro-Serviços IA (@rendacomiabot)' },
+      { name:'Curitiba & Sul', lat:-25.4284, lng:-49.2733, desc:'Vagas home office assíncronas e avaliador de IA em dólar.', bot:'VagasHomeOfficeDolarBot', label:'💵 Vagas Dólar Sul (@VagasHomeOfficeDolarBot)' },
+      { name:'Brasília & Centro-Oeste', lat:-15.7975, lng:-47.8919, desc:'Mega Rede de anúncios em 5 a 50+ comunidades segmentadas.', bot:'MegaRedeAnunciosBot', label:'📡 Mega Rede BSB (@MegaRedeAnunciosBot)' },
+      { name:'Salvador, Recife & Fortaleza', lat:-12.9777, lng:-38.5016, desc:'TikTok Shop, Sacolinha sem estoque e achadinhos Shopee virais.', bot:'CentralDivulgaTurboBot', label:'🛍️ TikTok Shop NE (@CentralDivulgaTurboBot)' },
+      { name:'Porto Alegre - RS', lat:-30.0346, lng:-51.2177, desc:'Prompts Google Veo 3 personagem fixo & animações 3D IA.', bot:'videosviraisiabot', label:'🎬 Veo 3 & 3D Sul (@videosviraisiabot)' },
+      { name:'Manaus & Norte', lat:-3.1190, lng:-60.0217, desc:'Radar em tempo real de cupons ocultos, frete e bugs de preço.', bot:'RadarOfertasCuponsBot', label:'⚡ Radar Cupons (@RadarOfertasCuponsBot)' },
+      { name:'Miami & New York (USA)', lat:25.7617, lng:-80.1918, desc:'Verified async AI Rater USD gigs & self-serve Telegram ad network.', bot:'RemoteAIGigsUSDVIPBot', label:'🌎 US Remote AI Gigs (@RemoteAIGigsUSDVIPBot)' },
+      { name:'Ciudad de México & Monterrey', lat:19.4326, lng:-99.1332, desc:'Micro-servicios IA y secretaría WhatsApp 24h para negocios locales.', bot:'NegociosIAMexicoBot', label:'🇲🇽 Negocios IA MX (@NegociosIAMexicoBot)' },
+      { name:'Madrid, Barcelona & Lisboa', lat:40.4168, lng:-3.7038, desc:'Canales Faceless de alto RPM en Euros y prompts Google Veo 3.', bot:'CanalesFacelessESBot', label:'🇪🇸 Faceless Europa (@CanalesFacelessESBot)' }
+    ];
+
+    var map = L.map('map').setView([-14.235, -48.9], 3);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 18,
+      attribution: '&copy; OpenStreetMap'
+    }).addTo(map);
+
+    var html = '';
+    for (var i = 0; i < hubs.length; i++) {
+      var h = hubs[i];
+      var url = 'https://t.me/' + h.bot + '?start=geomap_' + i;
+      L.marker([h.lat, h.lng]).addTo(map).bindPopup('<strong>' + h.name + '</strong><br/>' + h.desc + '<br/><a href="' + url + '" target="_blank">Abrir @' + h.bot + ' →</a>');
+      html += '<div class="city"><h3>📍 ' + h.name + '</h3><p>' + h.desc + '</p><a href="' + url + '" target="_blank" rel="noopener">' + h.label + ' →</a></div>';
+    }
+    document.getElementById('cityGrid').innerHTML = html;
+  </script>
+  <script src="./assets/lead-capture.js" defer></script>
+</body>
+</html>
