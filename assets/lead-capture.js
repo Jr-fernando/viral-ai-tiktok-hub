@@ -21,7 +21,7 @@
   };
 
   if (lang.indexOf('en') === 0 || hostPath.indexOf('free-') !== -1 || hostPath.indexOf('us-') !== -1 || path.indexOf('/en.html') !== -1 || hostPath.indexOf('telegram-ad-network') !== -1) {
-    var enBot = (hostPath.indexOf('veo') !== -1 || hostPath.indexOf('tiktok') !== -1) ? 'https://t.me/AIPromptsIncomeBot?start=free_en_veo' : 'https://t.me/PromoBlastAdsBot?start=free_en_ads';
+    var enBot = (hostPath.indexOf('remote') !== -1 || hostPath.indexOf('job') !== -1 || hostPath.indexOf('gig') !== -1 || hostPath.indexOf('rater') !== -1) ? 'https://t.me/RemoteAIGigsUSDVIPBot?start=free_en_jobs' : (hostPath.indexOf('shop') !== -1) ? 'https://t.me/FacelessTikTokShopBot?start=free_en_shop' : (hostPath.indexOf('veo') !== -1 || hostPath.indexOf('tiktok') !== -1) ? 'https://t.me/AIPromptsIncomeBot?start=free_en_veo' : 'https://t.me/PromoBlastAdsBot?start=free_en_ads';
     cfg = {
       badge: '🆓 FREE BOT ACCESS',
       text: 'Tap START inside our 24/7 Telegram Bot to unlock free AI templates instantly',
@@ -35,7 +35,7 @@
       modalDesc: 'No email or signup needed. Tap START inside our automated Telegram assistant to claim your free sample right now:'
     };
   } else if (lang.indexOf('es') === 0 || hostPath.indexOf('canales-') !== -1 || hostPath.indexOf('ganar-dinero') !== -1 || path.indexOf('/es.html') !== -1 || path.indexOf('/mx.html') !== -1) {
-    var esBot = (hostPath.indexOf('mexico') !== -1 || path.indexOf('mx') !== -1) ? 'https://t.me/IngresosTikTokMXBot?start=free_es_mx' : 'https://t.me/CanalesFacelessESBot?start=free_es_eu';
+    var esBot = (hostPath.indexOf('whatsapp') !== -1 || hostPath.indexOf('micro') !== -1 || hostPath.indexOf('negocio') !== -1) ? 'https://t.me/NegociosIAMexicoBot?start=free_es_b2b' : (hostPath.indexOf('mexico') !== -1 || path.indexOf('mx') !== -1) ? 'https://t.me/IngresosTikTokMXBot?start=free_es_mx' : 'https://t.me/CanalesFacelessESBot?start=free_es_eu';
     cfg = {
       badge: '🆓 PRUEBA GRATIS',
       text: 'Toca INICIAR en nuestro Bot de Telegram y recibe la guía gratis al instante',
@@ -56,6 +56,10 @@
     cfg.text = '🎬 Receba o Manual Ilustrado Veo 3 & Nichos Dark Grátis no Bot';
     cfg.botLabel = '🎬 Receber Grátis no Bot';
     cfg.botUrl = hostPath.indexOf('rpm') !== -1 || hostPath.indexOf('dark') !== -1 ? 'https://t.me/Rendaextratiktokbot?start=free_dark_v2' : 'https://t.me/videosviraisiabot?start=free_veo3_v2';
+  } else if (hostPath.indexOf('sacolinha') !== -1 || hostPath.indexOf('tiktok-shop') !== -1) {
+    cfg.text = '🛍️ Destrave Roteiros 22s & Amostras Grátis do TikTok Shop direto no Bot';
+    cfg.botLabel = '🛍️ Testar Grátis no Bot';
+    cfg.botUrl = 'https://t.me/CentralDivulgaTurboBot?start=free_shop_v2';
   } else if (hostPath.indexOf('shopee') !== -1 || hostPath.indexOf('22s') !== -1 || hostPath.indexOf('ganchos') !== -1) {
     cfg.text = '🛍️ Destrave Roteiros Shopee & Mídia Kit de Divulgação Grátis no Bot';
     cfg.botLabel = '⚡ Abrir Grátis no Bot';
