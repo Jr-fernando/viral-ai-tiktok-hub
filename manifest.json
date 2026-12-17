@@ -1,0 +1,16 @@
+{
+  "name": "Central 21 Bots IA & Kits Grátis 24h",
+  "short_name": "21 Bots IA",
+  "description": "40+ calculadoras gratuitas, 12 e-books PDF e 21 robôs de IA online 24/7 no Telegram.",
+  "start_url": "./diagnostico-personalizado-renda-divulgacao-ia-2027.html",
+  "display": "standalone",
+  "background_color": "#040812",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "./assets/kits-qr/card-qr-21-bots-ia-gratis.png",
+      "sizes": "1080x1350",
+      "type": "image/png"
+    }
+  ]
+}
