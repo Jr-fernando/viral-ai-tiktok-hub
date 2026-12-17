@@ -68,6 +68,10 @@
     cfg.text = '⚡ Ative Alertas Grátis de Cupons, Passagens & Bugs no Telegram';
     cfg.botLabel = '⚡ Ativar Grátis no Bot';
     cfg.botUrl = 'https://t.me/RadarOfertasCuponsBot?start=free_bugs_v2';
+  } else if (hostPath.indexOf('vagas') !== -1 || hostPath.indexOf('ats') !== -1 || hostPath.indexOf('avaliador') !== -1) {
+    cfg.text = '💵 Receba Grátis o Guia de Avaliador de IA em Dólar + Teste ATS no Bot';
+    cfg.botLabel = '💵 Testar Grátis no Bot';
+    cfg.botUrl = 'https://t.me/VagasHomeOfficeDolarBot?start=free_vagas_v2';
   } else if (hostPath.indexOf('concursos') !== -1) {
     cfg.text = '📚 Gere Flashcards & Revisão 80/20 Grátis com IA no Telegram';
     cfg.botLabel = '📚 Testar Grátis no Bot';
