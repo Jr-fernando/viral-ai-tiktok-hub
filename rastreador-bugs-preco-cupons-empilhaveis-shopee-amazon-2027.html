@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Simulador de Cupons Empilháveis &amp; Horários de Bugs de Preço Shopee, Amazon e Mercado Livre (2027)</title>
+  <meta name="description" content="Calcule o desconto real empilhando cupom da loja + cupom da plataforma + moedas + PIX e ative o radar 24h de bugs de preço da madrugada." />
+  <link rel="canonical" href="https://jr-fernando.github.io/viral-ai-tiktok-hub/rastreador-bugs-preco-cupons-empilhaveis-shopee-amazon-2027.html" />
+  <style>
+    :root { --bg:#040812; --panel:#0d1629; --border:rgba(255,255,255,0.14); --green:#10b981; --gold:#f59e0b; --blue:#38bdf8; --text:#f8fafc; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:radial-gradient(920px 440px at 50% -60px,rgba(16,185,129,0.23),transparent 70%),var(--bg); color:var(--text); font-family:'Inter',system-ui,sans-serif; line-height:1.56; padding:22px 16px 92px; }
+    .wrap { max-width:880px; margin:0 auto; }
+    .nav { display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; padding-bottom:14px; border-bottom:1px solid var(--border); margin-bottom:20px; }
+    .nav a { color:#7dd3fc; text-decoration:none; font-weight:700; font-size:0.85rem; }
+    .pill { display:inline-block; background:rgba(16,185,129,0.18); border:1.5px solid var(--green); color:#6ee7b7; padding:5px 14px; border-radius:999px; font-weight:900; font-size:0.78rem; margin-bottom:10px; }
+    h1 { font-size:clamp(1.5rem,4vw,2.22rem); font-weight:900; line-height:1.14; margin-bottom:10px; }
+    .sub { color:#cbd5e1; margin-bottom:16px; font-size:0.95rem; }
+    .card { background:var(--panel); border:1.5px solid var(--border); border-radius:18px; padding:20px; margin-bottom:16px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; }
+    label { display:block; font-size:0.82rem; font-weight:800; color:#e2e8f0; margin-bottom:5px; }
+    input, select, textarea { width:100%; background:#060c18; color:#fff; border:1px solid var(--border); border-radius:10px; padding:11px; font-size:0.9rem; }
+    textarea { min-height:135px; margin-top:12px; font-family:monospace; }
+    .btns { display:grid; grid-template-columns:repeat(auto-fit,minmax(225px,1fr)); gap:10px; margin-top:14px; }
+    .btn { display:block; text-align:center; text-decoration:none; padding:13px 15px; border-radius:12px; font-weight:900; font-size:0.88rem; cursor:pointer; border:none; }
+    .b-green { background:linear-gradient(135deg,#10b981,#34d399); color:#02150b; }
+    .b-gold { background:linear-gradient(135deg,#f59e0b,#fbbf24); color:#1f1100; }
+    .b-blue { background:rgba(56,189,248,0.16); border:1.5px solid var(--blue); color:#e0f2fe; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <a href="./">🏠 Hub Central</a>
+      <a href="./diagnostico-personalizado-renda-divulgacao-ia-2027.html">🎯 Quiz 30s</a>
+      <a href="./central-21-bots-ia-gratis-telegram-2027.html">🟢 21 Bots Online</a>
+      <a href="./comparador-trafego-pago-vs-divulgacao-telegram-pix-2027.html">📢 Divulgar R$ 9,90</a>
+    </nav>
+    <span class="pill">⚡ BUGS DE PREÇO DA MADRUGADA &amp; CUPONS EMPILHÁVEIS • ECONOMIA E REVENDA</span>
+    <h1>Calculadora de Cupom Empilhável + Radar 24h de Bugs de Preço</h1>
+    <p class="sub">Veja quanto cai o preço final combinando cupons ocultos + pagamento PIX e receba alertas instantâneos antes do estoque acabar:</p>
+    <div class="card">
+      <div class="grid">
+        <div><label>Preço Normal na Vitrine (R$)</label><input id="pOrig" type="number" value="299" oninput="calcBug()" /></div>
+        <div><label>Cupom Plataforma + Loja (R$)</label><input id="pCup" type="number" value="95" oninput="calcBug()" /></div>
+        <div><label>Desconto Extra Moedas / PIX (%)</label><input id="pPix" type="number" value="12" oninput="calcBug()" /></div>
+      </div>
+      <textarea id="pOut" style="min-height:92px;" readonly></textarea>
+      <div class="btns">
+        <a class="btn b-green" href="https://t.me/RadarOfertasCuponsBot?start=bugs_madrugada_63" target="_blank" rel="noopener">⚡ Ativar Alertas no @RadarOfertasCuponsBot →</a>
+        <a class="btn b-gold" href="https://paylume.fans/l/kit-divulga-gratis" target="_blank" rel="noopener">📢 Divulgar Minha Loja / Grupo de Ofertas (R$ 9,90) →</a>
+      </div>
+    </div>
+  </div>
+  <script>
+    function calcBug(){
+      var o = parseFloat(document.getElementById('pOrig').value)||299;
+      var c = parseFloat(document.getElementById('pCup').value)||95;
+      var px = parseFloat(document.getElementById('pPix').value)||12;
+      var fin = Math.max(1, (o - c) * (1 - px/100));
+      var pct = Math.round((1 - fin/o)*100);
+      document.getElementById('pOut').value = '🔥 PREÇO FINAL EMPILHADO: R$ ' + fin.toFixed(2) + ' (' + pct + '% OFF sobre R$ ' + o.toFixed(2) + ')!\n💡 Dica de Ouro: Os maiores lotes de cupons renovam às 00h00, 12h00 e 20h00 — ative o radar 24h no Telegram para pegar no primeiro minuto!';
+    }
+    calcBug();
+  </script>
+  <script src="./assets/lead-capture.js" defer></script>
+</body>
+</html>
