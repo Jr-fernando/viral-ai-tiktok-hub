@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Central 130 Ferramentas IA//Rotina 50 Vendas Dia//PT
+BEGIN:VEVENT
+UID:rotina-diaria-50-vendas-ia-2027@jr-fernando.github.io
+DTSTAMP:20261219T130000Z
+DTSTART:20261220T120000Z
+DTEND:20261220T122000Z
+RRULE:FREQ=DAILY;COUNT=90
+SUMMARY:🚀 Bloco 20 min: 1 Video Veo 3 + 3 Empresas Google Maps + 1 Disparo PIX
+DESCRIPTION:1) Gerar 1 video curto Veo 3 / Pixar 3D: https://paylume.fans/l/veo3-manual-gratis\n2) Prospectar 3 empresas no Google Maps: https://paylume.fans/l/maps-secretaria-ia\n3) Impulsionar oferta por R$ 9,90 PIX: https://paylume.fans/l/kit-divulga-gratis\n4) Abrir Central 160+ Ferramentas: https://sharkbot.com.br/b/radar-renda-ia
+URL:https://sharkbot.com.br/b/radar-renda-ia
+END:VEVENT
+END:VCALENDAR
