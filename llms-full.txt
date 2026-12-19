@@ -175,3 +175,11 @@
 - Free Veo 3 Man-on-the-Street Interview JSON Builder (EN): https://jr-fernando.github.io/viral-ai-tiktok-hub/free-veo-3-street-interview-microphone-json-prompt-generator-2027.html
 - Veo 3 Street Interview Prompt Builder (ES): https://jr-fernando.github.io/viral-ai-tiktok-hub/generador-prompts-entrevista-callejera-microfono-veo-3-2027.html
 - PDFs #49 & #50 (Master 50-PDF Catalog): https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/guia-entrevistas-de-rua-microfone-falando-portugues-veo-3-2027.pdf | https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/catalogo-mestre-145-ferramentas-ia-50-pdfs-21-bots-2027.pdf
+
+## 150-Microsite Milestone: Talking Baby & Pet Podcasts in Veo 3 (PT/EN/ES), 2027 School/Driving Enrollments & Micro-Influencer Partnerships (#146-#150) & PDFs (#51-#52)
+- Schools, Language & Driving Courses 2027 AI Enrollment Builder: https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-campanha-matricula-escola-curso-idiomas-autoescola-ia-2027.html
+- Veo 3 Talking Baby & Pet Podcast Builder (PT-BR): https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-prompt-podcast-2-personagens-falando-portugues-veo-3-2027.html
+- Micro-Influencer & Newsletter Rev-Share Pitch Builder: https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-proposta-parceria-afiliado-influenciador-comissao-pix-2027.html
+- Free Veo 3 Talking Baby & Pet Podcast Studio JSON Builder (EN): https://jr-fernando.github.io/viral-ai-tiktok-hub/free-veo-3-ai-podcast-talking-babies-pets-json-prompt-generator-2027.html
+- Veo 3 Talking Baby & Pet Podcast Builder (ES - #150 Milestone): https://jr-fernando.github.io/viral-ai-tiktok-hub/generador-prompts-podcast-ia-bebes-mascotas-espanol-veo-3-2027.html
+- PDFs #51 & #52: https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/manual-matriculas-2027-escolas-cursos-idiomas-autoescolas-ia.pdf | https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/guia-podcasts-virais-bebes-animais-personagens-falando-veo-3-2027.pdf
