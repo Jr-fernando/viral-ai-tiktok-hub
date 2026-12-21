@@ -8,8 +8,10 @@
     "standalone_microsites": 215,
     "interactive_html_tools": 259,
     "pdf_playbooks": 82,
-    "audited_maps_businesses": 965,
-    "canonical_telegram_bots": 21
+    "audited_maps_businesses": 979,
+    "canonical_telegram_bots": 21,
+    "audited_maps_cities": 42,
+    "audited_maps_direct_contacts": 343
   },
   "canonical_bots": [
     "https://t.me/AIPromptsIncomeBot",
