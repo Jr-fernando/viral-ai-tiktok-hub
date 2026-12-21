@@ -1,129 +1,183 @@
 (function(){
-  if (window.__tgLeadBarLoaded) return;
-  window.__tgLeadBarLoaded = true;
+  if (window.__tgLeadBarV3Loaded) return;
+  window.__tgLeadBarV3Loaded = true;
 
   var path = (location.pathname || '').toLowerCase();
   var hostPath = (location.href || '').toLowerCase();
+  var titleTxt = ((document.title || '') + ' ' + hostPath).toLowerCase();
   var lang = ((document.documentElement && document.documentElement.lang) || 'pt').toLowerCase();
   var hubBase = 'https://jr-fernando.github.io/viral-ai-tiktok-hub';
+  var quizUrl = hubBase + '/quiz-qual-bot-ideal-2027.html';
+  var flashUrl = hubBase + '/ofertas-relampago-pix-590-990-telegram-2027.html';
 
   var cfg = {
-    badge: '🆓 TESTE GRÁTIS',
-    text: 'Libere sua Prévia Grátis em 2s direto no Bot Oficial do Telegram (sem cadastro)',
-    botLabel: '🤖 Testar Grátis no Bot',
-    botUrl: 'https://t.me/DivulgaTurboBRBot?start=free_sticky_v2',
-    shareLabel: '🔓 Cofre Bônus',
-    shareUrl: hubBase + '/desbloquear-bonus-gratis-telegram.html',
-    chanLabel: '📢 Canal Grátis (306+)',
+    badge: '⚡ TESTE GRÁTIS + PIX R$ 9,90',
+    text: 'Receba o Kit Grátis em 2s ou destrave o Acesso VIP Vitalício direto no Telegram',
+    botHandle: 'DivulgaTurboBRBot',
+    startParam: 'smart_v3_divulga',
+    botLabel: '🚀 Abrir Bot Oficial Grátis',
+    quizLabel: '🎯 Quiz 15s: Melhor Bot',
+    quizUrl: quizUrl,
+    flashLabel: '🔥 Ofertas R$ 9,90',
+    flashUrl: flashUrl,
+    chanLabel: '📢 Vitrine (306+)',
     chanUrl: 'https://t.me/VitrineDivulgaTurbo',
-    modalTitle: '🎁 Espere! Pegue Sua Amostra Grátis no Telegram em 1 Clique',
-    modalDesc: 'Toque em COMEÇAR dentro do nosso robô 24h para receber o material gratuito instantaneamente (zero e-mail, zero cartão):'
+    modalTitle: '🎁 Pronto! Quer Destravar o Pacote Completo + Kit Grátis no Telegram?',
+    modalDesc: 'Sem cadastro e sem e-mail: toque em COMEÇAR no nosso robô oficial 24h para receber amostras grátis agora e liberar o plano completo a partir de R$ 9,90 no PIX:'
   };
 
-  if (lang.indexOf('en') === 0 || hostPath.indexOf('free-') !== -1 || hostPath.indexOf('us-') !== -1 || path.indexOf('/en.html') !== -1 || hostPath.indexOf('telegram-ad-network') !== -1) {
-    var enBot = (hostPath.indexOf('remote') !== -1 || hostPath.indexOf('job') !== -1 || hostPath.indexOf('gig') !== -1 || hostPath.indexOf('rater') !== -1) ? 'https://t.me/RemoteAIGigsUSDVIPBot?start=free_en_jobs' : (hostPath.indexOf('shop') !== -1) ? 'https://t.me/FacelessTikTokShopBot?start=free_en_shop' : (hostPath.indexOf('veo') !== -1 || hostPath.indexOf('tiktok') !== -1) ? 'https://t.me/AIPromptsIncomeBot?start=free_en_veo' : 'https://t.me/PromoBlastAdsBot?start=free_en_ads';
-    cfg = {
-      badge: '🆓 FREE BOT ACCESS',
-      text: 'Tap START inside our 24/7 Telegram Bot to unlock free AI templates instantly',
-      botLabel: '🤖 Start Free Bot',
-      botUrl: enBot,
-      shareLabel: '📤 Share on TG',
-      shareUrl: 'https://t.me/share/url?url=' + encodeURIComponent(enBot) + '&text=' + encodeURIComponent('🎁 Free AI Video Prompts & Telegram Growth Bot — tap START to test for free:'),
-      chanLabel: '📢 Free Channel',
-      chanUrl: 'https://t.me/PromoBlastShowcase',
-      modalTitle: '🎁 Before You Leave: Unlock Your Free Starter Kit on Telegram!',
-      modalDesc: 'No email or signup needed. Tap START inside our automated Telegram assistant to claim your free sample right now:'
-    };
-  } else if (lang.indexOf('es') === 0 || hostPath.indexOf('canales-') !== -1 || hostPath.indexOf('ganar-dinero') !== -1 || path.indexOf('/es.html') !== -1 || path.indexOf('/mx.html') !== -1) {
-    var esBot = (hostPath.indexOf('whatsapp') !== -1 || hostPath.indexOf('micro') !== -1 || hostPath.indexOf('negocio') !== -1) ? 'https://t.me/NegociosIAMexicoBot?start=free_es_b2b' : (hostPath.indexOf('mexico') !== -1 || path.indexOf('mx') !== -1) ? 'https://t.me/IngresosTikTokMXBot?start=free_es_mx' : 'https://t.me/CanalesFacelessESBot?start=free_es_eu';
-    cfg = {
-      badge: '🆓 PRUEBA GRATIS',
-      text: 'Toca INICIAR en nuestro Bot de Telegram y recibe la guía gratis al instante',
-      botLabel: '🤖 Abrir Bot Gratis',
-      botUrl: esBot,
-      shareLabel: '📤 Compartir',
-      shareUrl: 'https://t.me/share/url?url=' + encodeURIComponent(esBot) + '&text=' + encodeURIComponent('🎁 Bot gratis de Canales Sin Rostro e IA en Telegram — pruébalo aquí:'),
-      chanLabel: '📢 Canal Gratis',
-      chanUrl: 'https://t.me/VitrineDivulgaTurbo',
-      modalTitle: '🎁 Antes de salir: descarga tu Guía Gratis en Telegram (1 Clic)',
-      modalDesc: 'Sin correo ni registro. Abre nuestro asistente 24/7 o únete al canal gratuito:'
-    };
-  } else if (hostPath.indexOf('frutas') !== -1 || hostPath.indexOf('historinhas') !== -1 || hostPath.indexOf('anima') !== -1) {
-    cfg.text = '🍊 Veja Cenas Ilustrativas 3D Grátis em 2s dentro do Bot no Telegram';
-    cfg.botLabel = '🍊 Testar Grátis no Bot';
-    cfg.botUrl = 'https://t.me/AnimaHistoriasTVBot?start=free_3d_v2';
-  } else if (hostPath.indexOf('veo3') !== -1 || hostPath.indexOf('veo-3') !== -1 || hostPath.indexOf('dark') !== -1 || hostPath.indexOf('rpm') !== -1) {
-    cfg.text = '🎬 Receba o Manual Ilustrado Veo 3 & Nichos Dark Grátis no Bot';
-    cfg.botLabel = '🎬 Receber Grátis no Bot';
-    cfg.botUrl = hostPath.indexOf('rpm') !== -1 || hostPath.indexOf('dark') !== -1 ? 'https://t.me/Rendaextratiktokbot?start=free_dark_v2' : 'https://t.me/videosviraisiabot?start=free_veo3_v2';
-  } else if (hostPath.indexOf('sacolinha') !== -1 || hostPath.indexOf('tiktok-shop') !== -1) {
-    cfg.text = '🛍️ Destrave Roteiros 22s & Amostras Grátis do TikTok Shop direto no Bot';
-    cfg.botLabel = '🛍️ Testar Grátis no Bot';
-    cfg.botUrl = 'https://t.me/CentralDivulgaTurboBot?start=free_shop_v2';
-  } else if (hostPath.indexOf('shopee') !== -1 || hostPath.indexOf('22s') !== -1 || hostPath.indexOf('ganchos') !== -1) {
-    cfg.text = '🛍️ Destrave Roteiros Shopee & Mídia Kit de Divulgação Grátis no Bot';
-    cfg.botLabel = '⚡ Abrir Grátis no Bot';
-    cfg.botUrl = (hostPath.indexOf('22s') !== -1 || hostPath.indexOf('ganchos') !== -1) ? 'https://t.me/Criativosviraisbot?start=free_hooks_v2' : 'https://t.me/DivulgaTurboBRBot?start=free_shopee_v2';
-  } else if (hostPath.indexOf('whatsapp') !== -1 || hostPath.indexOf('secretaria') !== -1 || hostPath.indexOf('micro-servicos') !== -1) {
-    cfg.text = '🤖 Receba Demonstração Grátis de Secretária IA 24h direto no Bot';
-    cfg.botLabel = '🤖 Testar Grátis no Bot';
-    cfg.botUrl = 'https://t.me/AtendeBotB2BProBot?start=free_b2b_v2';
-  } else if (hostPath.indexOf('bugs') !== -1 || hostPath.indexOf('passagens') !== -1 || hostPath.indexOf('cupons') !== -1) {
-    cfg.text = '⚡ Ative Alertas Grátis de Cupons, Passagens & Bugs no Telegram';
-    cfg.botLabel = '⚡ Ativar Grátis no Bot';
-    cfg.botUrl = 'https://t.me/RadarOfertasCuponsBot?start=free_bugs_v2';
-  } else if (hostPath.indexOf('vagas') !== -1 || hostPath.indexOf('ats') !== -1 || hostPath.indexOf('avaliador') !== -1) {
-    cfg.text = '💵 Receba Grátis o Guia de Avaliador de IA em Dólar + Teste ATS no Bot';
-    cfg.botLabel = '💵 Testar Grátis no Bot';
-    cfg.botUrl = 'https://t.me/VagasHomeOfficeDolarBot?start=free_vagas_v2';
-  } else if (hostPath.indexOf('concursos') !== -1) {
-    cfg.text = '📚 Gere Flashcards & Revisão 80/20 Grátis com IA no Telegram';
-    cfg.botLabel = '📚 Testar Grátis no Bot';
-    cfg.botUrl = 'https://t.me/rendacomiabot?start=free_edu_v2';
-  } else if (hostPath.indexOf('macros') !== -1 || hostPath.indexOf('calorias') !== -1) {
-    cfg.text = '🥗 Teste Grátis o Coach de Calorias & Macros por Foto IA no Telegram';
-    cfg.botLabel = '📸 Testar Grátis no Bot';
-    cfg.botUrl = 'https://t.me/RadarOfertasCuponsBot?start=free_fit_v2';
+  function hasAny(str, arr){
+    for (var i = 0; i < arr.length; i++) {
+      if (str.indexOf(arr[i]) !== -1) return true;
+    }
+    return false;
   }
+
+  if (lang.indexOf('en') === 0 || hasAny(hostPath, ['free-', 'us-', '/en.html', 'telegram-ad-network', 'async-ai-rater', 'reddit-quora'])) {
+    var enHandle = hasAny(titleTxt, ['remote', 'job', 'gig', 'rater', 'resume', 'upwork', 'freelance'])
+      ? 'RemoteAIGigsUSDVIPBot'
+      : hasAny(titleTxt, ['tiktok-shop', 'shop', 'affiliate'])
+      ? 'FacelessTikTokShopBot'
+      : hasAny(titleTxt, ['veo', 'video', 'prompt', 'asmr', 'drone', 'timelapse', 'miniature', 'unboxing', 'food', 'mascot', 'interview'])
+      ? 'AIPromptsIncomeBot'
+      : 'PromoBlastAdsBot';
+    cfg = {
+      badge: '⚡ FREE KIT + $5 VIP',
+      text: 'Unlock 500+ tested AI templates & automated growth tools inside our 24/7 Telegram Bot',
+      botHandle: enHandle,
+      startParam: 'smart_v3_en',
+      botLabel: '🤖 Open Free Telegram Bot',
+      quizLabel: '🎯 15s AI Bot Matcher',
+      quizUrl: quizUrl + '?lang=en',
+      flashLabel: '🔥 $5-$7 VIP Packs',
+      flashUrl: flashUrl + '?lang=en',
+      chanLabel: '📢 Free Showcase',
+      chanUrl: 'https://t.me/PromoBlastShowcase',
+      modalTitle: '✅ Copied! Want 500+ Full Production Prompts & Automation on Telegram?',
+      modalDesc: 'Zero signup or email required. Tap START inside our official 24/7 Telegram bot to claim your free bonus pack and VIP access ($5-$7):'
+    };
+  } else if (lang.indexOf('es') === 0 || hasAny(hostPath, ['generador-', 'canales-', 'ganar-dinero', 'espanol', 'mexico', '/es.html', '/mx.html'])) {
+    var esHandle = hasAny(titleTxt, ['whatsapp', 'micro', 'negocio', 'clinica', 'restaurante', 'cobranza', 'secretaria'])
+      ? 'NegociosIAMexicoBot'
+      : hasAny(titleTxt, ['mexico', 'mx', 'tiktok'])
+      ? 'IngresosTikTokMXBot'
+      : 'CanalesFacelessESBot';
+    cfg = {
+      badge: '⚡ KIT GRATIS + VIP',
+      text: 'Recibe plantillas gratis en 2s y activa el paquete completo en nuestro Bot de Telegram',
+      botHandle: esHandle,
+      startParam: 'smart_v3_es',
+      botLabel: '🤖 Abrir Bot Gratis',
+      quizLabel: '🎯 Test 15s: Tu Bot Ideal',
+      quizUrl: quizUrl + '?lang=es',
+      flashLabel: '🔥 Ofertas VIP',
+      flashUrl: flashUrl,
+      chanLabel: '📢 Canal Gratis',
+      chanUrl: 'https://t.me/PromoBlastShowcase',
+      modalTitle: '✅ ¡Listo! Desbloquea el Paquete Completo + Guía Gratis en Telegram',
+      modalDesc: 'Sin correo ni registro. Toca INICIAR en nuestro asistente oficial 24/7 en Telegram:'
+    };
+  } else if (hasAny(titleTxt, ['maps', 'secretaria', 'clinica', 'odonto', 'imobiliaria', 'barbearia', 'salao', 'solar', 'marcenaria', 'escola', 'matricula', 'autoescola', 'assistencia', 'celular', 'ar-condicionado', 'contabilidade', 'cnpj', 'advocacia', 'pet', 'veterinaria', 'estetica', 'academia', 'b2b', 'atendimento', 'orcamento'])) {
+    cfg.badge = '🏆 Nº1 EM CLIQUES • IA 24H';
+    cfg.text = 'Atenda clientes do Google Maps e WhatsApp em 5s 24h (Teste Grátis + Plano R$ 9,90 PIX)';
+    cfg.botHandle = 'AtendeBotB2BProBot';
+    cfg.startParam = 'smart_v3_maps_b2b';
+    cfg.botLabel = '🤖 Testar Secretária IA Grátis';
+    cfg.modalTitle = '✅ Script Pronto! Ative Sua Secretária IA 24h Agora no Telegram';
+    cfg.modalDesc = 'Veja na prática como responder clientes em 5 segundos 24h por dia e fechar orçamentos no automático a partir de R$ 9,90 no PIX:';
+  } else if (hasAny(titleTxt, ['frutas', 'historinhas', 'anima', 'pixar', 'mascote', 'biblico', 'parabola', 'infantil', '3d'])) {
+    cfg.badge = '🍊 ANIMAÇÃO 3D • R$ 9,90 PIX';
+    cfg.text = 'Veja Cenas Ilustrativas 3D Grátis + Destrave o Acervo Completo no Bot Oficial';
+    cfg.botHandle = 'AnimaHistoriasTVBot';
+    cfg.startParam = 'smart_v3_anima3d';
+    cfg.botLabel = '🎬 Ver Cenas Ilustrativas no Bot';
+    cfg.modalTitle = '✅ Copiado! Veja Cenas Ilustrativas 3D & Roteiros Prontos no Bot';
+  } else if (hasAny(titleTxt, ['veo-3', 'veo3', 'drone', 'timelapse', 'miniatura', 'tilt-shift', 'unboxing', 'food', 'hamburgueria', 'pizzaria', 'asmr', 'luxo', 'entrevista', 'avatar', 'suno'])) {
+    cfg.badge = '🎬 VEO 3.1 4K • SÓ R$ 9,90 PIX';
+    cfg.text = 'Baixe a Amostra Grátis ou Destrave 120+ Prompts JSON Testados do Google Veo 3';
+    cfg.botHandle = 'videosviraisiabot';
+    cfg.startParam = 'smart_v3_veo3';
+    cfg.botLabel = '🎬 Abrir 120 Prompts Veo 3';
+    cfg.modalTitle = '✅ Prompt JSON Copiado! Quer +120 Prompts 4K Testados por R$ 9,90 PIX?';
+  } else if (hasAny(titleTxt, ['dark', 'rpm', '1-minuto'])) {
+    cfg.badge = '📈 CANAIS DARK • R$ 9,90 PIX';
+    cfg.text = 'Roteiros de Alta Retenção + Nichos Dark de Maior RPM direto no Bot';
+    cfg.botHandle = 'Rendaextratiktokbot';
+    cfg.startParam = 'smart_v3_dark';
+    cfg.botLabel = '📈 Abrir Kit Canais Dark';
+  } else if (hasAny(titleTxt, ['sacolinha', 'tiktok-shop'])) {
+    cfg.badge = '🛍️ TIKTOK SHOP • SEM ESTOQUE';
+    cfg.text = 'Roteiros de 22s + Produtos Campeões de Comissão no TikTok Shop';
+    cfg.botHandle = 'CentralDivulgaTurboBot';
+    cfg.startParam = 'smart_v3_shop';
+    cfg.botLabel = '🛍️ Abrir Bot TikTok Shop';
+  } else if (hasAny(titleTxt, ['gancho', 'criativo', '22s', 'reels'])) {
+    cfg.badge = '⚡ GANCHOS 3s • ALTA RETENÇÃO';
+    cfg.text = 'Destrave Ganchos Virais de 3 Segundos e Criativos que Vendem no PIX';
+    cfg.botHandle = 'Criativosviraisbot';
+    cfg.startParam = 'smart_v3_hooks';
+    cfg.botLabel = '⚡ Abrir Ganchos Virais';
+  } else if (hasAny(titleTxt, ['vaga', 'dolar', 'ats', 'avaliador', 'freelancer', 'workana', '99freelas', 'upwork', 'home-office', 'arbitragem'])) {
+    cfg.badge = '💵 RENDA EM DÓLAR & HOME OFFICE';
+    cfg.text = 'Plataformas Pagando em USD + Propostas e Currículo ATS Grátis no Bot';
+    cfg.botHandle = hasAny(titleTxt, ['arbitragem', 'euro']) ? 'ExxtraMoneyiabot' : 'VagasHomeOfficeDolarBot';
+    cfg.startParam = 'smart_v3_dolar';
+    cfg.botLabel = '💵 Abrir Guia Dólar no Bot';
+  } else if (hasAny(titleTxt, ['bug', 'passagen', 'cupom', 'cupons', 'achadinho', 'oferta', 'shopee', 'caloria', 'macro'])) {
+    cfg.badge = '🏷️ CUPONS, BUGS & OFERTAS VIP';
+    cfg.text = 'Receba Alertas Instantâneos de Bugs de Preço e Cupons Reais no Telegram';
+    cfg.botHandle = 'RadarOfertasCuponsBot';
+    cfg.startParam = 'smart_v3_ofertas';
+    cfg.botLabel = '🏷️ Ativar Alertas no Bot';
+  } else if (hasAny(titleTxt, ['micro-servico', 'concurso', 'carrossel', 'linkedin'])) {
+    cfg.badge = '💼 MICRO-SERVIÇOS COM IA';
+    cfg.text = 'Feche Serviços Rápidos de R$ 150 a R$ 500 no PIX Usando IA Pronta';
+    cfg.botHandle = 'rendacomiabot';
+    cfg.startParam = 'smart_v3_rendaia';
+    cfg.botLabel = '💼 Abrir Kit Renda IA';
+  }
+
+  var botWebUrl = 'https://t.me/' + cfg.botHandle + '?start=' + cfg.startParam;
 
   var css = document.createElement('style');
   css.textContent =
-    '#tg-lead-bar{position:fixed;left:10px;right:10px;bottom:10px;z-index:9998;max-width:960px;margin:0 auto;background:rgba(7,13,26,0.97);backdrop-filter:blur(12px);border:1.5px solid rgba(16,185,129,0.65);border-radius:16px;padding:10px 14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:9px;box-shadow:0 16px 38px rgba(0,0,0,0.72);font-family:Inter,system-ui,sans-serif}' +
+    '#tg-lead-bar{position:fixed;left:10px;right:10px;bottom:10px;z-index:9998;max-width:980px;margin:0 auto;background:rgba(6,12,24,0.97);backdrop-filter:blur(12px);border:1.5px solid rgba(16,185,129,0.75);border-radius:16px;padding:10px 14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:9px;box-shadow:0 16px 40px rgba(0,0,0,0.82);font-family:Inter,system-ui,sans-serif}' +
     '#tg-lead-bar .tl-left{display:flex;align-items:center;gap:8px;flex:1;min-width:210px}' +
-    '#tg-lead-bar .tl-badge{background:rgba(16,185,129,0.22);border:1px solid #10b981;color:#6ee7b7;font-size:0.71rem;font-weight:900;padding:3px 8px;border-radius:999px;white-space:nowrap}' +
-    '#tg-lead-bar .tl-txt{color:#f8fafc;font-size:0.84rem;font-weight:700;line-height:1.3}' +
+    '#tg-lead-bar .tl-badge{background:rgba(16,185,129,0.22);border:1px solid #10b981;color:#6ee7b7;font-size:0.71rem;font-weight:900;padding:3px 9px;border-radius:999px;white-space:nowrap}' +
+    '#tg-lead-bar .tl-txt{color:#f8fafc;font-size:0.83rem;font-weight:700;line-height:1.3}' +
     '#tg-lead-bar .tl-actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap}' +
-    '#tg-lead-bar a.tl-b1{background:linear-gradient(135deg,#10b981,#34d399);color:#02140b;text-decoration:none;font-weight:900;font-size:0.83rem;padding:9px 14px;border-radius:11px;white-space:nowrap;box-shadow:0 6px 18px rgba(16,185,129,0.3)}' +
-    '#tg-lead-bar a.tl-bs{background:rgba(245,158,11,0.18);border:1px solid #fbbf24;color:#fef08a;text-decoration:none;font-weight:800;font-size:0.79rem;padding:8px 11px;border-radius:11px;white-space:nowrap}' +
-    '#tg-lead-bar a.tl-b2{background:rgba(56,189,248,0.14);border:1px solid #38bdf8;color:#e0f2fe;text-decoration:none;font-weight:800;font-size:0.79rem;padding:8px 11px;border-radius:11px;white-space:nowrap}' +
+    '#tg-lead-bar a.tl-b1{background:linear-gradient(135deg,#10b981,#34d399);color:#02140b;text-decoration:none;font-weight:900;font-size:0.83rem;padding:9px 14px;border-radius:11px;white-space:nowrap;box-shadow:0 6px 18px rgba(16,185,129,0.34)}' +
+    '#tg-lead-bar a.tl-bs{background:rgba(245,158,11,0.2);border:1px solid #fbbf24;color:#fef08a;text-decoration:none;font-weight:800;font-size:0.78rem;padding:8px 11px;border-radius:11px;white-space:nowrap}' +
+    '#tg-lead-bar a.tl-b2{background:rgba(56,189,248,0.15);border:1px solid #38bdf8;color:#e0f2fe;text-decoration:none;font-weight:800;font-size:0.78rem;padding:8px 11px;border-radius:11px;white-space:nowrap}' +
     '#tg-lead-bar button.tl-x{background:transparent;border:none;color:#94a3b8;font-size:1.05rem;cursor:pointer;padding:2px 5px}' +
-    'body{padding-bottom:94px !important}' +
-    '#tg-exit-modal{position:fixed;inset:0;z-index:9999;background:rgba(2,6,17,0.84);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:16px;font-family:Inter,system-ui,sans-serif}' +
-    '#tg-exit-modal .em-card{max-width:480px;width:100%;background:#0d1527;border:1.5px solid rgba(16,185,129,0.6);border-radius:20px;padding:24px;box-shadow:0 22px 54px rgba(0,0,0,0.85);position:relative}' +
-    '#tg-exit-modal h3{color:#f8fafc;font-size:1.18rem;margin:0 0 8px;line-height:1.25}' +
+    'body{padding-bottom:98px !important}' +
+    '#tg-exit-modal{position:fixed;inset:0;z-index:9999;background:rgba(2,6,17,0.85);backdrop-filter:blur(7px);display:none;align-items:center;justify-content:center;padding:16px;font-family:Inter,system-ui,sans-serif}' +
+    '#tg-exit-modal .em-card{max-width:495px;width:100%;background:#0c1528;border:2px solid #10b981;border-radius:22px;padding:24px;box-shadow:0 24px 60px rgba(0,0,0,0.88);position:relative}' +
+    '#tg-exit-modal .em-pill{display:inline-block;background:rgba(245,158,11,0.2);border:1px solid #f59e0b;color:#fde68a;font-size:0.73rem;font-weight:900;padding:4px 10px;border-radius:999px;margin-bottom:10px}' +
+    '#tg-exit-modal h3{color:#f8fafc;font-size:1.2rem;margin:0 0 8px;line-height:1.25;font-weight:900}' +
     '#tg-exit-modal p{color:#cbd5e1;font-size:0.9rem;margin:0 0 16px;line-height:1.5}' +
     '#tg-exit-modal .em-btns{display:grid;gap:10px}' +
     '#tg-exit-modal a{display:block;text-align:center;text-decoration:none;padding:13px 16px;border-radius:13px;font-weight:900;font-size:0.92rem}' +
-    '#tg-exit-modal a.em1{background:linear-gradient(135deg,#10b981,#34d399);color:#03150c}' +
-    '#tg-exit-modal a.em2{background:rgba(245,158,11,0.18);border:1.5px solid #fbbf24;color:#fef08a}' +
-    '#tg-exit-modal a.em3{background:rgba(56,189,248,0.14);border:1.5px solid #38bdf8;color:#e0f2fe}' +
-    '#tg-exit-modal button.em-close{position:absolute;top:12px;right:14px;background:transparent;border:none;color:#94a3b8;font-size:1.2rem;cursor:pointer}';
+    '#tg-exit-modal a.em1{background:linear-gradient(135deg,#10b981,#34d399);color:#03150c;box-shadow:0 8px 22px rgba(16,185,129,0.35)}' +
+    '#tg-exit-modal a.em2{background:linear-gradient(135deg,#f59e0b,#fbbf24);color:#1c0f00}' +
+    '#tg-exit-modal a.em3{background:rgba(56,189,248,0.15);border:1.5px solid #38bdf8;color:#e0f2fe}' +
+    '#tg-exit-modal button.em-close{position:absolute;top:12px;right:14px;background:transparent;border:none;color:#94a3b8;font-size:1.25rem;cursor:pointer}';
   document.head.appendChild(css);
 
-  if (sessionStorage.getItem('tgLeadBarClosed') !== '1') {
+  if (sessionStorage.getItem('tgLeadBarV3Closed') !== '1') {
     var bar = document.createElement('div');
     bar.id = 'tg-lead-bar';
     bar.innerHTML =
       '<div class="tl-left"><span class="tl-badge">' + cfg.badge + '</span><span class="tl-txt">' + cfg.text + '</span></div>' +
       '<div class="tl-actions">' +
-      '<a class="tl-b1" href="' + cfg.botUrl + '" target="_blank" rel="noopener">' + cfg.botLabel + '</a>' +
-      '<a class="tl-bs" href="' + cfg.shareUrl + '" target="_blank" rel="noopener">' + cfg.shareLabel + '</a>' +
-      '<a class="tl-b2" href="' + cfg.chanUrl + '" target="_blank" rel="noopener">' + cfg.chanLabel + '</a>' +
+      '<a class="tl-b1" href="' + botWebUrl + '" target="_blank" rel="noopener">' + cfg.botLabel + ' (@' + cfg.botHandle + ')</a>' +
+      '<a class="tl-bs" href="' + cfg.quizUrl + '">' + cfg.quizLabel + '</a>' +
+      '<a class="tl-b2" href="' + cfg.flashUrl + '">' + cfg.flashLabel + '</a>' +
       '<button class="tl-x" type="button" aria-label="Fechar">✕</button>' +
       '</div>';
     document.body.appendChild(bar);
     bar.querySelector('.tl-x').onclick = function(){
-      sessionStorage.setItem('tgLeadBarClosed', '1');
+      sessionStorage.setItem('tgLeadBarV3Closed', '1');
       bar.remove();
     };
   }
@@ -133,23 +187,62 @@
   modal.innerHTML =
     '<div class="em-card">' +
     '<button class="em-close" type="button" aria-label="Fechar">✕</button>' +
-    '<h3>' + cfg.modalTitle + '</h3>' +
-    '<p>' + cfg.modalDesc + '</p>' +
+    '<span class="em-pill">' + cfg.badge + '</span>' +
+    '<h3 id="tg-em-title">' + cfg.modalTitle + '</h3>' +
+    '<p id="tg-em-desc">' + cfg.modalDesc + '</p>' +
     '<div class="em-btns">' +
-    '<a class="em1" href="' + cfg.botUrl + '_exit" target="_blank" rel="noopener">' + cfg.botLabel + ' (100% Grátis)</a>' +
-    '<a class="em2" href="' + cfg.shareUrl + '" target="_blank" rel="noopener">' + cfg.shareLabel + ' (+50 Prompts & PDFs)</a>' +
-    '<a class="em3" href="' + cfg.chanUrl + '" target="_blank" rel="noopener">' + cfg.chanLabel + '</a>' +
+    '<a class="em1" id="tg-em-cta1" href="' + botWebUrl + '_modal" target="_blank" rel="noopener">' + cfg.botLabel + ' (@' + cfg.botHandle + ') →</a>' +
+    '<a class="em2" href="' + cfg.quizUrl + '">' + cfg.quizLabel + ' →</a>' +
+    '<a class="em3" href="' + cfg.chanUrl + '" target="_blank" rel="noopener">' + cfg.chanLabel + ' →</a>' +
     '</div></div>';
   document.body.appendChild(modal);
 
+  function showModal(customTitle){
+    if (customTitle) {
+      var h = document.getElementById('tg-em-title');
+      if (h) h.textContent = customTitle;
+    }
+    modal.style.display = 'flex';
+  }
   function closeModal(){ modal.style.display = 'none'; }
   modal.querySelector('.em-close').onclick = closeModal;
   modal.onclick = function(e){ if (e.target === modal) closeModal(); };
 
+  // Trigger 1: Post-Copy Peak Reciprocity Moment!
+  document.addEventListener('click', function(e){
+    var t = e.target;
+    if (!t) return;
+    var btn = t.closest ? t.closest('button') : (t.tagName === 'BUTTON' ? t : null);
+    if (!btn || btn.classList.contains('tl-x') || btn.classList.contains('em-close')) return;
+    var txt = (btn.textContent || '').toLowerCase();
+    if (txt.indexOf('copiar') !== -1 || txt.indexOf('copiado') !== -1 || txt.indexOf('copy') !== -1 || txt.indexOf('copied') !== -1) {
+      setTimeout(function(){
+        if (sessionStorage.getItem('tgCopyModalShown') !== '1') {
+          sessionStorage.setItem('tgCopyModalShown', '1');
+          sessionStorage.setItem('tgExitShown', '1');
+          showModal();
+        }
+      }, 650);
+    }
+  }, true);
+
+  // Trigger 2: Desktop Exit-Intent
   document.addEventListener('mouseout', function(e){
     if (e.clientY <= 4 && sessionStorage.getItem('tgExitShown') !== '1') {
       sessionStorage.setItem('tgExitShown', '1');
-      modal.style.display = 'flex';
+      showModal();
     }
   });
+
+  // Trigger 3: Mobile Scroll >= 62% after 18 seconds on page
+  var pageLoadedAt = Date.now();
+  window.addEventListener('scroll', function(){
+    if (sessionStorage.getItem('tgExitShown') === '1') return;
+    if (Date.now() - pageLoadedAt < 18000) return;
+    var sc = (window.scrollY + window.innerHeight) / Math.max(document.documentElement.scrollHeight, 1);
+    if (sc >= 0.62) {
+      sessionStorage.setItem('tgExitShown', '1');
+      showModal();
+    }
+  }, { passive: true });
 })();
