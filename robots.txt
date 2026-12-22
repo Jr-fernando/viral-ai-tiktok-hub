@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://jr-fernando.github.io/viral-ai-tiktok-hub/sitemap.xml
+# AI / LLM Discovery (GEO)
+# llms.txt: https://jr-fernando.github.io/viral-ai-tiktok-hub/llms.txt
+# llms-full.txt: https://jr-fernando.github.io/viral-ai-tiktok-hub/llms-full.txt
