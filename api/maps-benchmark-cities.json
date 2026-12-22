@@ -1,9 +1,9 @@
 {
   "updated_at": "2026-12-22",
-  "total_audited_businesses": 1478,
-  "total_cities": 76,
+  "total_audited_businesses": 1503,
+  "total_cities": 82,
   "segments": {
-    "Clínica & Saúde": 269,
+    "Clínica & Saúde": 287,
     "Hotel & Pousada": 134,
     "Clínica Odontológica": 601,
     "Advocacia & Jurídico": 34,
@@ -17,6 +17,7 @@
     "Clínica Dentária (PT)": 61,
     "Clínica Dental (ES)": 29,
     "Dental & MedSpa (US)": 7,
+    "Escola & Cursos": 7,
     "Escritório de Advocacia": 1,
     "Veterinária & Pet": 1,
     "Academia & Pilates": 15,
@@ -25,7 +26,7 @@
   "cities": [
     {
       "city": "São Paulo - SP",
-      "audited_businesses": 166
+      "audited_businesses": 167
     },
     {
       "city": "Rio de Janeiro - RJ",
@@ -33,19 +34,19 @@
     },
     {
       "city": "Belo Horizonte - MG",
-      "audited_businesses": 73
+      "audited_businesses": 74
     },
     {
       "city": "Campinas - SP",
       "audited_businesses": 68
     },
     {
-      "city": "Curitiba - PR",
-      "audited_businesses": 65
+      "city": "Porto Alegre - RS",
+      "audited_businesses": 67
     },
     {
-      "city": "Porto Alegre - RS",
-      "audited_businesses": 63
+      "city": "Curitiba - PR",
+      "audited_businesses": 66
     },
     {
       "city": "Brasília - DF",
@@ -220,7 +221,15 @@
       "audited_businesses": 5
     },
     {
+      "city": "Itajaí - SC",
+      "audited_businesses": 5
+    },
+    {
       "city": "João Pessoa - PB",
+      "audited_businesses": 5
+    },
+    {
+      "city": "São Caetano do Sul - SP",
       "audited_businesses": 5
     },
     {
@@ -268,12 +277,24 @@
       "audited_businesses": 3
     },
     {
+      "city": "Divinópolis - MG",
+      "audited_businesses": 3
+    },
+    {
       "city": "Dourados - MS",
       "audited_businesses": 3
     },
     {
       "city": "Orlando - FL (USA)",
       "audited_businesses": 3
+    },
+    {
+      "city": "Americana - SP",
+      "audited_businesses": 2
+    },
+    {
+      "city": "Barueri - SP",
+      "audited_businesses": 2
     },
     {
       "city": "Campos do Jordão - SP",
@@ -293,6 +314,10 @@
     },
     {
       "city": "Criciúma - SC",
+      "audited_businesses": 1
+    },
+    {
+      "city": "Indaiatuba - SP",
       "audited_businesses": 1
     },
     {
