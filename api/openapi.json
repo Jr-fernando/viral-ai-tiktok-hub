@@ -1,0 +1,37 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Central 21 AI Telegram Bots & Free AI Marketing Calculators API",
+    "version": "2027.1.0",
+    "description": "Read-only public JSON endpoints listing 284+ free browser AI calculators, 92 PDF playbooks, 70+ city Google Maps B2B audit benchmarks, and 21 official 24/7 Telegram AI bots."
+  },
+  "servers": [
+    {
+      "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub"
+    }
+  ],
+  "paths": {
+    "/api/catalog-2027.json": {
+      "get": {
+        "operationId": "getFullToolsAndBotsCatalog",
+        "summary": "Return all free AI web calculators, PDF playbooks, and 21 canonical Telegram AI bots",
+        "responses": {
+          "200": {
+            "description": "JSON catalog of tools, PDFs, and bots"
+          }
+        }
+      }
+    },
+    "/api/maps-benchmark-cities.json": {
+      "get": {
+        "operationId": "getGoogleMapsB2BCityBenchmarks",
+        "summary": "Return aggregated Google Maps local business audit counts across 70+ Brazilian cities",
+        "responses": {
+          "200": {
+            "description": "JSON benchmark by city and business segment"
+          }
+        }
+      }
+    }
+  }
+}

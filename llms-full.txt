@@ -1,11 +1,11 @@
-# Central 21 Official AI Telegram Bots, 279+ Free Web Calculators & 1294+ Google Maps B2B Audits (2027)
+# Central 21 Official AI Telegram Bots, 284+ Free Web Calculators & 1432+ Google Maps B2B Audits (2027)
 
-> Official multi-language ecosystem (Portuguese/PIX, English/USD, Spanish/EUR/MXN) offering 279+ zero-login browser calculators, 90 downloadable PDF playbooks, and 21 automated 24/7 Telegram AI bots for local Google Maps businesses, Google Veo 3.1 4K JSON video prompts, automated Telegram promotion, and remote USD/PIX income.
+> Official multi-language ecosystem (Portuguese/PIX, English/USD, Spanish/EUR/MXN) offering 284+ zero-login browser calculators, 92 downloadable PDF playbooks, and 21 automated 24/7 Telegram AI bots for local Google Maps businesses, Google Veo 3.1 4K JSON video prompts, automated Telegram promotion, and remote USD/PIX income.
 
 ## Flagship Conversion Hubs & Interactive Simulators
 - [15-Second AI Telegram Bot Matcher Quiz](https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-qual-bot-ideal-2027.html): Recommends the exact 24/7 Telegram bot by goal and currency (PIX, USD, EUR, MXN).
 - [Side-by-Side Comparison Matrix of All 21 Official AI Telegram Bots](https://jr-fernando.github.io/viral-ai-tiktok-hub/comparativo-21-bots-ia-telegram-precos-pix-usd-eur-mxn-2027.html): Filterable pricing & deliverable table across all 21 bots.
-- [After-Hours Google Maps & WhatsApp Lost-Revenue B2B ROI Calculator](https://jr-fernando.github.io/viral-ai-tiktok-hub/calculadora-receita-perdida-atendimento-noturno-google-maps-2027.html): Financial ROI simulator backed by 1294+ audited local businesses across 65 Brazilian cities.
+- [After-Hours Google Maps & WhatsApp Lost-Revenue B2B ROI Calculator](https://jr-fernando.github.io/viral-ai-tiktok-hub/calculadora-receita-perdida-atendimento-noturno-google-maps-2027.html): Financial ROI simulator backed by 1432+ audited local businesses across 71 Brazilian cities.
 - [National 60-City Google Maps B2B Audit Generator](https://jr-fernando.github.io/viral-ai-tiktok-hub/mapa-auditoria-1200-empresas-google-maps-60-cidades-brasil-2027.html): Generates instant `?empresa=&cidade=` personalized diagnostics.
 - [Flash PIX Storefront (R$ 5,90 to R$ 19,90)](https://jr-fernando.github.io/viral-ai-tiktok-hub/ofertas-relampago-pix-590-990-telegram-2027.html): Direct instant-access plans via Brazilian PIX.
 - [Free llms.txt Generator for ChatGPT & Perplexity GEO](https://jr-fernando.github.io/viral-ai-tiktok-hub/free-llms-txt-generator-chatgpt-perplexity-ai-seo-2027.html): Standards-compliant `/llms.txt` builder.
@@ -33,6 +33,11 @@
 - [@CanalesFacelessESBot](https://t.me/CanalesFacelessESBot): Canales faceless IA y prompts Google Veo 3 en español (EUR 5€+).
 - [@NegociosIAMexicoBot](https://t.me/NegociosIAMexicoBot): Secretaria IA 24h y automatización de ventas para negocios en México (MXN $79+).
 - [@IngresosTikTokMXBot](https://t.me/IngresosTikTokMXBot): Monetización de TikTok y canales sin rostro en México (MXN $79+).
+
+## Machine-Readable Agent & MCP Discovery
+- [OpenAPI 3.1 Specification](https://jr-fernando.github.io/viral-ai-tiktok-hub/api/openapi.json)
+- [MCP Discovery Manifest](https://jr-fernando.github.io/viral-ai-tiktok-hub/.well-known/mcp.json)
+- [National 71-City Google Maps Benchmark JSON](https://jr-fernando.github.io/viral-ai-tiktok-hub/api/maps-benchmark-cities.json)
 
 ## Complete Index of Free Interactive Web Tools
 - [120 Ganchos Virais 3 Segundos Anuncios Reels Tiktok](https://jr-fernando.github.io/viral-ai-tiktok-hub/120-ganchos-virais-3-segundos-anuncios-reels-tiktok.html)
@@ -86,6 +91,7 @@
 - [Free Google Maps Ai Lead Audit B2B Script Generator](https://jr-fernando.github.io/viral-ai-tiktok-hub/free-google-maps-ai-lead-audit-b2b-script-generator.html)
 - [Free Llms Txt Generator Chatgpt Perplexity Ai Seo 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/free-llms-txt-generator-chatgpt-perplexity-ai-seo-2027.html)
 - [Free Local Business After Hours Google Maps Revenue Calculator 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/free-local-business-after-hours-google-maps-revenue-calculator-2027.html)
+- [Free Mcp Server Json Config Generator Claude Cursor 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/free-mcp-server-json-config-generator-claude-cursor-2027.html)
 - [Free New Year 2027 4K Fireworks Drone Veo 3 Json Builder](https://jr-fernando.github.io/viral-ai-tiktok-hub/free-new-year-2027-4k-fireworks-drone-veo-3-json-builder.html)
 - [Free Telegram Channel Ad Copy Reach Calculator](https://jr-fernando.github.io/viral-ai-tiktok-hub/free-telegram-channel-ad-copy-reach-calculator.html)
 - [Free Tiktok Shop Ugc Unboxing Veo 3 Json Prompt Generator 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/free-tiktok-shop-ugc-unboxing-veo-3-json-prompt-generator-2027.html)
@@ -134,6 +140,7 @@
 - [Generador Prompts Vlog Animales Capibara Gato Selfie Veo 3 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/generador-prompts-vlog-animales-capibara-gato-selfie-veo-3-2027.html)
 - [Generador Prompts Vuelo Drone Fpv Cinematografico Veo 3 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/generador-prompts-vuelo-drone-fpv-cinematografico-veo-3-2027.html)
 - [Generador Resenas 5 Estrellas Google Maps Negocios Ia 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/generador-resenas-5-estrellas-google-maps-negocios-ia-2027.html)
+- [Generador Reservas Directas Hotel Airbnb Google Maps Ia 24H](https://jr-fernando.github.io/viral-ai-tiktok-hub/generador-reservas-directas-hotel-airbnb-google-maps-ia-24h.html)
 - [Generador Scripts Cierre Ventas Whatsapp Negocios Ia 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/generador-scripts-cierre-ventas-whatsapp-negocios-ia-2027.html)
 - [Generador Storyboard 3 Escenas 24S Consistente Veo 3](https://jr-fernando.github.io/viral-ai-tiktok-hub/generador-storyboard-3-escenas-24s-consistente-veo-3.html)
 - [Gerador Agendamento Clinica Estetica Harmonizacao Laser Ia 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-agendamento-clinica-estetica-harmonizacao-laser-ia-2027.html)
@@ -228,6 +235,7 @@
 - [Gerador Proposta Secretaria Ia Whatsapp Clinicas Lojas](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-proposta-secretaria-ia-whatsapp-clinicas-lojas.html)
 - [Gerador Qr Code Botao Telegram Whatsapp Site Gratis 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-qr-code-botao-telegram-whatsapp-site-gratis-2027.html)
 - [Gerador Qualificacao Leads Imobiliaria Corretor Imoveis Ia 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-qualificacao-leads-imobiliaria-corretor-imoveis-ia-2027.html)
+- [Gerador Reservas Hotel Pousada Airbnb Temporada Ia 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-reservas-hotel-pousada-airbnb-temporada-ia-2027.html)
 - [Gerador Reservas Restaurante Buffet Confeitaria Google Maps Ia](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-reservas-restaurante-buffet-confeitaria-google-maps-ia.html)
 - [Gerador Resposta Quora Reddit Youtube Trafego Organico Ia 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-resposta-quora-reddit-youtube-trafego-organico-ia-2027.html)
 - [Gerador Roteiro Canal Dark Historias Biblicas Reflexao Ia 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-roteiro-canal-dark-historias-biblicas-reflexao-ia-2027.html)
@@ -243,6 +251,7 @@
 - [Gerador Texto Anuncio Imoveis Corretores Airbnb Ia 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-texto-anuncio-imoveis-corretores-airbnb-ia-2027.html)
 - [Gerador Triagem Escritorio Advocacia Contabilidade Maps Ia 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-triagem-escritorio-advocacia-contabilidade-maps-ia-2027.html)
 - [Gerador Video 4K Ano Novo 2027 Fogos Retrospectiva Veo 3](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-video-4k-ano-novo-2027-fogos-retrospectiva-veo-3.html)
+- [Gerador Video 4K Carros Esportivos Estetica Automotiva Veo 3](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-video-4k-carros-esportivos-estetica-automotiva-veo-3.html)
 - [Gerador Video 4K Pizzaria Acai Delivery Food Porn Veo 3 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-video-4k-pizzaria-acai-delivery-food-porn-veo-3-2027.html)
 - [Gerador Video Review 22S Afiliado Shopee Mercadolivre Ia 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-video-review-22s-afiliado-shopee-mercadolivre-ia-2027.html)
 - [Gerador Widget Calculadora Ia Incorporar Wordpress Blog 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-widget-calculadora-ia-incorporar-wordpress-blog-2027.html)
@@ -282,6 +291,7 @@
 - [Quiz Renda Ia](https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-renda-ia.html)
 - [Radar Bugs Preco Cupons Divulga Turbo](https://jr-fernando.github.io/viral-ai-tiktok-hub/radar-bugs-preco-cupons-divulga-turbo.html)
 - [Radar Passagens Baratas Bugs Tarifa Cupons Telegram](https://jr-fernando.github.io/viral-ai-tiktok-hub/radar-passagens-baratas-bugs-tarifa-cupons-telegram.html)
+- [Ranking 70 Cidades Empresas Google Maps Secretaria Ia 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/ranking-70-cidades-empresas-google-maps-secretaria-ia-2027.html)
 - [Rastreador Bugs Preco Cupons Empilhaveis Shopee Amazon 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/rastreador-bugs-preco-cupons-empilhaveis-shopee-amazon-2027.html)
 - [Red Publicidad Directa Canales Grupos Telegram Espanol 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/red-publicidad-directa-canales-grupos-telegram-espanol-2027.html)
 - [Remote Ai Rater Rlhf Usd Income Application Checklist 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/remote-ai-rater-rlhf-usd-income-application-checklist-2027.html)
@@ -357,6 +367,7 @@
 - [Guia Unboxing Magico Explosivo Comerciais 4K Google Veo 3 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/guia-unboxing-magico-explosivo-comerciais-4k-google-veo-3-2027.pdf)
 - [Guia Vagas Avaliador Ia Dolar Home Office Curriculo Ats 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/guia-vagas-avaliador-ia-dolar-home-office-curriculo-ats-2027.pdf)
 - [Guia Vender Olx Marketplace Mercado Livre Afiliados Ia 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/guia-vender-olx-marketplace-mercado-livre-afiliados-ia-2027.pdf)
+- [Guia Videos 4K Carros Esportivos Motos Estetica Automotiva Veo 3 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/guia-videos-4k-carros-esportivos-motos-estetica-automotiva-veo-3-2027.pdf)
 - [Guia Videos 4K Food Porn Delivery Pizzaria Acai Veo 3 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/guia-videos-4k-food-porn-delivery-pizzaria-acai-veo-3-2027.pdf)
 - [Guia Videos Camera Seguranca Cctv Flagras Animais Veo 3 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/guia-videos-camera-seguranca-cctv-flagras-animais-veo-3-2027.pdf)
 - [Guia Videos Hipnoticos Asmr Areia Cinetica Vidro 4K Veo 3 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/guia-videos-hipnoticos-asmr-areia-cinetica-vidro-4k-veo-3-2027.pdf)
@@ -382,6 +393,7 @@
 - [Manual Delivery Restaurantes Migrar Clientes Ifood Para Pix Ia 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/manual-delivery-restaurantes-migrar-clientes-ifood-para-pix-ia-2027.pdf)
 - [Manual Energia Solar Marcenarias Arquitetura Reformas Ia 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/manual-energia-solar-marcenarias-arquitetura-reformas-ia-2027.pdf)
 - [Manual Fechar 3 Clientes Por Semana Google Maps Secretaria Ia 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/manual-fechar-3-clientes-por-semana-google-maps-secretaria-ia-2027.pdf)
+- [Manual Hoteis Pousadas Chales Airbnb Reservas Diretas Sem Taxa Ia 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/manual-hoteis-pousadas-chales-airbnb-reservas-diretas-sem-taxa-ia-2027.pdf)
 - [Manual Imobiliarias Corretores Plantao Ia 24H Google Maps 2027](https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/manual-imobiliarias-corretores-plantao-ia-24h-google-maps-2027.pdf)
 - [Manual Matriculas 2027 Escolas Cursos Autoescolas Google Maps Ia](https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/manual-matriculas-2027-escolas-cursos-autoescolas-google-maps-ia.pdf)
 - [Manual Matriculas 2027 Escolas Cursos Idiomas Autoescolas Ia](https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/manual-matriculas-2027-escolas-cursos-idiomas-autoescolas-ia.pdf)

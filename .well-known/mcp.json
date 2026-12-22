@@ -1,0 +1,18 @@
+{
+  "schema_version": "2027.1",
+  "name": "central-21-ai-telegram-bots-and-280-tools",
+  "display_name": "Central 21 AI Telegram Bots, 1432+ Google Maps B2B Audits & 284+ Free AI Calculators",
+  "description": "Zero-login browser calculators, /llms.txt GEO builders, Google Veo 3.1 4K JSON prompt generators, and 21 automated 24/7 Telegram AI bots (PIX, USD, EUR, MXN).",
+  "homepage": "https://jr-fernando.github.io/viral-ai-tiktok-hub/",
+  "llms_txt": "https://jr-fernando.github.io/viral-ai-tiktok-hub/llms.txt",
+  "openapi_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/api/openapi.json",
+  "catalog_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/api/catalog-2027.json",
+  "entrypoints": {
+    "bot_matcher_quiz": "https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-qual-bot-ideal-2027.html",
+    "compare_21_bots": "https://jr-fernando.github.io/viral-ai-tiktok-hub/comparativo-21-bots-ia-telegram-precos-pix-usd-eur-mxn-2027.html",
+    "b2b_roi_calculator": "https://jr-fernando.github.io/viral-ai-tiktok-hub/calculadora-receita-perdida-atendimento-noturno-google-maps-2027.html",
+    "primary_b2b_bot": "https://paylume.fans/l/maps-secretaria-ia",
+    "primary_veo3_bot": "https://paylume.fans/l/veo3-manual-gratis",
+    "primary_promo_bot": "https://paylume.fans/l/kit-divulga-gratis"
+  }
+}

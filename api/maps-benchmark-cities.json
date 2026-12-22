@@ -1,0 +1,310 @@
+{
+  "updated_at": "2026-12-22",
+  "total_audited_businesses": 1432,
+  "total_cities": 71,
+  "segments": {
+    "Clínica & Saúde": 257,
+    "Hotel & Pousada": 134,
+    "Clínica Odontológica": 601,
+    "Restaurante & Gastronomia": 26,
+    "Salão & Barbearia": 137,
+    "Pet Shop & Veterinária": 9,
+    "Salão & Estética": 13,
+    "Clínica Médica & Psicologia": 37,
+    "Clínica Dental (MX)": 31,
+    "Imobiliária & Corretores": 42,
+    "Clínica Dentária (PT)": 61,
+    "Clínica Dental (ES)": 29,
+    "Dental & MedSpa (US)": 7,
+    "Escritório de Advocacia": 1,
+    "Veterinária & Pet": 1,
+    "Academia & Pilates": 15,
+    "Clínica Dental (CO)": 31
+  },
+  "cities": [
+    {
+      "city": "São Paulo - SP",
+      "audited_businesses": 158
+    },
+    {
+      "city": "Rio de Janeiro - RJ",
+      "audited_businesses": 95
+    },
+    {
+      "city": "Campinas - SP",
+      "audited_businesses": 68
+    },
+    {
+      "city": "Belo Horizonte - MG",
+      "audited_businesses": 65
+    },
+    {
+      "city": "Curitiba - PR",
+      "audited_businesses": 64
+    },
+    {
+      "city": "Porto Alegre - RS",
+      "audited_businesses": 63
+    },
+    {
+      "city": "Florianópolis - SC",
+      "audited_businesses": 55
+    },
+    {
+      "city": "Brasília - DF",
+      "audited_businesses": 50
+    },
+    {
+      "city": "Blumenau - SC",
+      "audited_businesses": 44
+    },
+    {
+      "city": "Búzios - RJ",
+      "audited_businesses": 35
+    },
+    {
+      "city": "Lisboa - Portugal",
+      "audited_businesses": 35
+    },
+    {
+      "city": "Teresina - PI",
+      "audited_businesses": 34
+    },
+    {
+      "city": "Bogotá - CO",
+      "audited_businesses": 31
+    },
+    {
+      "city": "Salvador - BA",
+      "audited_businesses": 30
+    },
+    {
+      "city": "Balneário Camboriú - SC",
+      "audited_businesses": 29
+    },
+    {
+      "city": "Madrid - ES",
+      "audited_businesses": 29
+    },
+    {
+      "city": "Joinville - SC",
+      "audited_businesses": 28
+    },
+    {
+      "city": "Porto - Portugal",
+      "audited_businesses": 26
+    },
+    {
+      "city": "São José dos Campos - SP",
+      "audited_businesses": 24
+    },
+    {
+      "city": "Fortaleza - CE",
+      "audited_businesses": 22
+    },
+    {
+      "city": "Natal - RN",
+      "audited_businesses": 22
+    },
+    {
+      "city": "Chapecó - SC",
+      "audited_businesses": 21
+    },
+    {
+      "city": "Goiânia - GO",
+      "audited_businesses": 21
+    },
+    {
+      "city": "Cuiabá - MT",
+      "audited_businesses": 20
+    },
+    {
+      "city": "Sorocaba - SP",
+      "audited_businesses": 20
+    },
+    {
+      "city": "Gramado - RS",
+      "audited_businesses": 19
+    },
+    {
+      "city": "Santo André - SP",
+      "audited_businesses": 19
+    },
+    {
+      "city": "São Bernardo do Campo - SP",
+      "audited_businesses": 19
+    },
+    {
+      "city": "Ciudad de México - MX",
+      "audited_businesses": 18
+    },
+    {
+      "city": "Macapá - AP",
+      "audited_businesses": 17
+    },
+    {
+      "city": "Uberlândia - MG",
+      "audited_businesses": 17
+    },
+    {
+      "city": "Boa Vista - RR",
+      "audited_businesses": 16
+    },
+    {
+      "city": "Presidente Prudente - SP",
+      "audited_businesses": 16
+    },
+    {
+      "city": "Caldas Novas - GO",
+      "audited_businesses": 14
+    },
+    {
+      "city": "Manaus - AM",
+      "audited_businesses": 13
+    },
+    {
+      "city": "Monterrey - MX",
+      "audited_businesses": 13
+    },
+    {
+      "city": "Guarulhos - SP",
+      "audited_businesses": 12
+    },
+    {
+      "city": "Niterói - RJ",
+      "audited_businesses": 10
+    },
+    {
+      "city": "Campo Grande - MS",
+      "audited_businesses": 9
+    },
+    {
+      "city": "Londrina - PR",
+      "audited_businesses": 9
+    },
+    {
+      "city": "Taubaté - SP",
+      "audited_businesses": 9
+    },
+    {
+      "city": "Recife - PE",
+      "audited_businesses": 8
+    },
+    {
+      "city": "Vila Velha - ES",
+      "audited_businesses": 8
+    },
+    {
+      "city": "Petrolina - PE",
+      "audited_businesses": 7
+    },
+    {
+      "city": "Ribeirão Preto - SP",
+      "audited_businesses": 7
+    },
+    {
+      "city": "Belém - PA",
+      "audited_businesses": 6
+    },
+    {
+      "city": "Foz do Iguaçu - PR",
+      "audited_businesses": 6
+    },
+    {
+      "city": "Santos - SP",
+      "audited_businesses": 6
+    },
+    {
+      "city": "Bauru - SP",
+      "audited_businesses": 5
+    },
+    {
+      "city": "João Pessoa - PB",
+      "audited_businesses": 5
+    },
+    {
+      "city": "São Luís - MA",
+      "audited_businesses": 5
+    },
+    {
+      "city": "Cascavel - PR",
+      "audited_businesses": 4
+    },
+    {
+      "city": "Maceió - AL",
+      "audited_businesses": 4
+    },
+    {
+      "city": "Miami - FL (USA)",
+      "audited_businesses": 4
+    },
+    {
+      "city": "Osasco - SP",
+      "audited_businesses": 4
+    },
+    {
+      "city": "Palmas - TO",
+      "audited_businesses": 4
+    },
+    {
+      "city": "Petrópolis - RJ",
+      "audited_businesses": 4
+    },
+    {
+      "city": "Ponta Grossa - PR",
+      "audited_businesses": 4
+    },
+    {
+      "city": "Porto Velho - RO",
+      "audited_businesses": 4
+    },
+    {
+      "city": "Orlando - FL (USA)",
+      "audited_businesses": 3
+    },
+    {
+      "city": "Campos do Jordão - SP",
+      "audited_businesses": 2
+    },
+    {
+      "city": "Juiz de Fora - MG",
+      "audited_businesses": 2
+    },
+    {
+      "city": "São José do Rio Preto - SP",
+      "audited_businesses": 2
+    },
+    {
+      "city": "Volta Redonda - RJ",
+      "audited_businesses": 2
+    },
+    {
+      "city": "Criciúma - SC",
+      "audited_businesses": 1
+    },
+    {
+      "city": "Marília - SP",
+      "audited_businesses": 1
+    },
+    {
+      "city": "Montes Claros - MG",
+      "audited_businesses": 1
+    },
+    {
+      "city": "Passo Fundo - RS",
+      "audited_businesses": 1
+    },
+    {
+      "city": "Porto Seguro - BA",
+      "audited_businesses": 1
+    },
+    {
+      "city": "Rio Branco - AC",
+      "audited_businesses": 1
+    },
+    {
+      "city": "Vitória - ES",
+      "audited_businesses": 1
+    }
+  ]
+}

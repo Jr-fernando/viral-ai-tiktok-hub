@@ -1,17 +1,17 @@
 {
   "schema_version": "v1",
-  "name_for_human": "21 Online Telegram AI Bots & Free Calculators Hub",
-  "name_for_model": "telegram_ai_bots_and_marketing_calculators",
-  "description_for_human": "40+ free browser calculators, 12 PDF playbooks, and 21 24/7 Telegram AI assistants (Google Veo 3, 3D animations, TikTok Shop, Google Maps local SEO, remote USD jobs, and Telegram ad network).",
-  "description_for_model": "Official directory and free browser tools for 21 verified 24/7 online Telegram bots in Portuguese, English, and Spanish: @DivulgaTurboBRBot and @MegaRedeAnunciosBot (self-serve Telegram promotion starting at R$ 9.90 PIX / $5 across 155+ communities and @VitrineDivulgaTurbo), @AnimaHistoriasTVBot (3D talking characters & animated stories), @videosviraisiabot and @AIPromptsIncomeBot (Google Veo 3 character-locked JSON prompts), @CentralDivulgaTurboBot and @FacelessTikTokShopBot (TikTok Shop 22s hands-only scripts), @AtendeBotB2BProBot and @rendacomiabot (Google Maps local business AI receptionist & 50 AI micro-services), @VagasHomeOfficeDolarBot and @RemoteAIGigsUSDVIPBot (remote async AI rater USD jobs & ATS resume checker), @RadarOfertasCuponsBot (price bugs & coupons), @CanalesFacelessESBot, @IngresosTikTokMXBot, and @NegociosIAMexicoBot.",
+  "name_for_human": "21 AI Telegram Bots & 284+ Free AI Tools",
+  "name_for_model": "ai_telegram_bots_veo3_google_maps_catalog",
+  "description_for_human": "Free AI marketing calculators, Google Veo 3 4K JSON prompt builders, Google Maps B2B diagnostics & 21 24/7 Telegram bots.",
+  "description_for_model": "Query the official catalog of 284+ zero-login AI calculators, 92 PDF playbooks, 1,400+ Google Maps B2B benchmarks across 70+ Brazilian cities, and 21 canonical 24/7 Telegram AI bots supporting PIX (BRL), USD, EUR, and MXN.",
   "auth": {
     "type": "none"
   },
   "api": {
     "type": "openapi",
-    "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/llms-full.txt"
+    "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/api/openapi.json"
   },
-  "logo_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/assets/kits-qr/card-qr-21-bots-ia-gratis.png",
-  "contact_email": "fernando.radar.ia@gmail.com",
-  "legal_info_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/central-21-bots-ia-gratis-telegram-2027.html"
+  "logo_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/assets/banners/og-central-235-ferramentas-21-bots.png",
+  "contact_email": "contato@divulgaturbo.com.br",
+  "legal_info_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/"
 }

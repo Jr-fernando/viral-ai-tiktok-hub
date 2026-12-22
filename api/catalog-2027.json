@@ -1,22 +1,23 @@
 {
-  "name": "Central 235+ Micro-Sites, 279 Free AI Calculators, 90 Vector-QR PDFs & 21 Telegram Bots (2027)",
+  "name": "Central 240+ Micro-Sites, 284 Free AI Calculators, 92 Vector-QR PDFs & 21 Telegram Bots (2027)",
   "updated_at": "2026-12-22",
   "hub_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/",
   "llms_txt_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/llms.txt",
+  "openapi_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/api/openapi.json",
+  "mcp_manifest_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/.well-known/mcp.json",
+  "maps_benchmark_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/api/maps-benchmark-cities.json",
   "atom_feed_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/atom.xml",
   "rss_feed_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/feed.xml",
-  "json_feed_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/feed.json",
   "quiz_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-qual-bot-ideal-2027.html",
   "comparison_matrix_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/comparativo-21-bots-ia-telegram-precos-pix-usd-eur-mxn-2027.html",
-  "b2b_roi_simulator_url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/calculadora-receita-perdida-atendimento-noturno-google-maps-2027.html",
   "biolink_url": "https://sharkbot.com.br/b/radar-renda-ia",
   "counts": {
-    "standalone_microsites": 235,
-    "interactive_html_tools": 279,
-    "pdf_playbooks": 90,
-    "audited_maps_businesses": 1294,
-    "audited_maps_cities": 65,
-    "audited_maps_direct_contacts": 472,
+    "standalone_microsites": 240,
+    "interactive_html_tools": 284,
+    "pdf_playbooks": 92,
+    "audited_maps_businesses": 1432,
+    "audited_maps_cities": 71,
+    "audited_maps_direct_contacts": 523,
     "canonical_telegram_bots": 21
   },
   "canonical_bots": [
@@ -248,6 +249,10 @@
       "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/free-local-business-after-hours-google-maps-revenue-calculator-2027.html"
     },
     {
+      "title": "Free Mcp Server Json Config Generator Claude Cursor 2027",
+      "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/free-mcp-server-json-config-generator-claude-cursor-2027.html"
+    },
+    {
       "title": "Free New Year 2027 4K Fireworks Drone Veo 3 Json Builder",
       "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/free-new-year-2027-4k-fireworks-drone-veo-3-json-builder.html"
     },
@@ -438,6 +443,10 @@
     {
       "title": "Generador Resenas 5 Estrellas Google Maps Negocios Ia 2027",
       "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/generador-resenas-5-estrellas-google-maps-negocios-ia-2027.html"
+    },
+    {
+      "title": "Generador Reservas Directas Hotel Airbnb Google Maps Ia 24H",
+      "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/generador-reservas-directas-hotel-airbnb-google-maps-ia-24h.html"
     },
     {
       "title": "Generador Scripts Cierre Ventas Whatsapp Negocios Ia 2027",
@@ -816,6 +825,10 @@
       "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-qualificacao-leads-imobiliaria-corretor-imoveis-ia-2027.html"
     },
     {
+      "title": "Gerador Reservas Hotel Pousada Airbnb Temporada Ia 2027",
+      "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-reservas-hotel-pousada-airbnb-temporada-ia-2027.html"
+    },
+    {
       "title": "Gerador Reservas Restaurante Buffet Confeitaria Google Maps Ia",
       "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-reservas-restaurante-buffet-confeitaria-google-maps-ia.html"
     },
@@ -874,6 +887,10 @@
     {
       "title": "Gerador Video 4K Ano Novo 2027 Fogos Retrospectiva Veo 3",
       "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-video-4k-ano-novo-2027-fogos-retrospectiva-veo-3.html"
+    },
+    {
+      "title": "Gerador Video 4K Carros Esportivos Estetica Automotiva Veo 3",
+      "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-video-4k-carros-esportivos-estetica-automotiva-veo-3.html"
     },
     {
       "title": "Gerador Video 4K Pizzaria Acai Delivery Food Porn Veo 3 2027",
@@ -1030,6 +1047,10 @@
     {
       "title": "Radar Passagens Baratas Bugs Tarifa Cupons Telegram",
       "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/radar-passagens-baratas-bugs-tarifa-cupons-telegram.html"
+    },
+    {
+      "title": "Ranking 70 Cidades Empresas Google Maps Secretaria Ia 2027",
+      "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/ranking-70-cidades-empresas-google-maps-secretaria-ia-2027.html"
     },
     {
       "title": "Rastreador Bugs Preco Cupons Empilhaveis Shopee Amazon 2027",
@@ -1326,6 +1347,10 @@
       "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/guia-vender-olx-marketplace-mercado-livre-afiliados-ia-2027.pdf"
     },
     {
+      "title": "Guia Videos 4K Carros Esportivos Motos Estetica Automotiva Veo 3 2027",
+      "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/guia-videos-4k-carros-esportivos-motos-estetica-automotiva-veo-3-2027.pdf"
+    },
+    {
       "title": "Guia Videos 4K Food Porn Delivery Pizzaria Acai Veo 3 2027",
       "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/guia-videos-4k-food-porn-delivery-pizzaria-acai-veo-3-2027.pdf"
     },
@@ -1424,6 +1449,10 @@
     {
       "title": "Manual Fechar 3 Clientes Por Semana Google Maps Secretaria Ia 2027",
       "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/manual-fechar-3-clientes-por-semana-google-maps-secretaria-ia-2027.pdf"
+    },
+    {
+      "title": "Manual Hoteis Pousadas Chales Airbnb Reservas Diretas Sem Taxa Ia 2027",
+      "url": "https://jr-fernando.github.io/viral-ai-tiktok-hub/pdfs/manual-hoteis-pousadas-chales-airbnb-reservas-diretas-sem-taxa-ia-2027.pdf"
     },
     {
       "title": "Manual Imobiliarias Corretores Plantao Ia 24H Google Maps 2027",
