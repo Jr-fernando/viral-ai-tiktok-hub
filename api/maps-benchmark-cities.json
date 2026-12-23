@@ -1,12 +1,13 @@
 {
-  "updated_at": "2026-12-22",
-  "total_audited_businesses": 1503,
-  "total_cities": 82,
+  "updated_at": "2026-12-23",
+  "total_audited_businesses": 1560,
+  "total_cities": 89,
   "segments": {
-    "Clínica & Saúde": 287,
+    "Clínica & Saúde": 321,
     "Hotel & Pousada": 134,
     "Clínica Odontológica": 601,
     "Advocacia & Jurídico": 34,
+    "Contabilidade & CNPJ": 23,
     "Restaurante & Gastronomia": 26,
     "Salão & Barbearia": 137,
     "Pet Shop & Veterinária": 9,
@@ -26,15 +27,19 @@
   "cities": [
     {
       "city": "São Paulo - SP",
-      "audited_businesses": 167
+      "audited_businesses": 169
     },
     {
       "city": "Rio de Janeiro - RJ",
-      "audited_businesses": 101
+      "audited_businesses": 111
     },
     {
       "city": "Belo Horizonte - MG",
-      "audited_businesses": 74
+      "audited_businesses": 78
+    },
+    {
+      "city": "Curitiba - PR",
+      "audited_businesses": 73
     },
     {
       "city": "Campinas - SP",
@@ -43,10 +48,6 @@
     {
       "city": "Porto Alegre - RS",
       "audited_businesses": 67
-    },
-    {
-      "city": "Curitiba - PR",
-      "audited_businesses": 66
     },
     {
       "city": "Brasília - DF",
@@ -189,7 +190,15 @@
       "audited_businesses": 9
     },
     {
+      "city": "Araraquara - SP",
+      "audited_businesses": 8
+    },
+    {
       "city": "Recife - PE",
+      "audited_businesses": 8
+    },
+    {
+      "city": "São Carlos - SP",
       "audited_businesses": 8
     },
     {
@@ -221,11 +230,19 @@
       "audited_businesses": 5
     },
     {
+      "city": "Franca - SP",
+      "audited_businesses": 5
+    },
+    {
       "city": "Itajaí - SC",
       "audited_businesses": 5
     },
     {
       "city": "João Pessoa - PB",
+      "audited_businesses": 5
+    },
+    {
+      "city": "Novo Hamburgo - RS",
       "audited_businesses": 5
     },
     {
@@ -238,6 +255,10 @@
     },
     {
       "city": "Cascavel - PR",
+      "audited_businesses": 4
+    },
+    {
+      "city": "Governador Valadares - MG",
       "audited_businesses": 4
     },
     {
@@ -285,6 +306,10 @@
       "audited_businesses": 3
     },
     {
+      "city": "Limeira - SP",
+      "audited_businesses": 3
+    },
+    {
       "city": "Orlando - FL (USA)",
       "audited_businesses": 3
     },
@@ -318,6 +343,10 @@
     },
     {
       "city": "Indaiatuba - SP",
+      "audited_businesses": 1
+    },
+    {
+      "city": "Ipatinga - MG",
       "audited_businesses": 1
     },
     {
