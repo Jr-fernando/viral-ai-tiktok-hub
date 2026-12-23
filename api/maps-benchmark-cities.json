@@ -1,9 +1,9 @@
 {
   "updated_at": "2026-12-23",
-  "total_audited_businesses": 1560,
-  "total_cities": 89,
+  "total_audited_businesses": 1615,
+  "total_cities": 95,
   "segments": {
-    "Clínica & Saúde": 321,
+    "Clínica & Saúde": 358,
     "Hotel & Pousada": 134,
     "Clínica Odontológica": 601,
     "Advocacia & Jurídico": 34,
@@ -14,6 +14,7 @@
     "Salão & Estética": 13,
     "Clínica Médica & Psicologia": 37,
     "Clínica Dental (MX)": 31,
+    "Estúdio Fotográfico & Vídeo": 18,
     "Imobiliária & Corretores": 42,
     "Clínica Dentária (PT)": 61,
     "Clínica Dental (ES)": 29,
@@ -27,19 +28,19 @@
   "cities": [
     {
       "city": "São Paulo - SP",
-      "audited_businesses": 169
+      "audited_businesses": 180
     },
     {
       "city": "Rio de Janeiro - RJ",
-      "audited_businesses": 111
+      "audited_businesses": 116
     },
     {
       "city": "Belo Horizonte - MG",
-      "audited_businesses": 78
+      "audited_businesses": 79
     },
     {
       "city": "Curitiba - PR",
-      "audited_businesses": 73
+      "audited_businesses": 74
     },
     {
       "city": "Campinas - SP",
@@ -130,6 +131,10 @@
       "audited_businesses": 19
     },
     {
+      "city": "Pouso Alegre - MG",
+      "audited_businesses": 19
+    },
+    {
       "city": "Santo André - SP",
       "audited_businesses": 19
     },
@@ -190,6 +195,10 @@
       "audited_businesses": 9
     },
     {
+      "city": "Varginha - MG",
+      "audited_businesses": 9
+    },
+    {
       "city": "Araraquara - SP",
       "audited_businesses": 8
     },
@@ -239,6 +248,10 @@
     },
     {
       "city": "João Pessoa - PB",
+      "audited_businesses": 5
+    },
+    {
+      "city": "Mogi das Cruzes - SP",
       "audited_businesses": 5
     },
     {
@@ -330,12 +343,24 @@
       "audited_businesses": 2
     },
     {
+      "city": "Poços de Caldas - MG",
+      "audited_businesses": 2
+    },
+    {
       "city": "São José do Rio Preto - SP",
       "audited_businesses": 2
     },
     {
       "city": "Volta Redonda - RJ",
       "audited_businesses": 2
+    },
+    {
+      "city": "Atibaia - SP",
+      "audited_businesses": 1
+    },
+    {
+      "city": "Bragança Paulista - SP",
+      "audited_businesses": 1
     },
     {
       "city": "Criciúma - SC",

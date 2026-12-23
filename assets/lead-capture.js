@@ -270,4 +270,23 @@
       }
     }
   });
+
+  // v4.1 Inline Desktop Fallback Helper: injects a clean 1-click Telegram Web browser link below inline CTA blocks!
+  try {
+    var ctaBlocks = document.querySelectorAll('.btns, .cta-stack, .actions');
+    for (var bi = 0; bi < ctaBlocks.length; bi++) {
+      var blk = ctaBlocks[bi];
+      if (blk.querySelector('a[href*="web.telegram.org"]')) continue;
+      if (!blk.querySelector('a[href*="paylume.fans/l/"], a[href*="phantoms.group/l/"], a[href*="t.me/"]')) continue;
+      var note = document.createElement('div');
+      note.style.cssText = 'grid-column:1/-1;text-align:center;margin-top:6px;font-size:0.79rem;color:#94a3b8;';
+      var webTxt = lang.indexOf('en') === 0
+        ? '💻 On desktop without Telegram installed? <a href="' + botWebFallbackUrl + '" target="_blank" rel="noopener" style="color:#7dd3fc;font-weight:800;text-decoration:underline;">Open @' + cfg.botHandle + ' directly in your Web Browser →</a>'
+        : lang.indexOf('es') === 0
+        ? '💻 ¿En PC sin la app instalada? <a href="' + botWebFallbackUrl + '" target="_blank" rel="noopener" style="color:#7dd3fc;font-weight:800;text-decoration:underline;">Abrir @' + cfg.botHandle + ' directo en tu Navegador Web →</a>'
+        : '💻 Está no computador sem o app Telegram? <a href="' + botWebFallbackUrl + '" target="_blank" rel="noopener" style="color:#7dd3fc;font-weight:800;text-decoration:underline;">Abrir @' + cfg.botHandle + ' direto no Navegador (Telegram Web) →</a>';
+      note.innerHTML = webTxt;
+      blk.appendChild(note);
+    }
+  } catch (err) {}
 })();
