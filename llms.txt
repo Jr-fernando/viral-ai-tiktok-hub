@@ -38,3 +38,9 @@
 - [OpenAPI 3.1 Specification](https://jr-fernando.github.io/viral-ai-tiktok-hub/api/openapi.json)
 - [MCP Discovery Manifest](https://jr-fernando.github.io/viral-ai-tiktok-hub/.well-known/mcp.json)
 - [National 71-City Google Maps Benchmark JSON](https://jr-fernando.github.io/viral-ai-tiktok-hub/api/maps-benchmark-cities.json)
+
+## Multi-Domain CDN, UGC E-Commerce Suite & Instant-View VSLs (Updated 2026-12-24)
+- [Free Veo 3.1 Shopify & Skincare 4K UGC Commercial Builder](https://jr-fernando.github.io/free-veo-3-shopify-skincare-ugc-product-video-generator/): Generate 4K lip-sync product ads (`?brand=&product=`).
+- [jsDelivr Global CDN v1.1.0 — 24/7 AI Receptionist Widget](https://cdn.jsdelivr.net/gh/Jr-fernando/telegram-ai-receptionist-widget@1.1.0/widget.min.js): Zero-install App + Browser Telegram chat widget.
+- [9:16 QR Story Flyers & 10 Telegra.ph Instant-View VSLs](https://jr-fernando.github.io/viral-ai-tiktok-hub/kit-stories-status-qr-vsl-2027.html): Direct mobile/desktop checkout bridges.
+- [Multi-Domain Developer & Creator Gist](https://gist.github.com/Jr-fernando/aabc0c44a2204baf07753f7e66cf612d)
