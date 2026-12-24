@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador Grátis de Ganhos em Dólar Avaliando IA (Home Office RLHF 2027 — PT/EN/ES)</title>
+  <meta name="description" content="Calcule quanto você pode ganhar por mês em Dólar (convertido para Real PIX) trabalhando de casa como avaliador de IA (RLHF) e teste seu nível no simulado prático de 3 questões.">
+  <link rel="canonical" href="https://jr-fernando.github.io/viral-ai-tiktok-hub/simulador-ganhos-dolar-vagas-ia-home-office-2027.html">
+  <meta property="og:title" content="Simulador de Ganhos em Dólar Home Office IA + Teste Prático RLHF (2027)">
+  <meta property="og:description" content="Simule de 5h a 25h semanais (US$ 15 a US$ 38/h) e treine no mini-teste prático de aprovação em plataformas remotas de IA.">
+  <meta property="og:image" content="https://jr-fernando.github.io/viral-ai-tiktok-hub/assets/banners/og-global-ai-tools-veo3-remote-usd.png">
+  <meta property="og:type" content="website">
+  <style>
+    :root { --bg:#080d18; --card:#111a2f; --line:#24355a; --em:#10b981; --gold:#f59e0b; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; padding-bottom:90px; }
+    .wrap { max-width:1060px; margin:0 auto; padding:26px 16px; }
+    .lang-bar { display:flex; justify-content:flex-end; gap:8px; margin-bottom:14px; }
+    .lbtn { background:#15203b; color:var(--text); border:1px solid var(--line); border-radius:999px; padding:6px 13px; cursor:pointer; font-weight:700; font-size:.82rem; }
+    .lbtn.active { background:var(--em); color:#04130d; border-color:var(--em); }
+    .hero { background:linear-gradient(145deg,#112338,#0a101f); border:1px solid var(--line); border-radius:20px; padding:26px 22px; margin-bottom:22px; }
+    .grid { display:grid; grid-template-columns:1fr 1.1fr; gap:20px; }
+    @media(max-width:860px){ .grid{ grid-template-columns:1fr; } }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px; }
+    label { display:block; font-weight:700; font-size:.88rem; margin:11px 0 5px; color:#cbd5e1; }
+    select, input { width:100%; background:#091020; color:var(--text); border:1px solid #324673; border-radius:10px; padding:10px 12px; font-size:.94rem; }
+    .kpis { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:12px 0; }
+    .kpi { background:#070d1a; border:1px solid #283b64; border-radius:13px; padding:14px; text-align:center; }
+    .kpi b { display:block; font-size:1.45rem; color:var(--em); }
+    .qbox { background:#081020; border:1px solid #2c406e; border-radius:13px; padding:14px; margin-top:10px; }
+    .opt { display:block; width:100%; text-align:left; background:#14203b; color:#e2e8f0; border:1px solid #314675; border-radius:10px; padding:10px 12px; margin-top:8px; cursor:pointer; font-size:.89rem; }
+    .opt:hover { border-color:var(--em); }
+    .btn { display:inline-block; text-align:center; padding:12px 16px; border-radius:11px; font-weight:800; text-decoration:none; cursor:pointer; border:none; font-size:.93rem; width:100%; margin-top:8px; }
+    .b-em { background:linear-gradient(135deg,#10b981,#059669); color:#04130d; }
+    .b-go { background:linear-gradient(135deg,#f59e0b,#d97706); color:#170d02; }
+    .b-dk { background:#1a2644; color:#e2e8f0; border:1px solid #354b7c; }
+    .cta-box { margin-top:22px; background:linear-gradient(145deg,#0d2524,#111a30); border:1px solid var(--em); border-radius:18px; padding:20px; }
+    .cta-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(235px,1fr)); gap:10px; margin-top:12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="lang-bar">
+      <button class="lbtn active" id="bl-pt" onclick="setMode('pt')">🇧🇷 Português (PIX)</button>
+      <button class="lbtn" id="bl-en" onclick="setMode('en')">🇺🇸 English ($5 USD)</button>
+      <button class="lbtn" id="bl-es" onclick="setMode('es')">🇲🇽 Español</button>
+    </div>
+
+    <section class="hero">
+      <div style="font-size:.77rem;font-weight:800;color:var(--gold);letter-spacing:.05em;" id="hp">VAGAS HOME OFFICE EM DÓLAR • AVALIADOR DE IA (RLHF) 2027</div>
+      <h1 id="hh" style="margin:8px 0 10px;font-size:clamp(1.5rem,3.2vw,2.25rem);">Simulador de Ganhos em Dólar Avaliando IA + Mini-Teste Prático</h1>
+      <p id="hs" style="color:var(--muted);margin:0;">Descubra quanto 5 a 25 horas semanais avaliando respostas de IA rendem no seu bolso e faça o teste rápido de rubrica para não reprovar na triagem inicial.</p>
+    </section>
+
+    <div class="grid">
+      <div class="panel">
+        <label id="lh">Horas Livres por Semana (Flexível)</label>
+        <input id="hrs" type="range" min="4" max="30" value="10" oninput="calcR()">
+        <div style="text-align:right;font-weight:800;color:var(--gold);" id="hrsLbl">10 horas/semana</div>
+
+        <label id="lt">Nível / Categoria de Avaliação</label>
+        <select id="tier" onchange="calcR()">
+          <option value="16">Avaliador Idioma Nativo Geral (US$ 16/h)</option>
+          <option value="24">Bilíngue Português/Espanhol + Inglês (US$ 24/h)</option>
+          <option value="36">Especialista Redação, Vídeo/Áudio QA ou Código (US$ 36/h)</option>
+        </select>
+
+        <div class="kpis">
+          <div class="kpi"><b id="kUsd">US$ 688/mês</b>Receita Mensal em Dólar</div>
+          <div class="kpi"><b id="kLoc" style="color:var(--gold);">R$ 3.990/mês</b>Convertido p/ Sua Moeda</div>
+        </div>
+        <p style="font-size:.84rem;color:var(--muted);margin:0;">*Cálculo baseado em 4,3 semanas/mês (câmbio referência R$ 5,80 / US$ 1). Pagamentos via PayPal, Payoneer ou Husky/Wise direto na sua conta PIX.</p>
+      </div>
+
+      <div class="panel">
+        <strong style="color:var(--em);" id="qt">🧪 Simulado Rápido de Rubrica RLHF (Por Que 70% Reprovam):</strong>
+        <div class="qbox">
+          <p style="margin:0 0 8px;font-size:.91rem;" id="qp"><strong>Cenário:</strong> O usuário pediu <em>"Liste 3 benefícios do magnésio em até 40 palavras, SEM usar emojis"</em>. A Resposta A escreveu um texto brilhante de 95 palavras com 2 emojis. A Resposta B escreveu 34 palavras diretas, corretas e sem emojis. Qual vence na avaliação oficial?</p>
+          <button class="opt" onclick="ans(false)" id="oa">A) Resposta A, porque está mais detalhada e amigável.</button>
+          <button class="opt" onclick="ans(true)" id="ob">B) Resposta B, porque cumpriu 100% das restrições negativas (limite de palavras + zero emojis) com precisão factual.</button>
+          <div id="qfb" style="margin-top:10px;font-weight:700;font-size:.89rem;"></div>
+        </div>
+      </div>
+    </div>
+
+    <section class="cta-box">
+      <h2 id="ch" style="margin:0 0 6px;font-size:1.28rem;">🚀 Quer a Lista Verificada de Plataformas Abertas + Guia Passo a Passo Para Passar de Primeira?</h2>
+      <p id="cp" style="margin:0;color:#cbd5e1;font-size:.94rem;">Evite vagas falsas e semanas batendo cabeça: acesse o roteiro mastigado de cadastro, modelo de currículo bilíngue, gabarito de rubricas RLHF e recebimento no Brasil — direto no App Telegram ou Navegador Sem Instalar!</p>
+      <div class="cta-grid btns" id="cg"></div>
+    </section>
+  </div>
+
+  <script>
+    let M = "pt";
+    function setMode(m){
+      M = m;
+      ["pt","en","es"].forEach(k=>document.getElementById("bl-"+k).classList.toggle("active",k===M));
+      document.getElementById("qfb").textContent = "";
+      if(M==="en"){
+        document.getElementById("hp").textContent="REMOTE AI RATER & RLHF WORK-FROM-HOME SIMULATOR • 2027";
+        document.getElementById("hh").textContent="Remote AI Evaluation Income Calculator ($16–$36/hr) + Practice Rubric";
+        document.getElementById("hs").textContent="Estimate your monthly side income rating AI responses from home and test the #1 rubric rule that trips up 70% of applicants.";
+        document.getElementById("qp").innerHTML="<strong>Prompt Scenario:</strong> User asks for <em>'3 magnesium benefits under 40 words with ZERO emojis.'</em> Response A is eloquent (95 words + 2 emojis). Response B is 34 accurate words with zero emojis. Which wins in official SxS RLHF scoring?";
+        document.getElementById("oa").textContent="A) Response A — more detailed and engaging.";
+        document.getElementById("ob").textContent="B) Response B — satisfies 100% of negative constraints + factual accuracy.";
+        document.getElementById("ch").textContent="🚀 Unlock Verified Remote AI Platforms & Passing Rubric Playbooks ($5 USD)";
+        document.getElementById("cp").textContent="Instant 24/7 access inside @RemoteAIGigsUSDVIPBot — works in the Telegram App or right inside your Desktop Browser (zero install).";
+        document.getElementById("cg").innerHTML =
+          '<a class="btn b-go" href="https://paylume.fans/l/remote-jobs-vip" target="_blank" rel="noopener">📱 Open @RemoteAIGigsUSDVIPBot ($5 USD)</a>'+
+          '<a class="btn b-em" href="https://web.telegram.org/k/#@RemoteAIGigsUSDVIPBot" target="_blank" rel="noopener">💻 Open in Browser (No App Needed)</a>'+
+          '<a class="btn b-dk" href="https://github.com/Jr-fernando/awesome-remote-ai-jobs-rlhf-work-from-home-2027" target="_blank" rel="noopener">⭐ Free RLHF Rubric Repo (GitHub)</a>';
+      } else if(M==="es"){
+        document.getElementById("hp").textContent="TRABAJO REMOTO EN DÓLARES • EVALUADOR DE IA (RLHF) 2027";
+        document.getElementById("hh").textContent="Simulador de Ingresos en USD Evaluando IA desde Casa";
+        document.getElementById("cg").innerHTML =
+          '<a class="btn b-go" href="https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-qual-bot-ideal-2027.html?lang=es" target="_blank" rel="noopener">🧭 Quiz 15s en Español</a>'+
+          '<a class="btn b-em" href="https://web.telegram.org/k/#@RemoteAIGigsUSDVIPBot" target="_blank" rel="noopener">💻 Abrir @RemoteAIGigsUSDVIPBot (Web)</a>';
+      } else {
+        document.getElementById("cg").innerHTML =
+          '<a class="btn b-go" href="https://paylume.fans/l/vagas-remotas-vip" target="_blank" rel="noopener">📱 Abrir @VagasHomeOfficeDolarBot no App</a>'+
+          '<a class="btn b-em" href="https://web.telegram.org/k/#@VagasHomeOfficeDolarBot" target="_blank" rel="noopener">💻 Abrir no Navegador (Sem Instalar)</a>'+
+          '<a class="btn b-dk" href="https://web.telegram.org/k/#@rendacomiabot" target="_blank" rel="noopener">🤖 Ver Também @rendacomiabot (Web)</a>';
+      }
+      calcR();
+    }
+
+    function calcR(){
+      const h = parseInt(document.getElementById("hrs").value, 10) || 10;
+      const rate = parseFloat(document.getElementById("tier").value) || 16;
+      document.getElementById("hrsLbl").textContent = h + (M==="en" ? " hrs/week" : " horas/semana");
+      const usd = Math.round(h * rate * 4.3);
+      document.getElementById("kUsd").textContent = "US$ " + usd.toLocaleString("en-US") + (M==="en" ? "/mo" : "/mês");
+      if(M==="en"){
+        document.getElementById("kLoc").textContent = "$" + (usd * 12).toLocaleString("en-US") + "/yr";
+      } else if(M==="es"){
+        document.getElementById("kLoc").textContent = "MX$ " + Math.round(usd * 20.1).toLocaleString("es-MX") + "/mes";
+      } else {
+        document.getElementById("kLoc").textContent = "R$ " + Math.round(usd * 5.8).toLocaleString("pt-BR") + "/mês";
+      }
+    }
+
+    function ans(ok){
+      const box = document.getElementById("qfb");
+      if(ok){
+        box.style.color = "#34d399";
+        box.textContent = M==="en"
+          ? "✅ Correct! Instruction Following overrides verbosity in official RLHF rubrics. Unlock all full test playbooks below!"
+          : "✅ Acertou em cheio! Cumprir restrições negativas vale mais que texto longo na rubrica oficial RLHF. Destrave o guia completo abaixo!";
+      } else {
+        box.style.color = "#fbbf24";
+        box.textContent = M==="en"
+          ? "⚠️ Careful! That mistake fails 70% of candidates: violating word count or negative constraints forces an Instruction Following penalty."
+          : "⚠️ Quase! Esse é o erro que reprova 70% dos iniciantes: violar limite de palavras ou restrição negativa gera penalidade imediata na rubrica.";
+      }
+    }
+
+    const ql = (new URLSearchParams(location.search).get("lang") || navigator.language || "pt").toLowerCase();
+    setMode(ql.startsWith("en") ? "en" : (ql.startsWith("es") ? "es" : "pt"));
+  </script>
+  <script src="assets/lead-capture.js" defer></script>
+</body>
+</html>
