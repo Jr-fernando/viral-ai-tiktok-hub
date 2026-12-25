@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-25T20:13:12Z",
+  "updated_at": "2026-12-25T21:19:03Z",
   "ecosystem_metrics": {
     "standalone_microsites_da98": 312,
     "awesome_repositories_da98": 18,
     "telegraph_instant_view_vsls_da91": 42,
     "vector_qr_pdfs": 132,
-    "audited_local_businesses": 3103,
-    "private_commercial_companies": 1637,
-    "audited_cities": 185,
+    "audited_local_businesses": 3470,
+    "private_commercial_companies": 1999,
+    "audited_cities": 194,
     "jsdelivr_cdn_widget": "https://cdn.jsdelivr.net/gh/Jr-fernando/telegram-ai-receptionist-widget@1.1.0/widget.min.js"
   },
   "bots_count": 21,
