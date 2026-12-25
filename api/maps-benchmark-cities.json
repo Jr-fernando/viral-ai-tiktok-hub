@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-25T17:18:57Z",
-  "total_cities": 170,
-  "total_audited_businesses": 2223,
-  "total_direct_public_contacts": 780,
+  "updated_at": "2026-12-25T17:22:55Z",
+  "total_cities": 172,
+  "total_audited_businesses": 2466,
+  "total_direct_public_contacts": 1023,
   "cities": [
+    "Alfenas - MG",
     "Altamira - PA",
     "Americana - SP",
     "Araguaína - TO",
@@ -46,6 +47,7 @@
     "Canoas - RS",
     "Caraguatatuba - SP",
     "Cascavel - PR",
+    "Catalão - GO",
     "Catanduva - SP",
     "Chapecó - SC",
     "Ciudad de México - MX",
