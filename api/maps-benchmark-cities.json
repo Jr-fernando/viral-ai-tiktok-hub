@@ -1,438 +1,159 @@
 {
-  "updated_at": "2026-12-24",
-  "total_audited_businesses": 1669,
-  "total_cities": 102,
-  "segments": {
-    "Clínica & Saúde": 412,
-    "Hotel & Pousada": 134,
-    "Clínica Odontológica": 601,
-    "Advocacia & Jurídico": 34,
-    "Contabilidade & CNPJ": 23,
-    "Restaurante & Gastronomia": 26,
-    "Salão & Barbearia": 137,
-    "Pet Shop & Veterinária": 9,
-    "Salão & Estética": 13,
-    "Clínica Médica & Psicologia": 37,
-    "Clínica Dental (MX)": 31,
-    "Estúdio Fotográfico & Vídeo": 18,
-    "Imobiliária & Corretores": 42,
-    "Clínica Dentária (PT)": 61,
-    "Clínica Dental (ES)": 29,
-    "Dental & MedSpa (US)": 7,
-    "Escola & Cursos": 7,
-    "Escritório de Advocacia": 1,
-    "Veterinária & Pet": 1,
-    "Academia & Pilates": 15,
-    "Clínica Dental (CO)": 31
-  },
+  "updated_at": "2026-12-25T01:18:10Z",
+  "total_cities": 149,
+  "total_audited_businesses": 1928,
+  "total_direct_public_contacts": 679,
   "cities": [
-    {
-      "city": "São Paulo - SP",
-      "audited_businesses": 180
-    },
-    {
-      "city": "Rio de Janeiro - RJ",
-      "audited_businesses": 116
-    },
-    {
-      "city": "Belo Horizonte - MG",
-      "audited_businesses": 79
-    },
-    {
-      "city": "Curitiba - PR",
-      "audited_businesses": 74
-    },
-    {
-      "city": "Campinas - SP",
-      "audited_businesses": 68
-    },
-    {
-      "city": "Porto Alegre - RS",
-      "audited_businesses": 67
-    },
-    {
-      "city": "Brasília - DF",
-      "audited_businesses": 61
-    },
-    {
-      "city": "Florianópolis - SC",
-      "audited_businesses": 55
-    },
-    {
-      "city": "Blumenau - SC",
-      "audited_businesses": 44
-    },
-    {
-      "city": "Búzios - RJ",
-      "audited_businesses": 35
-    },
-    {
-      "city": "Lisboa - Portugal",
-      "audited_businesses": 35
-    },
-    {
-      "city": "Teresina - PI",
-      "audited_businesses": 34
-    },
-    {
-      "city": "Bogotá - CO",
-      "audited_businesses": 31
-    },
-    {
-      "city": "Salvador - BA",
-      "audited_businesses": 30
-    },
-    {
-      "city": "Balneário Camboriú - SC",
-      "audited_businesses": 29
-    },
-    {
-      "city": "Madrid - ES",
-      "audited_businesses": 29
-    },
-    {
-      "city": "Joinville - SC",
-      "audited_businesses": 28
-    },
-    {
-      "city": "Porto - Portugal",
-      "audited_businesses": 26
-    },
-    {
-      "city": "São José dos Campos - SP",
-      "audited_businesses": 24
-    },
-    {
-      "city": "Fortaleza - CE",
-      "audited_businesses": 22
-    },
-    {
-      "city": "Natal - RN",
-      "audited_businesses": 22
-    },
-    {
-      "city": "Chapecó - SC",
-      "audited_businesses": 21
-    },
-    {
-      "city": "Goiânia - GO",
-      "audited_businesses": 21
-    },
-    {
-      "city": "Cuiabá - MT",
-      "audited_businesses": 20
-    },
-    {
-      "city": "Sorocaba - SP",
-      "audited_businesses": 20
-    },
-    {
-      "city": "Gramado - RS",
-      "audited_businesses": 19
-    },
-    {
-      "city": "Pouso Alegre - MG",
-      "audited_businesses": 19
-    },
-    {
-      "city": "Santo André - SP",
-      "audited_businesses": 19
-    },
-    {
-      "city": "São Bernardo do Campo - SP",
-      "audited_businesses": 19
-    },
-    {
-      "city": "Ciudad de México - MX",
-      "audited_businesses": 18
-    },
-    {
-      "city": "Macapá - AP",
-      "audited_businesses": 17
-    },
-    {
-      "city": "Uberlândia - MG",
-      "audited_businesses": 17
-    },
-    {
-      "city": "Boa Vista - RR",
-      "audited_businesses": 16
-    },
-    {
-      "city": "Presidente Prudente - SP",
-      "audited_businesses": 16
-    },
-    {
-      "city": "Caldas Novas - GO",
-      "audited_businesses": 14
-    },
-    {
-      "city": "São Leopoldo - RS",
-      "audited_businesses": 14
-    },
-    {
-      "city": "Araçatuba - SP",
-      "audited_businesses": 13
-    },
-    {
-      "city": "Manaus - AM",
-      "audited_businesses": 13
-    },
-    {
-      "city": "Monterrey - MX",
-      "audited_businesses": 13
-    },
-    {
-      "city": "Guarulhos - SP",
-      "audited_businesses": 12
-    },
-    {
-      "city": "Mossoró - RN",
-      "audited_businesses": 12
-    },
-    {
-      "city": "Niterói - RJ",
-      "audited_businesses": 10
-    },
-    {
-      "city": "Campo Grande - MS",
-      "audited_businesses": 9
-    },
-    {
-      "city": "Londrina - PR",
-      "audited_businesses": 9
-    },
-    {
-      "city": "Rio Claro - SP",
-      "audited_businesses": 9
-    },
-    {
-      "city": "Taubaté - SP",
-      "audited_businesses": 9
-    },
-    {
-      "city": "Varginha - MG",
-      "audited_businesses": 9
-    },
-    {
-      "city": "Araraquara - SP",
-      "audited_businesses": 8
-    },
-    {
-      "city": "Recife - PE",
-      "audited_businesses": 8
-    },
-    {
-      "city": "São Carlos - SP",
-      "audited_businesses": 8
-    },
-    {
-      "city": "Vila Velha - ES",
-      "audited_businesses": 8
-    },
-    {
-      "city": "Petrolina - PE",
-      "audited_businesses": 7
-    },
-    {
-      "city": "Ribeirão Preto - SP",
-      "audited_businesses": 7
-    },
-    {
-      "city": "Belém - PA",
-      "audited_businesses": 6
-    },
-    {
-      "city": "Foz do Iguaçu - PR",
-      "audited_businesses": 6
-    },
-    {
-      "city": "Santos - SP",
-      "audited_businesses": 6
-    },
-    {
-      "city": "Bauru - SP",
-      "audited_businesses": 5
-    },
-    {
-      "city": "Franca - SP",
-      "audited_businesses": 5
-    },
-    {
-      "city": "Itajaí - SC",
-      "audited_businesses": 5
-    },
-    {
-      "city": "João Pessoa - PB",
-      "audited_businesses": 5
-    },
-    {
-      "city": "Mogi das Cruzes - SP",
-      "audited_businesses": 5
-    },
-    {
-      "city": "Novo Hamburgo - RS",
-      "audited_businesses": 5
-    },
-    {
-      "city": "São Caetano do Sul - SP",
-      "audited_businesses": 5
-    },
-    {
-      "city": "São Luís - MA",
-      "audited_businesses": 5
-    },
-    {
-      "city": "Cascavel - PR",
-      "audited_businesses": 4
-    },
-    {
-      "city": "Governador Valadares - MG",
-      "audited_businesses": 4
-    },
-    {
-      "city": "Maceió - AL",
-      "audited_businesses": 4
-    },
-    {
-      "city": "Miami - FL (USA)",
-      "audited_businesses": 4
-    },
-    {
-      "city": "Osasco - SP",
-      "audited_businesses": 4
-    },
-    {
-      "city": "Palmas - TO",
-      "audited_businesses": 4
-    },
-    {
-      "city": "Petrópolis - RJ",
-      "audited_businesses": 4
-    },
-    {
-      "city": "Ponta Grossa - PR",
-      "audited_businesses": 4
-    },
-    {
-      "city": "Porto Velho - RO",
-      "audited_businesses": 4
-    },
-    {
-      "city": "Rondonópolis - MT",
-      "audited_businesses": 4
-    },
-    {
-      "city": "Barreiras - BA",
-      "audited_businesses": 3
-    },
-    {
-      "city": "Canoas - RS",
-      "audited_businesses": 3
-    },
-    {
-      "city": "Divinópolis - MG",
-      "audited_businesses": 3
-    },
-    {
-      "city": "Dourados - MS",
-      "audited_businesses": 3
-    },
-    {
-      "city": "Limeira - SP",
-      "audited_businesses": 3
-    },
-    {
-      "city": "Orlando - FL (USA)",
-      "audited_businesses": 3
-    },
-    {
-      "city": "Americana - SP",
-      "audited_businesses": 2
-    },
-    {
-      "city": "Barueri - SP",
-      "audited_businesses": 2
-    },
-    {
-      "city": "Campos do Jordão - SP",
-      "audited_businesses": 2
-    },
-    {
-      "city": "Guarapuava - PR",
-      "audited_businesses": 2
-    },
-    {
-      "city": "Juiz de Fora - MG",
-      "audited_businesses": 2
-    },
-    {
-      "city": "Poços de Caldas - MG",
-      "audited_businesses": 2
-    },
-    {
-      "city": "São José do Rio Preto - SP",
-      "audited_businesses": 2
-    },
-    {
-      "city": "Volta Redonda - RJ",
-      "audited_businesses": 2
-    },
-    {
-      "city": "Atibaia - SP",
-      "audited_businesses": 1
-    },
-    {
-      "city": "Bragança Paulista - SP",
-      "audited_businesses": 1
-    },
-    {
-      "city": "Criciúma - SC",
-      "audited_businesses": 1
-    },
-    {
-      "city": "Indaiatuba - SP",
-      "audited_businesses": 1
-    },
-    {
-      "city": "Ipatinga - MG",
-      "audited_businesses": 1
-    },
-    {
-      "city": "Marília - SP",
-      "audited_businesses": 1
-    },
-    {
-      "city": "Montes Claros - MG",
-      "audited_businesses": 1
-    },
-    {
-      "city": "Passo Fundo - RS",
-      "audited_businesses": 1
-    },
-    {
-      "city": "Porto Seguro - BA",
-      "audited_businesses": 1
-    },
-    {
-      "city": "Rio Branco - AC",
-      "audited_businesses": 1
-    },
-    {
-      "city": "Rio Verde - GO",
-      "audited_businesses": 1
-    },
-    {
-      "city": "Sinop - MT",
-      "audited_businesses": 1
-    },
-    {
-      "city": "Sobral - CE",
-      "audited_businesses": 1
-    },
-    {
-      "city": "Vitória - ES",
-      "audited_businesses": 1
-    }
-  ]
+    "Americana - SP",
+    "Araraquara - SP",
+    "Araras - SP",
+    "Araxá - MG",
+    "Araçatuba - SP",
+    "Assis - SP",
+    "Atibaia - SP",
+    "Bagé - RS",
+    "Balneário Camboriú - SC",
+    "Barreiras - BA",
+    "Barretos - SP",
+    "Barueri - SP",
+    "Bauru - SP",
+    "Belo Horizonte - MG",
+    "Belém - PA",
+    "Bento Gonçalves - RS",
+    "Birigui - SP",
+    "Blumenau - SC",
+    "Boa Vista - RR",
+    "Bogotá - CO",
+    "Botucatu - SP",
+    "Bragança Paulista - SP",
+    "Brasília - DF",
+    "Brusque - SC",
+    "Búzios - RJ",
+    "Cachoeiro de Itapemirim - ES",
+    "Caicó - RN",
+    "Caldas Novas - GO",
+    "Campinas - SP",
+    "Campo Grande - MS",
+    "Campo Mourão - PR",
+    "Campos do Jordão - SP",
+    "Canoas - RS",
+    "Cascavel - PR",
+    "Catanduva - SP",
+    "Chapecó - SC",
+    "Ciudad de México - MX",
+    "Conselheiro Lafaiete - MG",
+    "Crato - CE",
+    "Criciúma - SC",
+    "Cuiabá - MT",
+    "Curitiba - PR",
+    "Divinópolis - MG",
+    "Dourados - MS",
+    "Erechim - RS",
+    "Florianópolis - SC",
+    "Formosa - GO",
+    "Fortaleza - CE",
+    "Foz do Iguaçu - PR",
+    "Franca - SP",
+    "Garanhuns - PE",
+    "Goiânia - GO",
+    "Governador Valadares - MG",
+    "Gramado - RS",
+    "Guarapuava - PR",
+    "Guaratinguetá - SP",
+    "Guarulhos - SP",
+    "Iguatu - CE",
+    "Indaiatuba - SP",
+    "Ipatinga - MG",
+    "Itajaí - SC",
+    "Itumbiara - GO",
+    "Jaraguá do Sul - SC",
+    "Jataí - GO",
+    "Jaú - SP",
+    "Joinville - SC",
+    "João Pessoa - PB",
+    "Juiz de Fora - MG",
+    "Lages - SC",
+    "Limeira - SP",
+    "Linhares - ES",
+    "Lisboa - Portugal",
+    "Londrina - PR",
+    "Lucas do Rio Verde - MT",
+    "Luziânia - GO",
+    "Macapá - AP",
+    "Maceió - AL",
+    "Madrid - ES",
+    "Manaus - AM",
+    "Marabá - PA",
+    "Marília - SP",
+    "Miami - FL (USA)",
+    "Mogi das Cruzes - SP",
+    "Monterrey - MX",
+    "Montes Claros - MG",
+    "Mossoró - RN",
+    "Natal - RN",
+    "Niterói - RJ",
+    "Nova Friburgo - RJ",
+    "Novo Hamburgo - RS",
+    "Orlando - FL (USA)",
+    "Osasco - SP",
+    "Ourinhos - SP",
+    "Palmas - TO",
+    "Paranaguá - PR",
+    "Parnaíba - PI",
+    "Passo Fundo - RS",
+    "Passos - MG",
+    "Patos - PB",
+    "Patos de Minas - MG",
+    "Petrolina - PE",
+    "Petrópolis - RJ",
+    "Picos - PI",
+    "Ponta Grossa - PR",
+    "Porto - Portugal",
+    "Porto Alegre - RS",
+    "Porto Seguro - BA",
+    "Porto Velho - RO",
+    "Pouso Alegre - MG",
+    "Poços de Caldas - MG",
+    "Presidente Prudente - SP",
+    "Recife - PE",
+    "Ribeirão Preto - SP",
+    "Rio Branco - AC",
+    "Rio Claro - SP",
+    "Rio Verde - GO",
+    "Rio de Janeiro - RJ",
+    "Rondonópolis - MT",
+    "Salvador - BA",
+    "Santa Cruz do Sul - RS",
+    "Santo André - SP",
+    "Santos - SP",
+    "Serra Talhada - PE",
+    "Sinop - MT",
+    "Sobral - CE",
+    "Sorocaba - SP",
+    "Sorriso - MT",
+    "São Bernardo do Campo - SP",
+    "São Caetano do Sul - SP",
+    "São Carlos - SP",
+    "São José do Rio Preto - SP",
+    "São José dos Campos - SP",
+    "São Leopoldo - RS",
+    "São Luís - MA",
+    "São Paulo - SP",
+    "Tangará da Serra - MT",
+    "Tatuí - SP",
+    "Taubaté - SP",
+    "Teresina - PI",
+    "Teresópolis - RJ",
+    "Toledo - PR",
+    "Tubarão - SC",
+    "Uberlândia - MG",
+    "Umuarama - PR",
+    "Varginha - MG",
+    "Vila Velha - ES",
+    "Vitória - ES",
+    "Volta Redonda - RJ",
+    "Votorantim - SP"
+  ],
+  "live_simulator": "https://jr-fernando.github.io/simulador-ao-vivo-secretaria-ia-24h-google-maps-2027/",
+  "instant_activation_pix": "https://jr-fernando.github.io/ativar-secretaria-ia-24h-google-maps-pix-990/"
 }
