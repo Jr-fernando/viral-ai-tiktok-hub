@@ -1,0 +1,184 @@
+{
+  "updated_at": "2026-12-25T20:13:12Z",
+  "ecosystem_metrics": {
+    "standalone_microsites_da98": 312,
+    "awesome_repositories_da98": 18,
+    "telegraph_instant_view_vsls_da91": 42,
+    "vector_qr_pdfs": 132,
+    "audited_local_businesses": 3103,
+    "private_commercial_companies": 1637,
+    "audited_cities": 185,
+    "jsdelivr_cdn_widget": "https://cdn.jsdelivr.net/gh/Jr-fernando/telegram-ai-receptionist-widget@1.1.0/widget.min.js"
+  },
+  "bots_count": 21,
+  "bots": [
+    {
+      "handle": "AtendeBotB2BProBot",
+      "currency": "BRL (PIX)",
+      "min_price": "R$ 9,90",
+      "category": "24/7 Google Maps Local Business AI Receptionist",
+      "app_url": "https://paylume.fans/l/maps-secretaria-ia",
+      "web_url": "https://web.telegram.org/k/#@AtendeBotB2BProBot"
+    },
+    {
+      "handle": "DivulgaTurboBRBot",
+      "currency": "BRL (PIX)",
+      "min_price": "R$ 9,90 (+R$ 5,90 HD Banner Bump)",
+      "category": "Brazil Telegram Sponsored Showcase & Group Traffic",
+      "app_url": "https://paylume.fans/l/kit-divulga-gratis",
+      "web_url": "https://web.telegram.org/k/#@DivulgaTurboBRBot"
+    },
+    {
+      "handle": "MegaRedeAnunciosBot",
+      "currency": "BRL (PIX)",
+      "min_price": "R$ 9,90",
+      "category": "Brazil Multi-Group Telegram Ad Network (5 to 50+ Groups)",
+      "app_url": "https://t.me/MegaRedeAnunciosBot",
+      "web_url": "https://web.telegram.org/k/#@MegaRedeAnunciosBot"
+    },
+    {
+      "handle": "videosviraisiabot",
+      "currency": "BRL (PIX)",
+      "min_price": "R$ 9,90",
+      "category": "120+ Google Veo 3.1 4K Video Prompts with Native PT-BR Lip-Sync",
+      "app_url": "https://paylume.fans/l/veo3-manual-gratis",
+      "web_url": "https://web.telegram.org/k/#@videosviraisiabot"
+    },
+    {
+      "handle": "AnimaHistoriasTVBot",
+      "currency": "BRL (PIX)",
+      "min_price": "R$ 9,90",
+      "category": "3D Animated Storytelling Scripts & Illustrative Scenes for Dark Channels",
+      "app_url": "https://paylume.fans/l/frutas-3d-gratis",
+      "web_url": "https://web.telegram.org/k/#@AnimaHistoriasTVBot"
+    },
+    {
+      "handle": "Criativosviraisbot",
+      "currency": "BRL (PIX)",
+      "min_price": "R$ 9,90",
+      "category": "High-Converting 4K AI UGC Ad Creatives for E-Commerce & Affiliates",
+      "app_url": "https://t.me/Criativosviraisbot",
+      "web_url": "https://web.telegram.org/k/#@Criativosviraisbot"
+    },
+    {
+      "handle": "Rendaextratiktokbot",
+      "currency": "BRL (PIX)",
+      "min_price": "R$ 9,90",
+      "category": "TikTok Shop Brazil & Viral Bag Affiliate Video System",
+      "app_url": "https://t.me/Rendaextratiktokbot",
+      "web_url": "https://web.telegram.org/k/#@Rendaextratiktokbot"
+    },
+    {
+      "handle": "CentralDivulgaTurboBot",
+      "currency": "BRL (PIX)",
+      "min_price": "R$ 9,90",
+      "category": "TikTok Shop & Automated Monetization Funnel Hub",
+      "app_url": "https://t.me/CentralDivulgaTurboBot",
+      "web_url": "https://web.telegram.org/k/#@CentralDivulgaTurboBot"
+    },
+    {
+      "handle": "VagasHomeOfficeDolarBot",
+      "currency": "BRL (PIX)",
+      "min_price": "R$ 9,90",
+      "category": "Remote USD AI Rater (RLHF $16-$36/hr) Qualification Guide for Brazilians",
+      "app_url": "https://paylume.fans/l/vagas-remotas-vip",
+      "web_url": "https://web.telegram.org/k/#@VagasHomeOfficeDolarBot"
+    },
+    {
+      "handle": "RadarOfertasCuponsBot",
+      "currency": "BRL (PIX)",
+      "min_price": "R$ 5,90 - R$ 9,90",
+      "category": "24/7 Shopee, Amazon & Mercado Livre Flash Coupon & Price-Drop Radar",
+      "app_url": "https://paylume.fans/l/ofertas-cupons-vip",
+      "web_url": "https://web.telegram.org/k/#@RadarOfertasCuponsBot"
+    },
+    {
+      "handle": "rendacomiabot",
+      "currency": "BRL (PIX)",
+      "min_price": "R$ 9,90",
+      "category": "AI Micro-Services & Digital Income Blueprints (Brazil PIX)",
+      "app_url": "https://t.me/rendacomiabot",
+      "web_url": "https://web.telegram.org/k/#@rendacomiabot"
+    },
+    {
+      "handle": "Rendaextrahotbot",
+      "currency": "BRL (PIX)",
+      "min_price": "R$ 14,90",
+      "category": "Ultra-Realistic 4K Virtual AI Influencer & Consistent Character System",
+      "app_url": "https://t.me/Rendaextrahotbot",
+      "web_url": "https://web.telegram.org/k/#@Rendaextrahotbot"
+    },
+    {
+      "handle": "Alicegamerbrbot",
+      "currency": "BRL (PIX)",
+      "min_price": "R$ 9,90",
+      "category": "Exclusive VIP Gamer Creator Community (18+ Adults Only)",
+      "app_url": "https://t.me/Alicegamerbrbot",
+      "web_url": "https://web.telegram.org/k/#@Alicegamerbrbot"
+    },
+    {
+      "handle": "PromoBlastAdsBot",
+      "currency": "USD ($)",
+      "min_price": "$5 - $9 USD",
+      "category": "Global Self-Serve Telegram Sponsored Ad Network (No $500 Minimum)",
+      "app_url": "https://paylume.fans/l/global-promoblast",
+      "web_url": "https://web.telegram.org/k/#@PromoBlastAdsBot"
+    },
+    {
+      "handle": "AIPromptsIncomeBot",
+      "currency": "USD ($)",
+      "min_price": "$5 USD",
+      "category": "500+ Ready-to-Copy Google Veo 3.1 4K Prompts & Lip-Sync JSON Vault",
+      "app_url": "https://t.me/AIPromptsIncomeBot",
+      "web_url": "https://web.telegram.org/k/#@AIPromptsIncomeBot"
+    },
+    {
+      "handle": "FacelessTikTokShopBot",
+      "currency": "USD ($)",
+      "min_price": "$5 - $7 USD",
+      "category": "Global Faceless TikTok Shop & 4K AI UGC Video Automation",
+      "app_url": "https://t.me/FacelessTikTokShopBot",
+      "web_url": "https://web.telegram.org/k/#@FacelessTikTokShopBot"
+    },
+    {
+      "handle": "RemoteAIGigsUSDVIPBot",
+      "currency": "USD ($)",
+      "min_price": "$5 USD",
+      "category": "Verified Remote AI Rater & RLHF Platforms ($16-$45/hr) + Rubric Guides",
+      "app_url": "https://paylume.fans/l/remote-jobs-vip",
+      "web_url": "https://web.telegram.org/k/#@RemoteAIGigsUSDVIPBot"
+    },
+    {
+      "handle": "ExxtraMoneyiabot",
+      "currency": "USD ($)",
+      "min_price": "$5 USD",
+      "category": "2027 AI Micro-Agency & High-Margin Automation Side Hustles",
+      "app_url": "https://t.me/ExxtraMoneyiabot",
+      "web_url": "https://web.telegram.org/k/#@ExxtraMoneyiabot"
+    },
+    {
+      "handle": "CanalesFacelessESBot",
+      "currency": "EUR (€) / USD",
+      "min_price": "€7 EUR",
+      "category": "Spain & Europe Faceless 4K AI Video Channels & Google Veo 3.1 Prompts",
+      "app_url": "https://t.me/CanalesFacelessESBot",
+      "web_url": "https://web.telegram.org/k/#@CanalesFacelessESBot"
+    },
+    {
+      "handle": "NegociosIAMexicoBot",
+      "currency": "MXN ($) / USD",
+      "min_price": "MX$ 99",
+      "category": "Mexico & LATAM 24/7 Google Maps AI Receptionist for Local Businesses",
+      "app_url": "https://t.me/NegociosIAMexicoBot",
+      "web_url": "https://web.telegram.org/k/#@NegociosIAMexicoBot"
+    },
+    {
+      "handle": "IngresosTikTokMXBot",
+      "currency": "MXN ($) / USD",
+      "min_price": "MX$ 99",
+      "category": "Mexico & LATAM TikTok Shop & 4K AI Video Monetization System",
+      "app_url": "https://t.me/IngresosTikTokMXBot",
+      "web_url": "https://web.telegram.org/k/#@IngresosTikTokMXBot"
+    }
+  ]
+}
