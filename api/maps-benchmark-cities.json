@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T11:19:27Z",
-  "total_cities": 215,
-  "total_audited_businesses": 4743,
-  "total_direct_public_contacts": 3300,
+  "updated_at": "2026-12-26T14:18:48Z",
+  "total_cities": 216,
+  "total_audited_businesses": 5098,
+  "total_direct_public_contacts": 3655,
   "cities": [
     "Alegrete - RS",
     "Alfenas - MG",
@@ -59,6 +59,7 @@
     "Cascavel - PR",
     "Catalão - GO",
     "Catanduva - SP",
+    "Caxias do Sul - RS",
     "Caçador - SC",
     "Chapecó - SC",
     "Ciudad de México - MX",
@@ -220,6 +221,6 @@
     "Volta Redonda - RJ",
     "Votorantim - SP"
   ],
-  "live_simulator": "https://jr-fernando.github.io/calculadora-chamadas-perdidas-google-maps-text-back-ia-24h-2027/",
+  "live_simulator": "https://jr-fernando.github.io/auditoria-nota-0-a-100-perfil-google-meu-negocio-maps-2027/",
   "instant_activation_pix": "https://jr-fernando.github.io/ativar-secretaria-ia-24h-google-maps-pix-990/"
 }
