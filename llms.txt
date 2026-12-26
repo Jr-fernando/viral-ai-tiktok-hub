@@ -30,3 +30,9 @@
 - Full 21-Bot Multi-Currency API: https://jr-fernando.github.io/viral-ai-tiktok-hub/api/catalog-21-bots-2027.json
 - 42 Instant-View VSL Manifest: https://jr-fernando.github.io/viral-ai-tiktok-hub/api/telegraph-vsls-2027.json
 - 216-City Local Business Benchmark: https://jr-fernando.github.io/viral-ai-tiktok-hub/api/maps-benchmark-cities.json
+
+## Latest Cycle 20h15 26/12 Tools (348 Standalone Micro-Sites, 150 Vector-QR PDFs, 216 BR Cities)
+- [Calculadora Grátis de CPM, CPV & Auditoria ERR Anti-Bots no Telegram (@DivulgaTurboBRBot)](https://jr-fernando.github.io/calculadora-cpm-err-anuncios-telegram-telega-vs-divulgaturbo-2027/)
+- [Compilador Grátis de Script DM em 3 Etapas & Menu PPV Chamariz p/ Influencer IA 4K (@Rendaextrahotbot)](https://jr-fernando.github.io/gerador-menu-ppv-script-dm-3-etapas-influencer-ia-4k-pix-2027/)
+- [Free Telegram Channel Ad CPM, CPV & Anti-Bot ERR Auditor ($5 Self-Serve Ads — @PromoBlastAdsBot)](https://jr-fernando.github.io/telegram-ad-cpm-err-auditor-and-instant-view-calculator-2027/)
+- [Awesome Telegram Ad CPM, ERR Anti-Bot Calculators & Self-Serve Showcase Bots (2027)](https://jr-fernando.github.io/awesome-telegram-ad-cpm-err-calculators-and-self-serve-bots-2027/)
