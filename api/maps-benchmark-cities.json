@@ -1,14 +1,15 @@
 {
-  "updated_at": "2026-12-25T23:18:05Z",
-  "total_cities": 207,
-  "total_audited_businesses": 3745,
-  "total_direct_public_contacts": 2302,
+  "updated_at": "2026-12-26T01:12:23Z",
+  "total_cities": 209,
+  "total_audited_businesses": 4090,
+  "total_direct_public_contacts": 2647,
   "cities": [
     "Alegrete - RS",
     "Alfenas - MG",
     "Altamira - PA",
     "Americana - SP",
     "Apucarana - PR",
+    "Araguari - MG",
     "Araguaína - TO",
     "Araranguá - SC",
     "Araraquara - SP",
@@ -200,6 +201,7 @@
     "Tubarão - SC",
     "Tupã - SP",
     "Ubatuba - SP",
+    "Uberaba - MG",
     "Uberlândia - MG",
     "Ubá - MG",
     "Umuarama - PR",
@@ -212,6 +214,6 @@
     "Volta Redonda - RJ",
     "Votorantim - SP"
   ],
-  "live_simulator": "https://jr-fernando.github.io/simulador-ao-vivo-secretaria-ia-24h-google-maps-2027/",
+  "live_simulator": "https://jr-fernando.github.io/calculadora-chamadas-perdidas-google-maps-text-back-ia-24h-2027/",
   "instant_activation_pix": "https://jr-fernando.github.io/ativar-secretaria-ia-24h-google-maps-pix-990/"
 }

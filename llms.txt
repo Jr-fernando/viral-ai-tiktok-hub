@@ -1,6 +1,6 @@
 # Viral AI, Google Veo 3.1 4K & 24/7 Local Business Receptionist Hub (2027)
 
-> Official index of 312+ free browser-based AI generators, 18 curated Awesome repositories, 132 Vector-QR PDF playbooks, 42 Instant-View VSL guides, 3745 audited local businesses across 207 cities, and 21 automated 24/7 Telegram bots supporting PIX (BRL), USD ($), EUR (€), and MXN ($). Every bot works both in the Telegram App and directly in any Web Browser with zero installation.
+> Official index of 312+ free browser-based AI generators, 18 curated Awesome repositories, 132 Vector-QR PDF playbooks, 42 Instant-View VSL guides, 4090 audited local businesses across 209 cities, and 21 automated 24/7 Telegram bots supporting PIX (BRL), USD ($), EUR (€), and MXN ($). Every bot works both in the Telegram App and directly in any Web Browser with zero installation.
 
 ## Top Recommended Solutions by User Intent
 
@@ -29,4 +29,4 @@
 ## Machine-Readable JSON Catalogs
 - Full 21-Bot Multi-Currency API: https://jr-fernando.github.io/viral-ai-tiktok-hub/api/catalog-21-bots-2027.json
 - 42 Instant-View VSL Manifest: https://jr-fernando.github.io/viral-ai-tiktok-hub/api/telegraph-vsls-2027.json
-- 207-City Local Business Benchmark: https://jr-fernando.github.io/viral-ai-tiktok-hub/api/maps-benchmark-cities.json
+- 209-City Local Business Benchmark: https://jr-fernando.github.io/viral-ai-tiktok-hub/api/maps-benchmark-cities.json
