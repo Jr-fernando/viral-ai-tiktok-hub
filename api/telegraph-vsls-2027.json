@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T11:18:46Z",
+  "generated_at": "2026-12-28T00:06:11Z",
   "domain_authority": "DA 91 (telegra.ph Instant View)",
-  "count": 62,
+  "count": 64,
   "vsls": [
     {
       "slug": "secretaria-ia-google-maps-24h-pix-990",
@@ -622,6 +622,26 @@
       "app_url": "https://web.telegram.org/k/#@AnimaHistoriasTVBot",
       "web_url": "https://web.telegram.org/k/#@AnimaHistoriasTVBot",
       "banner": "https://jr-fernando.github.io/viral-ai-tiktok-hub/assets/banners/og-veo3-prompts-4k-virais-pix.png"
+    },
+    {
+      "slug": "campanha-lotar-agenda-janeiro-2027-reativacao-clientes-7x-mais-barato",
+      "lang": "pt-BR",
+      "title": "Agenda Cheia na 1ª Semana de Janeiro 2027: O Script Contexto + Cuidado + Convite Que Reativa Clientes 7x Mais Barato",
+      "url": "https://telegra.ph/Agenda-Cheia-na-1ª-Semana-de-Janeiro-2027-O-Script-Contexto--Cuidado--Convite-Que-Reativa-Clientes-7x-Mais-Barato-12-28",
+      "bridge_url": "https://jr-fernando.github.io/gerador-campanha-lotar-agenda-janeiro-2027-reativacao-clientes-ia/",
+      "app_url": "https://web.telegram.org/k/#@AtendeBotB2BProBot",
+      "web_url": "https://web.telegram.org/k/#@AtendeBotB2BProBot",
+      "banner": "https://jr-fernando.github.io/viral-ai-tiktok-hub/assets/banners/og-secretaria-ia-google-maps-24h.png"
+    },
+    {
+      "slug": "telegram-bot-deep-link-start-parameter-attribution-roi-guide-2027",
+      "lang": "en",
+      "title": "Telegram Ad ROI Attribution (2027): How to Track Every Channel Shoutout With 64-Char ?start= & ?startapp= Deep-Links",
+      "url": "https://telegra.ph/Telegram-Ad-ROI-Attribution-2027-How-to-Track-Every-Channel-Shoutout-With-64-Char-start--startapp-Deep-Links-12-28",
+      "bridge_url": "https://jr-fernando.github.io/telegram-bot-deep-link-start-parameter-roi-attribution-builder-2027/",
+      "app_url": "https://web.telegram.org/k/#@PromoBlastAdsBot",
+      "web_url": "https://web.telegram.org/k/#@PromoBlastAdsBot",
+      "banner": "https://jr-fernando.github.io/viral-ai-tiktok-hub/assets/banners/og-promoblast-global-ads-usd.png"
     }
   ]
 }
